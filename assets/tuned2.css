@@ -42,3 +42,6 @@ html[dir="rtl"] .proj .lede,html[dir="rtl"] .proj .disc{max-width:42ch}
 .card .tag{font-size:11.5px}
 .en .kicker,.en .fbaddr .kicker{font-size:12px}
 .counts .num{font-size:12px}
+/* v27 Latin display leading: 1.12 for h1, 1.18 for h2 */
+.en h1,.en .h1-hero,.en .hero h1,.en .proj h1,.en main h1{line-height:1.12}
+.en h2,.en .shead h2,.en .ctablk h2,.en main h2{line-height:1.18}
