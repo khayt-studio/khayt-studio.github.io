@@ -219,6 +219,21 @@ header.site .nav{height:auto; padding-block:14px}
   .est-facts{margin-top:4px; margin-bottom:14px}
 }
 </style>
+<style>
+/* v14 */
+@media (min-width:901px){
+  .est{grid-template-areas:none; grid-template-columns:1fr 1fr; column-gap:48px; row-gap:0}
+  .est > h3{grid-area:auto; grid-column:1; grid-row:1}
+  .est > .est-note{grid-area:auto; grid-column:1; grid-row:2}
+  .est > .est-rows{grid-area:auto; grid-column:1; grid-row:3}
+  .est > .est-sheets{grid-area:auto; grid-column:1; grid-row:4}
+  .est > .est-out{grid-area:auto; grid-column:2; grid-row:1; align-self:start}
+  .est > .est-facts{grid-area:auto; grid-column:2; grid-row:2 / span 2; align-self:start}
+  .est > .est-send{grid-area:auto; grid-column:2; grid-row:4; align-self:start; justify-self:start}
+  .rtl .est > h3, .rtl .est > .est-note, .rtl .est > .est-rows, .rtl .est > .est-sheets{grid-column:2}
+  .rtl .est > .est-out, .rtl .est > .est-facts, .rtl .est > .est-send{grid-column:1}
+}
+</style>
 </head>
 <body class="en">
 <a class="skip" href="#main">Skip to content</a>
