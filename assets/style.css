@@ -159,3 +159,42 @@ footer.site{border-top:1px solid var(--ink); margin-top:48px; padding:36px 0 56p
   nav.links{gap:18px; font-size:14px}
   .wrap{padding:0 20px}
 }
+
+/* packages: three scoped offers, what each one includes, how long, who it fits */
+.packs{display:grid; grid-template-columns:repeat(3,1fr); gap:24px}
+.pack{border:1px solid var(--rule); background:var(--white); padding:22px 24px 26px; display:flex; flex-direction:column}
+.pk-top{display:flex; align-items:baseline; gap:10px; border-bottom:1px solid var(--rule); padding-bottom:12px}
+.pk-top .num{font-size:11px; letter-spacing:.18em; color:var(--accent)}
+.pk-top h3{margin:0; font-size:19px; letter-spacing:-.01em}
+.pk-lede{margin:14px 0 0; font-size:15.5px; color:#3A444A; line-height:1.6}
+.pk-list{margin:16px 0 0; padding:0; list-style:none; font-size:15px; color:#2A3439}
+.pk-list li{position:relative; padding-inline-start:16px; margin-bottom:8px; line-height:1.55}
+.pk-list li::before{content:""; position:absolute; inset-inline-start:0; top:.68em; width:6px; height:1px; background:var(--accent)}
+.pk-meta{margin:18px 0 0; padding-top:14px; border-top:1px solid var(--rule); font-size:13.5px; display:grid; gap:7px}
+.pk-meta div{display:flex; gap:8px}
+.pk-meta dt{color:var(--grey); min-width:62px; flex:0 0 auto}
+.pk-meta dd{margin:0; color:#2A3439}
+.pk-cta{margin-top:18px; align-self:flex-start}
+.pk-more{margin:18px 0 0; font-size:14.5px; color:var(--grey)}
+
+/* what we need from you, and what happens to the files */
+.need{display:grid; grid-template-columns:1fr 1fr; gap:44px; margin-top:36px; border-top:1px solid var(--rule); padding-top:26px}
+.need h3{margin:0 0 12px; font-size:18px}
+.need ul{margin:0; padding-inline-start:18px; font-size:15.5px; color:#2A3439}
+.need li{margin-bottom:8px; line-height:1.6}
+
+/* questions a buyer has before writing: plain details, no script needed */
+.faq{border-top:1px solid var(--rule)}
+.faq details{border-bottom:1px solid var(--rule)}
+.faq summary{cursor:pointer; padding:16px 0; font-size:17px; font-weight:700; list-style:none;
+  display:flex; justify-content:space-between; gap:16px; align-items:baseline}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+"; color:var(--accent); font-weight:400; font-size:20px; line-height:1}
+.faq details[open] summary::after{content:"–"}
+.faq summary:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
+.faq p{margin:0 0 18px; font-size:16px; color:#2A3440; max-width:70ch; line-height:1.7}
+
+@media (max-width:900px){
+  .packs{grid-template-columns:1fr; gap:18px}
+  .need{grid-template-columns:1fr; gap:24px}
+}

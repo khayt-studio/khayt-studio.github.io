@@ -47,3 +47,12 @@ html[dir="rtl"] body, body.rtl{
 .rtl .fbaddr .kicker{ font-size:13px }
 .rtl .fbaddr .fmail{ font-family:"Carlito",sans-serif; direction:ltr; text-align:left; letter-spacing:0 }
 .rtl .fbnote{ line-height:1.85 }
+
+/* packages and questions in Arabic: no letter spacing, Arabic numerals as written */
+.rtl .pk-top .num{ letter-spacing:0; font-size:13px }
+.rtl .pk-top h3{ font-size:20px }
+.rtl .pk-meta{ font-size:14px }
+.rtl .pk-meta dt{ min-width:70px }
+.rtl .pk-list li, .rtl .need li{ line-height:1.8 }
+.rtl .faq summary{ font-size:18px }
+.rtl .faq p{ line-height:1.85; font-size:16.5px }
