@@ -1,20 +1,38 @@
-/* form.js — the feedback form has no server. It builds a mailto: message
-   from the three fields and hands it to the visitor's mail app. Without
-   script the form still posts to the address in its action. */
+/* form.js - the feedback form has no server. Submit builds a WhatsApp message
+   from the three fields and opens it; the email button beside it carries the
+   same text into a mail draft. Nothing is posted anywhere. */
 (function () {
   var f = document.querySelector('form.fbform');
   if (!f) return;
+  var v = function (n) { var el = f.elements[n]; return el ? String(el.value || '').trim() : ''; };
+  var L = function (k, d) { return f.getAttribute('data-l-' + k) || d; };
+  function text() {
+    var name = v('name'), msg = v('thoughts'), link = v('link');
+    var s = (f.getAttribute('data-subject') || 'Feedback') + '\n';
+    if (name) s += L('name', 'Name') + ': ' + name + '\n';
+    s += '\n' + L('msg', 'Message') + ':\n' + msg;
+    if (link) s += '\n\n' + L('link', 'Link') + ': ' + link;
+    return s;
+  }
+  function wa() {
+    return 'https://wa.me/' + (f.getAttribute('data-wa') || '') +
+           '?text=' + encodeURIComponent(text());
+  }
+  function mail() {
+    return 'mailto:' + (f.getAttribute('data-mail') || '') +
+           '?subject=' + encodeURIComponent(f.getAttribute('data-subject') || 'Feedback') +
+           '&body=' + encodeURIComponent(text());
+  }
+  var email = f.querySelector('[data-email]');
+  function sync() { if (email) email.href = mail(); }
+  f.addEventListener('input', sync);
+  f.addEventListener('change', sync);
+  sync();
   f.addEventListener('submit', function (e) {
     e.preventDefault();
-    var v = function (n) { var el = f.elements[n]; return el ? String(el.value || '').trim() : ''; };
-    var name = v('name'), msg = v('thoughts'), link = v('link');
-    var mail = f.getAttribute('data-mail') || '';
-    var subject = f.getAttribute('data-subject') || 'Feedback';
-    var body = (f.getAttribute('data-l-name') || 'Name') + ': ' + name +
-               '\n\n' + (f.getAttribute('data-l-msg') || 'Message') + ':\n' + msg +
-               (link ? '\n\n' + (f.getAttribute('data-l-link') || 'Link') + ': ' + link : '');
-    window.location.href = 'mailto:' + mail + '?subject=' + encodeURIComponent(subject) +
-                           '&body=' + encodeURIComponent(body);
+    var url = wa(), w = null;
+    try { w = window.open(url, '_blank', 'noopener'); } catch (err) { w = null; }
+    if (!w) window.location.href = url;
     var note = f.querySelector('.fbnote');
     if (note) note.hidden = false;
   });

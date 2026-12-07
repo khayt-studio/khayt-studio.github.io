@@ -309,8 +309,15 @@ header.site .nav{height:auto; padding-block:14px}
 <section class="wrap" id="feedback">
   <div class="shead rv" data-rv="0"><h2>قل لنا رأيك</h2></div>
   <div class="fbwrap">
-    <p class="lede rv" data-rv="0">رأيك في الموقع يفيدنا. ابعته على واتساب أو بالبريد، وكل رسالة بتوصلني.</p>
-    <p class="cta rv" data-rv="65"><a class="btn solid" href="https://wa.me/201062946286">رأيك على واتساب</a><a class="btn" href="mailto:gaafar48434@gmail.com?subject=%D8%B1%D8%A3%D9%8A%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9">أو بالبريد</a></p>
+    <form class="fbform rv" data-rv="0" data-wa="201062946286" data-mail="gaafar48434@gmail.com"
+          data-subject="رأي في الموقع" data-l-name="الاسم" data-l-msg="ما رأيك" data-l-link="رابط لعملك">
+      <label>الاسم<input type="text" name="name" autocomplete="name" required></label>
+      <label>ما رأيك<textarea name="thoughts" required></textarea></label>
+      <label>رابط لعملك (اختياري)<input type="url" name="link" inputmode="url" placeholder="https://"></label>
+      <p class="cta"><button class="btn solid" type="submit">أرسل على واتساب</button><a class="btn" data-email href="mailto:gaafar48434@gmail.com?subject=%D8%B1%D8%A3%D9%8A%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9">أو بالبريد</a></p>
+      <p class="fbnote" hidden>واتساب فتح والرسالة جاهزة — عدّلها لو حبيت، وبعدين ابعت.</p>
+      <noscript><p class="fbnote">لو الزر ما اشتغل: ابعتها على واتساب <a href="https://wa.me/201062946286">+20 106 294 6286</a> أو بالبريد <a href="mailto:gaafar48434@gmail.com">gaafar48434@gmail.com</a>.</p></noscript>
+    </form>
   </div>
 </section>
 
@@ -485,6 +492,7 @@ header.site .nav{height:auto; padding-block:14px}
 <script src="assets/lang.js?v=2bcfdc88"></script>
 <script src="assets/reveal.js?v=7f9e3c64"></script>
 <script src="assets/sound.js?v=7d6d7bcc" defer></script>
+<script src="assets/form.js?v=29b4509b" defer></script>
 <script src="assets/tools.js?v=da0e61b3" defer></script>
 </body>
 </html>

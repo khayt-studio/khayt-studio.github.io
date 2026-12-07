@@ -77,7 +77,7 @@
 </style>
 <style>
 /* v4 */
-body{background-image:url(assets/grain.png); background-repeat:repeat; background-size:140px 140px;
+body{background-image:url(../assets/grain.png); background-repeat:repeat; background-size:140px 140px;
   background-blend-mode:multiply}
 header.site{background:#EFE9DD; border-bottom:1px solid #DCD5C7}
 header.site .nav{height:auto; padding-block:14px}
@@ -309,8 +309,15 @@ header.site .nav{height:auto; padding-block:14px}
 <section class="wrap" id="feedback">
   <div class="shead rv" data-rv="0"><h2>Tell us what you think</h2></div>
   <div class="fbwrap">
-    <p class="lede rv" data-rv="0">Your read on the site is useful. Send it on WhatsApp or by email, and every message reaches me.</p>
-    <p class="cta rv" data-rv="65"><a class="btn solid" href="https://wa.me/201062946286">Send it on WhatsApp</a><a class="btn" href="mailto:gaafar48434@gmail.com?subject=Feedback%20on%20the%20site">or by email</a></p>
+    <form class="fbform rv" data-rv="0" data-wa="201062946286" data-mail="gaafar48434@gmail.com"
+          data-subject="Site feedback" data-l-name="Name" data-l-msg="What you think" data-l-link="Link to your work">
+      <label>Name<input type="text" name="name" autocomplete="name" required></label>
+      <label>What you think<textarea name="thoughts" required></textarea></label>
+      <label>Link to your work (optional)<input type="url" name="link" inputmode="url" placeholder="https://"></label>
+      <p class="cta"><button class="btn solid" type="submit">Send on WhatsApp</button><a class="btn" data-email href="mailto:gaafar48434@gmail.com?subject=Site%20feedback">or by email</a></p>
+      <p class="fbnote" hidden>WhatsApp is open with your message ready. Edit it if you like, then send.</p>
+      <noscript><p class="fbnote">If the button does not work: WhatsApp <a href="https://wa.me/201062946286">+20 106 294 6286</a> or email <a href="mailto:gaafar48434@gmail.com">gaafar48434@gmail.com</a>.</p></noscript>
+    </form>
   </div>
 </section>
 
@@ -485,6 +492,7 @@ header.site .nav{height:auto; padding-block:14px}
 <script src="../assets/lang.js?v=2bcfdc88"></script>
 <script src="../assets/reveal.js?v=7f9e3c64"></script>
 <script src="../assets/sound.js?v=7d6d7bcc" defer></script>
+<script src="../assets/form.js?v=29b4509b" defer></script>
 <script src="../assets/tools.js?v=da0e61b3" defer></script>
 </body>
 </html>
