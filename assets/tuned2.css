@@ -51,3 +51,9 @@ html[lang="en"] h2,html[lang="en"] .shead h2,html[lang="en"] .ctablk h2{line-hei
 /* v27c: the feedback block is a single column now, buttons under the line */
 #feedback .fbwrap{display:block}
 #feedback .fbwrap .cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-start;margin-top:20px}
+
+/* website service: the biggest ticket in the ladder, so it takes the full row */
+.packs .pack.lead{grid-column:1/-1}
+.packs .pack.lead .pk-lede{max-width:70ch}
+.packs .pack.lead .pk-list{columns:2; column-gap:44px}
+@media (max-width:820px){.packs .pack.lead .pk-list{columns:1}}
