@@ -57,3 +57,6 @@ html[lang="en"] h2,html[lang="en"] .shead h2,html[lang="en"] .ctablk h2{line-hei
 .packs .pack.lead .pk-lede{max-width:70ch}
 .packs .pack.lead .pk-list{columns:2; column-gap:44px}
 @media (max-width:820px){.packs .pack.lead .pk-list{columns:1}}
+
+/* a quiet line above the comparison table, only when it actually scrolls */
+.cmp-hint{margin:0 0 10px; font-size:13px; color:var(--grey)}

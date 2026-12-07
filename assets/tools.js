@@ -59,4 +59,16 @@
       });
     }
   }
+
+/* comparison table: say so when it scrolls sideways */
+(function () {
+  var wrap = document.querySelector('.cmpwrap'),
+      hint = document.querySelector('.cmp-hint');
+  if (!wrap || !hint) return;
+  var check = function () {
+    hint.hidden = wrap.scrollWidth <= wrap.clientWidth + 1;
+  };
+  check();
+  window.addEventListener('resize', check, { passive: true });
+})();
 })();
