@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta name="author" content="Ahmed Negm">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>المتجر · خيط ستوديو</title>
+<meta name="description" content="ثماني حزم من الاستوديو: بطاقة عمل، وقائمة طعام، وملصق A3، وملصقات، وتسعة منشورات، ولوحة هوية، وحزمة مطبوعات. ملفات مفتوحة بعلامتك أنت.">
+<link rel="canonical" href="https://khayt-studio.github.io/shop/">
+<link rel="alternate" hreflang="ar" href="https://khayt-studio.github.io/shop/">
+<link rel="alternate" hreflang="en" href="https://khayt-studio.github.io/en/shop/">
+<link rel="stylesheet" href="../assets/style.css?v=7b883cd3">
+<link rel="stylesheet" href="../assets/rtl.css?v=c9d47b79">
+<link rel="stylesheet" href="../assets/ui.css?v=56d2beca">
+<link rel="stylesheet" href="../assets/motion.css?v=00ab8f9f">
+<link rel="stylesheet" href="../assets/tuned.css">
+<link rel="stylesheet" href="../assets/tuned2.css">
+<link rel="stylesheet" href="../assets/print.css?v=ad1e3efe" media="print">
+<script>
+(function(d){
+  if(!('IntersectionObserver' in window))return;
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  d.classList.add('js');
+  setTimeout(function(){if(!window.__rv)d.classList.remove('js')},1200);
+})(document.documentElement);
+</script>
+<style>
+@media (max-width:600px){
+  .nav{flex-wrap:wrap; height:auto; padding-block:14px 12px; row-gap:12px; column-gap:0}
+  .brand{flex:0 0 100%}
+  .brand .nm{white-space:nowrap}
+  nav.links{flex:0 0 100%; gap:20px; font-size:14px}
+}
+</style>
+<style>
+/* the shop: one grid, one price column, nothing else */
+.shophead{padding-top:32px; padding-bottom:8px}
+.shophead h1{font-size:clamp(34px,4.6vw,64px); line-height:1.06; font-weight:500; letter-spacing:-.02em; max-width:17ch; margin:16px 0 0}
+html[dir="rtl"] .shophead h1{font-size:clamp(32px,4.5vw,62px); line-height:1.3; letter-spacing:0; max-width:16ch}
+.shopmeta{margin:22px 0 0; font-size:14.5px; color:#5A666C; font-variant-numeric:tabular-nums}
+.shopgrid{display:grid; grid-template-columns:repeat(2,1fr); gap:1px; background:var(--rule); border:1px solid var(--rule)}
+.pcard{background:var(--paper); display:flex; flex-direction:column}
+.pcard .shot{aspect-ratio:4/3; overflow:hidden; background:#EDE8DE; border-bottom:1px solid var(--rule)}
+.pcard .shot img{width:100%; height:100%; object-fit:cover; display:block}
+.pcard .in{padding:22px 22px 26px; display:flex; flex-direction:column; flex:1}
+.pcard .head{display:flex; justify-content:space-between; align-items:baseline; gap:18px}
+.pcard h3{font-size:21px; font-weight:500; line-height:1.45; margin:0}
+.price{font-size:16px; font-weight:700; color:var(--accent); font-variant-numeric:tabular-nums; white-space:nowrap}
+.pcard p{font-size:15px; line-height:1.75; color:#2A3439; margin:8px 0 0; max-width:44ch}
+.plist{list-style:none; padding:0; margin:16px 0 0; border-top:1px solid var(--rule2)}
+.plist li{font-size:14px; line-height:1.7; color:#3C464C; padding:8px 0; border-bottom:1px solid var(--rule)}
+.pcard .buy{margin-top:auto; padding-top:18px; display:flex; gap:10px; flex-wrap:wrap}
+.pcard .buy .btn{padding:11px 16px; font-size:14px}
+.pcard.wide{grid-column:1/-1}
+.pcard.wide .in{padding:26px 26px 30px}
+.pcard.wide p{max-width:70ch}
+.pcard.wide .plist{max-width:70ch}
+.pcard.wide .shot{aspect-ratio:16/9}
+.steps{display:grid; grid-template-columns:repeat(3,1fr); gap:26px; margin-top:8px}
+.steps .st{border-top:1px solid var(--rule2); padding-top:14px}
+.steps .n{font-size:11px; letter-spacing:.18em; color:var(--accent); font-variant-numeric:tabular-nums}
+html[dir="rtl"] .steps .n{letter-spacing:0; font-size:13px}
+.steps p{margin:8px 0 0; font-size:15px; line-height:1.75; color:#2A3439}
+.policy{display:grid; grid-template-columns:1fr 1fr; gap:30px 48px; margin-top:8px}
+.policy h3{font-size:16px; font-weight:700; margin:0 0 6px}
+.policy p{margin:0; font-size:15px; line-height:1.8; color:#2A3439; max-width:48ch}
+html[dir="rtl"] .policy p{max-width:44ch}
+.fineprint{margin:26px 0 0; font-size:13.5px; line-height:1.8; color:#6E7A80; max-width:60ch}
+@media (max-width:820px){
+  .shopgrid{grid-template-columns:1fr}
+  .steps,.policy{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body class="rtl">
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<header class="site">
+  <div class="wrap nav">
+    <a class="brand" href="../index.html">
+      <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#0F1417"/><rect x="15" y="17" width="21" height="5" rx="2.5" fill="#F4F0E8"/><rect x="24" y="29.5" width="25" height="5" rx="2.5" fill="#D9542B"/><rect x="15" y="42" width="17" height="5" rx="2.5" fill="#F4F0E8"/></svg>
+      <span><span class="nm">خيط ستوديو <span lang="en" dir="ltr">· Khayt Studio</span></span></span>
+    </a>
+    <nav class="links" aria-label="التنقل">
+      <a href="../work.html">أعمالنا</a>
+      <a class="on" aria-current="page" href="index.html">المتجر</a>
+      <a href="../index.html#services">الخدمات</a>
+      <a href="#contact">تواصل</a>
+      <a class="lang" href="../en/shop/index.html" hreflang="en" lang="en" data-lang="en">EN</a>
+      <button class="snd" type="button" aria-pressed="false" aria-label="الصوت" title="الصوت"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.4L12 6v12L7.4 14.5H4z"/><path class="waves" d="M15.4 9.2a4 4 0 0 1 0 5.6"/><path class="waves" d="M18 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<div class="wrap shophead">
+  <div class="kicker">المتجر</div>
+  <h1>قوالب جاهزة،<br>بعلامتك أنت.</h1>
+  <p class="lede">كل حزمة هنا صُنعت لمشروع حقيقي في الاستوديو، وتصلك كملفات مفتوحة تعدّلها بنفسك. العلامة في الملفات التجريبية لمقهى وهمي اسمه «مدار»، تستبدلها بعلامتك في دقائق.</p>
+  <p class="shopmeta">7 حزم، وحزمة تجمعها · ملفات مفتوحة: SVG و PDF و PNG · تسليم خلال ساعة في أوقات العمل</p>
+</div>
+
+<section class="wrap" id="items" style="padding-top:56px">
+  <div class="shead"><h2>ما في المتجر</h2><span class="count">8 حزم</span></div>
+  <div class="shopgrid">
+    <article class="pcard rv" id="card" data-rv="0">
+      <div class="shot"><img src="../assets/shop/card.jpg" alt="بطاقة العمل على ورق فاتح: العلامة داخل مربع على اليسار، والكلمة على اليمين بخط عربي كبير" width="1400" height="1120" loading="lazy" decoding="async"></div>
+      <div class="in">
+        <div class="head"><h3>بطاقة عمل <span dir="ltr">85×55</span></h3><div class="price" dir="ltr">$9</div></div>
+        <p>وجهان، ونسختان: واحدة للورق الفاتح وواحدة للحبر الداكن.</p>
+        <ul class="plist"><li>الوجه والظهر، <span dir="ltr">85×55</span> مم مع 3 مم زيادة قص</li><li>نسختان: للورق الفاتح وللحبر الداكن</li><li>SVG و PDF (RGB و CMYK) و PNG لكل وجه</li></ul>
+        <div class="buy"><a class="btn solid" href="https://wa.me/201062946286?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%AD%D8%B2%D9%85%D8%A9+%D8%A8%D8%B7%D8%A7%D9%82%D8%A9+%D8%A7%D9%84%D8%B9%D9%85%D9%84+85%C3%9755+%D9%85%D9%86+%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%B1.">اطلب على واتساب</a><a class="btn" href="mailto:gaafar48434@gmail.com?subject=طلب:%20بطاقة%20عمل%20&lt;span%20dir=&quot;ltr&quot;&gt;85×55&lt;/span&gt;">أو بالبريد</a></div>
+      </div>
+    </article>
+    <article class="pcard rv" id="menu" data-rv="0">
+      <div class="shot"><img src="../assets/shop/menu.jpg" alt="قائمة طعام عربية بعمودين، بأسماء المشروبات والأسعار" width="1400" height="1120" loading="lazy" decoding="async"></div>
+      <div class="in">
+        <div class="head"><h3>قائمة طعام A4 و A5</h3><div class="price" dir="ltr">$12</div></div>
+        <p>عربية أولًا، بعمودين، وستة عشر سطرًا جاهزة للتعديل.</p>
+        <ul class="plist"><li>مقاسان في الملف نفسه: A4 و A5</li><li>16 سطرًا على عمودين، ومسافات الصفوف محسوبة لتسع الصفحة</li><li>عربية أولًا، وسطر إنجليزي تحت كل اسم</li></ul>
+        <div class="buy"><a class="btn solid" href="https://wa.me/201062946286?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%AD%D8%B2%D9%85%D8%A9+%D9%82%D8%A7%D8%A6%D9%85%D8%A9+%D8%A7%D9%84%D8%B7%D8%B9%D8%A7%D9%85+A4+%D9%88+A5+%D9%85%D9%86+%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%B1.">اطلب على واتساب</a><a class="btn" href="mailto:gaafar48434@gmail.com?subject=طلب:%20قائمة%20طعام%20A4%20و%20A5">أو بالبريد</a></div>
+      </div>
+    </article>
+    <article class="pcard rv" id="poster" data-rv="0">
+      <div class="shot"><img src="../assets/shop/poster.jpg" alt="ملصقان A3 جانب بعض: واحد بخط عربي كبير، والآخر بعلامة القوس على أحمر" width="1400" height="1120" loading="lazy" decoding="async"></div>
+      <div class="in">
+        <div class="head"><h3>ملصق A3</h3><div class="price" dir="ltr">$9</div></div>
+        <p>ورقة واحدة كبيرة: تصميم يحمله الخط، وتصميم تحمله العلامة.</p>
+        <ul class="plist"><li>نسختان: بالخط وبالعلامة</li><li><span dir="ltr">297×420</span> مم مع 3 مم زيادة قص</li><li>PDF جاهز للمطبعة، وPNG للمعاينة</li></ul>
+        <div class="buy"><a class="btn solid" href="https://wa.me/201062946286?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%AD%D8%B2%D9%85%D8%A9+%D8%A7%D9%84%D9%85%D9%84%D8%B5%D9%82+A3+%D9%85%D9%86+%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%B1.">اطلب على واتساب</a><a class="btn" href="mailto:gaafar48434@gmail.com?subject=طلب:%20ملصق%20A3">أو بالبريد</a></div>
+      </div>
+    </article>
+    <article class="pcard rv" id="stickers" data-rv="0">
+      <div class="shot"><img src="../assets/shop/stickers.jpg" alt="ورقة ملصقات A6 فيها ستة أقراص، وبجانبها قرصان مفردان" width="1400" height="1120" loading="lazy" decoding="async"></div>
+      <div class="in">
+        <div class="head"><h3>ملصقات</h3><div class="price" dir="ltr">$7</div></div>
+        <p>قرص 50 مم، وورقة A6 فيها ستة.</p>
+        <ul class="plist"><li>قرص 50 مم مفرد، وورقة A6 بستة أقراص</li><li>خط قص دائري و3 مم زيادة</li><li>PNG بخلفية شفافة لكل قرص، وSVG للتعديل</li></ul>
+        <div class="buy"><a class="btn solid" href="https://wa.me/201062946286?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%AD%D8%B2%D9%85%D8%A9+%D8%A7%D9%84%D9%85%D9%84%D8%B5%D9%82%D8%A7%D8%AA+%D9%85%D9%86+%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%B1.">اطلب على واتساب</a><a class="btn" href="mailto:gaafar48434@gmail.com?subject=طلب:%20ملصقات">أو بالبريد</a></div>
+      </div>
+    </article>
+    <article class="pcard rv" id="postpack" data-rv="0">
+      <div class="shot"><img src="../assets/shop/postpack.jpg" alt="منشور مربع بخط عربي كبير على خلفية ورقية" width="1400" height="1120" loading="lazy" decoding="async"></div>
+      <div class="in">
+        <div class="head"><h3>حزمة منشورات · 9</h3><div class="price" dir="ltr">$15</div></div>
+        <p>تسعة منشورات <span dir="ltr">1080×1350</span> تغطي أسبوعين من النشر.</p>
+        <ul class="plist"><li>تسعة تصميمات <span dir="ltr">1080×1350</span></li><li>جملة، منتج، مواعيد، جديد، قائمة، اقتباس، خطوات، عرض، تواصل</li><li>SVG و PNG لكل منشور</li></ul>
+        <div class="buy"><a class="btn solid" href="https://wa.me/201062946286?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%AD%D8%B2%D9%85%D8%A9+%D8%A7%D9%84%D9%85%D9%86%D8%B4%D9%88%D8%B1%D8%A7%D8%AA+%D8%A7%D9%84%D8%AA%D8%B3%D8%B9%D8%A9+%D9%85%D9%86+%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%B1.">اطلب على واتساب</a><a class="btn" href="mailto:gaafar48434@gmail.com?subject=طلب:%20حزمة%20منشورات%20·%209">أو بالبريد</a></div>
+      </div>
+    </article>
+    <article class="pcard rv" id="board" data-rv="0">
+      <div class="shot"><img src="../assets/shop/board.jpg" alt="لوحة هوية A3: الألوان بخمسة مربعات، والعلامة، والخطوط، وشبكة الصفحة" width="1400" height="1120" loading="lazy" decoding="async"></div>
+      <div class="in">
+        <div class="head"><h3>لوحة هوية A3</h3><div class="price" dir="ltr">$14</div></div>
+        <p>الألوان والخطوط والعلامة والشبكة في ورقة واحدة تُعلَّق.</p>
+        <ul class="plist"><li>خمسة ألوان بأكوادها</li><li>اقتران الخطوط، ونبرة الكتابة، وثلاثة تركيبات للعلامة</li><li>مساحة العلامة، وشبكة 12 عمودًا مرسومة على المقاس</li></ul>
+        <div class="buy"><a class="btn solid" href="https://wa.me/201062946286?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D9%84%D9%88%D8%AD%D8%A9+%D8%A7%D9%84%D9%87%D9%88%D9%8A%D8%A9+A3+%D9%85%D9%86+%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%B1.">اطلب على واتساب</a><a class="btn" href="mailto:gaafar48434@gmail.com?subject=طلب:%20لوحة%20هوية%20A3">أو بالبريد</a></div>
+      </div>
+    </article>
+    <article class="pcard rv" id="print" data-rv="0">
+      <div class="shot"><img src="../assets/shop/print.jpg" alt="أربع قطع مطبوعة: وجه كيس، ووجه علبة، ودفتر فواتير، وبطاقة ولاء سوداء" width="1400" height="1120" loading="lazy" decoding="async"></div>
+      <div class="in">
+        <div class="head"><h3>حزمة مطبوعات</h3><div class="price" dir="ltr">$16</div></div>
+        <p>الكيس والعلبة ودفتر الفواتير وبطاقة الولاء، على علامة واحدة.</p>
+        <ul class="plist"><li>وجه كيس <span dir="ltr">180×240</span>، ووجه علبة <span dir="ltr">126×126</span></li><li>دفتر فواتير A5، وبطاقة ولاء <span dir="ltr">85×55</span></li><li>ملفات المصدر وملفات الطبع لكل قطعة</li></ul>
+        <div class="buy"><a class="btn solid" href="https://wa.me/201062946286?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%AD%D8%B2%D9%85%D8%A9+%D8%A7%D9%84%D9%85%D8%B7%D8%A8%D9%88%D8%B9%D8%A7%D8%AA+%D9%85%D9%86+%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%B1.">اطلب على واتساب</a><a class="btn" href="mailto:gaafar48434@gmail.com?subject=طلب:%20حزمة%20مطبوعات">أو بالبريد</a></div>
+      </div>
+    </article>
+    <article class="pcard wide rv" id="bundle" data-rv="0">
+      <div class="shot"><img src="../assets/shop/bundle.jpg" alt="ملصق A3 وقائمة طعام وبطاقة عمل بجانب بعض" width="1400" height="1120" loading="lazy" decoding="async"></div>
+      <div class="in">
+        <div class="head"><h3>الحزمة الكاملة</h3><div class="price" dir="ltr">$49</div></div>
+        <p>الحزم السبع كلها، بسعر أقل من مجموعها بـ 33 دولارًا.</p>
+        <ul class="plist"><li>الحزم السبع كلها في ملف واحد</li><li>سعر أقل من مجموعها بـ 33 دولارًا</li><li>تحديثات الملفات مجانًا لمدة سنة</li></ul>
+        <div class="buy"><a class="btn solid" href="https://wa.me/201062946286?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A7%D9%84%D8%AD%D8%B2%D9%85%D8%A9+%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9+%D9%85%D9%86+%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%B1.">اطلب على واتساب</a><a class="btn" href="mailto:gaafar48434@gmail.com?subject=طلب:%20الحزمة%20الكاملة">أو بالبريد</a></div>
+      </div>
+    </article>
+  </div>
+  <p class="fineprint">الخطوط في كل الحزم مجانية للاستخدام التجاري: Noto Kufi Arabic و Noto Sans Arabic و DejaVu Sans. وكل ملف يصل معه README ونص الترخيص.</p>
+</section>
+
+<section class="wrap" id="how" style="padding-top:112px">
+  <div class="shead"><h2>كيف تشتري</h2></div>
+  <div class="steps">
+      <div class="st"><div class="n">01</div><p>اختر الحزمة، واضغط اطلب.</p></div>
+      <div class="st"><div class="n">02</div><p>تفتح محادثة واتساب وفيها اسم الحزمة، فما تحتاج تكتب من الأول.</p></div>
+      <div class="st"><div class="n">03</div><p>تتفق على طريقة الدفع، وتستلم الملفات على بريدك أو على واتساب.</p></div>
+  </div>
+</section>
+
+<section class="wrap" id="terms" style="padding-top:112px">
+  <div class="shead"><h2>التسليم والاسترجاع</h2></div>
+  <div class="policy">
+      <div><h3>التسليم</h3><p>ملفات رقمية فقط، تُرسل على واتساب أو البريد بعد تأكيد الطلب. داخل أوقات العمل (<span dir="ltr">10:00–18:00</span> بتوقيت القاهرة) تصلك خلال ساعة، وخارجها في أول ساعة من اليوم التالي. لا شحن ولا مطبوعات ورقية.</p></div>
+      <div><h3>الدفع</h3><p>يُتّفق على طريقة الدفع في المحادثة قبل إرسال الملفات.</p></div>
+      <div><h3>الاسترجاع</h3><p>الملفات رقمية، فلا تُسترد بعد التسليم. لو وصل الملف ناقصًا أو تالفًا أو مختلفًا عمّا هو مكتوب هنا، أرسله مرة أخرى أو أرد المبلغ كاملًا. اكتب على واتساب خلال 14 يومًا.</p></div>
+      <div><h3>الترخيص</h3><p>الملفات لمشروعك أو لمشروع عميل واحد. لا إعادة بيع الملفات كما هي، ولا توزيعها كقالب، ولا رفعها على سوق قوالب.</p></div>
+  </div>
+</section>
+</main>
+
+<section class="wrap ctablk" id="brief">
+  <div class="shead rv" data-rv="0"><h2>محتاج حاجة على مقاسك؟</h2></div>
+  <p class="lede rv" data-rv="65">لو عايز الحزمة بعلامتك أنت، أو بمقاس مختلف، ابعت على واتساب: اسم النشاط، وبيعمل إيه، والمدينة.</p>
+  <p class="cta rv" data-rv="130"><a class="btn solid" href="https://wa.me/201062946286?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B3%D8%A3%D9%84+%D8%B9%D9%86+%D9%82%D9%88%D8%A7%D9%84%D8%A8+%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%B1.">أرسل على واتساب</a><a class="btn" href="mailto:gaafar48434@gmail.com?subject=%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2">أو بالبريد</a></p>
+</section>
+
+<footer class="site" id="contact">
+  <div class="wrap fgrid">
+    <div>
+      <div class="fbrand">
+        <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#0F1417"/><rect x="15" y="17" width="21" height="5" rx="2.5" fill="#F4F0E8"/><rect x="24" y="29.5" width="25" height="5" rx="2.5" fill="#D9542B"/><rect x="15" y="42" width="17" height="5" rx="2.5" fill="#F4F0E8"/></svg>
+        <div><div style="font-weight:700">خيط ستوديو</div><div class="lat" style="font-size:13px;color:#7C878E">Khayt Studio</div></div>
+      </div>
+      <div class="fmeta idf" style="margin-top:16px"><div class="fname">أحمد نجم</div><div class="fline"><a class="tel" href="tel:+201062946286" dir="ltr">+20 106 294 6286</a></div><div class="fline"><a class="wa" href="https://wa.me/201062946286">واتساب</a> · <a href="mailto:gaafar48434@gmail.com">gaafar48434@gmail.com</a></div><div class="fline">عربي وإنجليزي · من 10:00 إلى 18:00، توقيت القاهرة</div></div>
+    </div>
+  </div>
+</footer>
+<script src="../assets/lang.js?v=2bcfdc88"></script>
+<script src="../assets/reveal.js?v=7f9e3c64"></script>
+<script src="../assets/sound.js?v=7d6d7bcc" defer></script>
+<script src="../assets/form.js?v=ed314485" defer></script>
+<script src="../assets/tools.js?v=da0e61b3" defer></script>
+</body>
+</html>
