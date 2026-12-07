@@ -48,3 +48,6 @@ html[dir="rtl"] .proj .lede,html[dir="rtl"] .proj .disc{max-width:42ch}
 /* v27b: the English case pages carry lang=en on html, not a body class */
 html[lang="en"] main h1,html[lang="en"] .proj h1,html[lang="en"] .wrap > h1{line-height:1.12}
 html[lang="en"] h2,html[lang="en"] .shead h2,html[lang="en"] .ctablk h2{line-height:1.18}
+/* v27c: the feedback block is a single column now, buttons under the line */
+#feedback .fbwrap{display:block}
+#feedback .fbwrap .cta{display:flex;flex-wrap:wrap;gap:12px;justify-content:flex-start;margin-top:20px}
