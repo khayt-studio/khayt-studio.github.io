@@ -57,6 +57,21 @@
 <meta name="twitter:description" content="Northgate: a two-page leaflet for a physiotherapy clinic, Arabic and English, set on one grid. · Ahmed Negm, Khayt Studio">
 <meta name="twitter:image" content="https://khayt-studio.github.io/assets/share-card.png">
 <!-- /share -->
+<style>
+/* v2 */
+.heroimg{width:100%; height:auto; display:block; border-radius:8px; border:1px solid #D9D3C7}
+.hero .side .ar{font-size:15px; color:#6E7A80; margin:10px 0 0; line-height:1.6}
+.curline{margin:18px 0 0; font-size:14.5px; color:#5A666C}
+.ctablk{padding:56px 0 8px}
+.ctablk .cta{display:flex; gap:14px; margin-top:22px; flex-wrap:wrap}
+.facts{display:grid; grid-template-columns:repeat(3,1fr); gap:26px; margin:34px 0 10px;
+  border-top:1px solid #D9D3C7; padding-top:22px}
+.facts b{display:block; font-size:12px; letter-spacing:.12em; text-transform:uppercase;
+  color:#7C878E; font-weight:700; margin-bottom:8px}
+.ar .facts b, .facts.ar b{letter-spacing:0; text-transform:none; font-size:13px}
+.facts p{font-size:15.5px; line-height:1.7; margin:0}
+@media (max-width:760px){.facts{grid-template-columns:1fr; gap:18px}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -80,6 +95,9 @@
   <h1 class="rv" data-rv="65">Northgate (نورثغيت)</h1>
   <p class="lede rv" data-rv="130">A physiotherapy clinic. A two-page leaflet, Arabic and English, on one layout.</p>
   <p class="disc rv" data-rv="195">Made by the studio for itself, to show what it can deliver.</p>
+
+  <div class="facts en rv" data-rv="0"><div><b>The problem</b><p>A clinic explaining treatment in Arabic and English, with long copy drifting across the page.</p></div><div><b>The decision</b><p>Two parallel columns on one grid: Arabic right, English left, the same baseline for every line.</p></div><div><b>The scope</b><p>A two-page sheet: cover, services, prices, hours.</p></div></div>
+
   <figure class="pb wide rv" data-rv="0">
     <img src="../../assets/work/spread.jpg" alt="The Northgate leaflet: two facing pages, English on the left and Arabic on the right" width="1600" height="941" loading="lazy" decoding="async">
     <figcaption><b>The leaflet, open</b><span>Arabic on the right, English on the left.</span></figcaption>
