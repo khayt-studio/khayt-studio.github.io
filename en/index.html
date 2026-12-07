@@ -155,6 +155,21 @@ header.site .nav{height:auto; padding-block:14px}
   #work .cards .card .body, #work .cards .card.lead .body{padding:16px 18px 20px}
 }
 </style>
+<style>
+/* v9 */
+@media (min-width:901px){
+  .est{max-width:none; display:grid; align-items:start;
+    grid-template-columns:1.45fr 1fr; column-gap:56px;
+    grid-template-areas:"head total" "note total" "rows send" "sheets send"}
+  .est h3{grid-area:head}
+  .est-note{grid-area:note; max-width:none; margin-bottom:14px}
+  .est-rows{grid-area:rows; max-width:none}
+  .est-sheets{grid-area:sheets}
+  .est-out{grid-area:total; align-self:start; margin:0 0 4px; font-size:19px}
+  .est-out b{font-size:26px}
+  .est-send{grid-area:send; align-self:start; justify-self:start; margin-top:10px}
+}
+</style>
 </head>
 <body class="en">
 <a class="skip" href="#main">Skip to content</a>
