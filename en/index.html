@@ -123,6 +123,16 @@ header.site .nav{height:auto; padding-block:14px}
 /* v5 */
 @media (max-width:900px){body{background-blend-mode:soft-light}}
 </style>
+<style>
+/* v6 */
+#services{max-width:none; margin-inline:0}
+#work .cards{grid-template-columns:repeat(3,1fr)}
+#work .cards .card.lead{grid-column:span 2}
+@media (max-width:900px){
+  #work .cards{grid-template-columns:1fr}
+  #work .cards .card.lead{grid-column:auto}
+}
+</style>
 </head>
 <body class="en">
 <a class="skip" href="#main">Skip to content</a>
