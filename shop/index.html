@@ -52,10 +52,24 @@ html[dir="rtl"] .shophead h1{font-size:clamp(32px,4.5vw,62px); line-height:1.3; 
 .pcard .buy{margin-top:auto; padding-top:18px; display:flex; gap:10px; flex-wrap:wrap}
 .pcard .buy .btn{padding:11px 16px; font-size:14px}
 .pcard.wide{grid-column:1/-1}
-.pcard.wide .in{padding:26px 26px 30px}
-.pcard.wide p{max-width:70ch}
-.pcard.wide .plist{max-width:70ch}
-.pcard.wide .shot{aspect-ratio:16/9}
+.leadwrap{margin-bottom:1px}
+.pcard.lead{display:grid; grid-template-columns:1.12fr 1fr; border:1px solid var(--ink); background:var(--white)}
+.pcard.lead .shot{aspect-ratio:auto; border-bottom:0; border-inline-end:1px solid var(--rule); height:100%}
+.pcard.lead .in{padding:30px 30px 32px}
+.pcard.lead h3{font-size:26px}
+.pcard.lead .price{font-size:22px}
+.pcard.lead p{max-width:46ch}
+.pcard.lead .plist{max-width:46ch}
+.pcard .upsell{margin:14px 0 0; font-size:13.5px; line-height:1.7; color:#6E7A80; border-inline-start:2px solid var(--accent); padding-inline-start:10px}
+.pcard.lic .shot.plain{aspect-ratio:4/3; display:grid; place-items:center; background:var(--ink)}
+.pcard.lic .licmark{text-align:center; color:var(--paper)}
+.pcard.lic .licmark span{display:block; font-size:74px; line-height:1; font-family:Georgia,"DejaVu Serif",serif}
+.pcard.lic .licmark b{display:block; margin-top:10px; font-size:11px; letter-spacing:.18em; font-weight:700}
+html[dir="rtl"] .pcard.lic .licmark b{letter-spacing:0; font-size:13px}
+@media (max-width:820px){
+  .pcard.lead{grid-template-columns:1fr}
+  .pcard.lead .shot{aspect-ratio:16/9; height:auto; border-inline-end:0; border-bottom:1px solid var(--rule)}
+}
 .steps{display:grid; grid-template-columns:repeat(3,1fr); gap:26px; margin-top:8px}
 .steps .st{border-top:1px solid var(--rule2); padding-top:14px}
 .steps .n{font-size:11px; letter-spacing:.18em; color:var(--accent); font-variant-numeric:tabular-nums}
@@ -101,40 +115,56 @@ html[dir="rtl"] .policy p{max-width:44ch}
 
 <section class="wrap" id="items" style="padding-top:56px">
   <div class="shead"><h2>ما في المتجر</h2><span class="count">8 حزم</span></div>
+  <div class="leadwrap">
+    <article class="pcard lead rv" id="bundle" data-rv="0">
+      <div class="shot"><img src="../assets/shop/bundle.jpg" alt="ملصق A3 وقائمة طعام وبطاقة عمل بجانب بعض" width="1400" height="1120" loading="lazy" decoding="async"></div>
+      <div class="in">
+        <div class="head"><h3>الحزمة الكاملة</h3><div class="price" dir="ltr">$49</div></div>
+        <p>الحزم السبع كلها، بسعر أقل من مجموعها بـ 29 دولارًا.</p>
+        <ul class="plist"><li>الحزم السبع كلها في ملف واحد</li><li>سعر أقل من مجموعها بـ 29 دولارًا</li><li>تحديثات الملفات مجانًا لمدة سنة</li></ul>
+        <p class="upsell">الحزمة بداية، مش النهاية. لو عايزها بعلامتك وبمقاسك، الاستوديو يعملها.</p>
+        <div class="buy"><a class="btn solid" href="https://wa.me/201062946286?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A7%D9%84%D8%AD%D8%B2%D9%85%D8%A9+%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9+%D9%85%D9%86+%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%B1.">اطلب على واتساب</a><a class="btn" href="mailto:gaafar48434@gmail.com?subject=طلب:%20الحزمة%20الكاملة">أو بالبريد</a></div>
+      </div>
+    </article>
+  </div>
   <div class="shopgrid">
     <article class="pcard rv" id="card" data-rv="0">
       <div class="shot"><img src="../assets/shop/card.jpg" alt="بطاقة العمل على ورق فاتح: العلامة داخل مربع على اليسار، والكلمة على اليمين بخط عربي كبير" width="1400" height="1120" loading="lazy" decoding="async"></div>
       <div class="in">
-        <div class="head"><h3>بطاقة عمل <span dir="ltr">85×55</span></h3><div class="price" dir="ltr">$9</div></div>
+        <div class="head"><h3>بطاقة عمل <span dir="ltr">85×55</span></h3><div class="price" dir="ltr">$4</div></div>
         <p>وجهان، ونسختان: واحدة للورق الفاتح وواحدة للحبر الداكن.</p>
         <ul class="plist"><li>الوجه والظهر، <span dir="ltr">85×55</span> مم مع 3 مم زيادة قص</li><li>نسختان: للورق الفاتح وللحبر الداكن</li><li>SVG و PDF (RGB و CMYK) و PNG لكل وجه</li></ul>
+        <p class="upsell">الحزمة بداية، مش النهاية. لو عايزها بعلامتك وبمقاسك، الاستوديو يعملها.</p>
         <div class="buy"><a class="btn solid" href="https://wa.me/201062946286?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%AD%D8%B2%D9%85%D8%A9+%D8%A8%D8%B7%D8%A7%D9%82%D8%A9+%D8%A7%D9%84%D8%B9%D9%85%D9%84+85%C3%9755+%D9%85%D9%86+%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%B1.">اطلب على واتساب</a><a class="btn" href="mailto:gaafar48434@gmail.com?subject=طلب:%20بطاقة%20عمل%20&lt;span%20dir=&quot;ltr&quot;&gt;85×55&lt;/span&gt;">أو بالبريد</a></div>
       </div>
     </article>
     <article class="pcard rv" id="menu" data-rv="0">
       <div class="shot"><img src="../assets/shop/menu.jpg" alt="قائمة طعام عربية بعمودين، بأسماء المشروبات والأسعار" width="1400" height="1120" loading="lazy" decoding="async"></div>
       <div class="in">
-        <div class="head"><h3>قائمة طعام A4 و A5</h3><div class="price" dir="ltr">$12</div></div>
+        <div class="head"><h3>قائمة طعام A4 و A5</h3><div class="price" dir="ltr">$7</div></div>
         <p>عربية أولًا، بعمودين، وستة عشر سطرًا جاهزة للتعديل.</p>
         <ul class="plist"><li>مقاسان في الملف نفسه: A4 و A5</li><li>16 سطرًا على عمودين، ومسافات الصفوف محسوبة لتسع الصفحة</li><li>عربية أولًا، وسطر إنجليزي تحت كل اسم</li></ul>
+        <p class="upsell">الحزمة بداية، مش النهاية. لو عايزها بعلامتك وبمقاسك، الاستوديو يعملها.</p>
         <div class="buy"><a class="btn solid" href="https://wa.me/201062946286?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%AD%D8%B2%D9%85%D8%A9+%D9%82%D8%A7%D8%A6%D9%85%D8%A9+%D8%A7%D9%84%D8%B7%D8%B9%D8%A7%D9%85+A4+%D9%88+A5+%D9%85%D9%86+%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%B1.">اطلب على واتساب</a><a class="btn" href="mailto:gaafar48434@gmail.com?subject=طلب:%20قائمة%20طعام%20A4%20و%20A5">أو بالبريد</a></div>
       </div>
     </article>
     <article class="pcard rv" id="poster" data-rv="0">
       <div class="shot"><img src="../assets/shop/poster.jpg" alt="ملصقان A3 جانب بعض: واحد بخط عربي كبير، والآخر بعلامة القوس على أحمر" width="1400" height="1120" loading="lazy" decoding="async"></div>
       <div class="in">
-        <div class="head"><h3>ملصق A3</h3><div class="price" dir="ltr">$9</div></div>
+        <div class="head"><h3>ملصق A3</h3><div class="price" dir="ltr">$5</div></div>
         <p>ورقة واحدة كبيرة: تصميم يحمله الخط، وتصميم تحمله العلامة.</p>
         <ul class="plist"><li>نسختان: بالخط وبالعلامة</li><li><span dir="ltr">297×420</span> مم مع 3 مم زيادة قص</li><li>PDF جاهز للمطبعة، وPNG للمعاينة</li></ul>
+        <p class="upsell">الحزمة بداية، مش النهاية. لو عايزها بعلامتك وبمقاسك، الاستوديو يعملها.</p>
         <div class="buy"><a class="btn solid" href="https://wa.me/201062946286?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%AD%D8%B2%D9%85%D8%A9+%D8%A7%D9%84%D9%85%D9%84%D8%B5%D9%82+A3+%D9%85%D9%86+%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%B1.">اطلب على واتساب</a><a class="btn" href="mailto:gaafar48434@gmail.com?subject=طلب:%20ملصق%20A3">أو بالبريد</a></div>
       </div>
     </article>
     <article class="pcard rv" id="stickers" data-rv="0">
       <div class="shot"><img src="../assets/shop/stickers.jpg" alt="ورقة ملصقات A6 فيها ستة أقراص، وبجانبها قرصان مفردان" width="1400" height="1120" loading="lazy" decoding="async"></div>
       <div class="in">
-        <div class="head"><h3>ملصقات</h3><div class="price" dir="ltr">$7</div></div>
+        <div class="head"><h3>ملصقات</h3><div class="price" dir="ltr">$4</div></div>
         <p>قرص 50 مم، وورقة A6 فيها ستة.</p>
         <ul class="plist"><li>قرص 50 مم مفرد، وورقة A6 بستة أقراص</li><li>خط قص دائري و3 مم زيادة</li><li>PNG بخلفية شفافة لكل قرص، وSVG للتعديل</li></ul>
+        <p class="upsell">الحزمة بداية، مش النهاية. لو عايزها بعلامتك وبمقاسك، الاستوديو يعملها.</p>
         <div class="buy"><a class="btn solid" href="https://wa.me/201062946286?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%AD%D8%B2%D9%85%D8%A9+%D8%A7%D9%84%D9%85%D9%84%D8%B5%D9%82%D8%A7%D8%AA+%D9%85%D9%86+%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%B1.">اطلب على واتساب</a><a class="btn" href="mailto:gaafar48434@gmail.com?subject=طلب:%20ملصقات">أو بالبريد</a></div>
       </div>
     </article>
@@ -144,34 +174,38 @@ html[dir="rtl"] .policy p{max-width:44ch}
         <div class="head"><h3>حزمة منشورات · 9</h3><div class="price" dir="ltr">$15</div></div>
         <p>تسعة منشورات <span dir="ltr">1080×1350</span> تغطي أسبوعين من النشر.</p>
         <ul class="plist"><li>تسعة تصميمات <span dir="ltr">1080×1350</span></li><li>جملة، منتج، مواعيد، جديد، قائمة، اقتباس، خطوات، عرض، تواصل</li><li>SVG و PNG لكل منشور</li></ul>
+        <p class="upsell">الحزمة بداية، مش النهاية. لو عايزها بعلامتك وبمقاسك، الاستوديو يعملها.</p>
         <div class="buy"><a class="btn solid" href="https://wa.me/201062946286?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%AD%D8%B2%D9%85%D8%A9+%D8%A7%D9%84%D9%85%D9%86%D8%B4%D9%88%D8%B1%D8%A7%D8%AA+%D8%A7%D9%84%D8%AA%D8%B3%D8%B9%D8%A9+%D9%85%D9%86+%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%B1.">اطلب على واتساب</a><a class="btn" href="mailto:gaafar48434@gmail.com?subject=طلب:%20حزمة%20منشورات%20·%209">أو بالبريد</a></div>
       </div>
     </article>
     <article class="pcard rv" id="board" data-rv="0">
       <div class="shot"><img src="../assets/shop/board.jpg" alt="لوحة هوية A3: الألوان بخمسة مربعات، والعلامة، والخطوط، وشبكة الصفحة" width="1400" height="1120" loading="lazy" decoding="async"></div>
       <div class="in">
-        <div class="head"><h3>لوحة هوية A3</h3><div class="price" dir="ltr">$14</div></div>
+        <div class="head"><h3>لوحة هوية A3</h3><div class="price" dir="ltr">$19</div></div>
         <p>الألوان والخطوط والعلامة والشبكة في ورقة واحدة تُعلَّق.</p>
         <ul class="plist"><li>خمسة ألوان بأكوادها</li><li>اقتران الخطوط، ونبرة الكتابة، وثلاثة تركيبات للعلامة</li><li>مساحة العلامة، وشبكة 12 عمودًا مرسومة على المقاس</li></ul>
+        <p class="upsell">الحزمة بداية، مش النهاية. لو عايزها بعلامتك وبمقاسك، الاستوديو يعملها.</p>
         <div class="buy"><a class="btn solid" href="https://wa.me/201062946286?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D9%84%D9%88%D8%AD%D8%A9+%D8%A7%D9%84%D9%87%D9%88%D9%8A%D8%A9+A3+%D9%85%D9%86+%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%B1.">اطلب على واتساب</a><a class="btn" href="mailto:gaafar48434@gmail.com?subject=طلب:%20لوحة%20هوية%20A3">أو بالبريد</a></div>
       </div>
     </article>
     <article class="pcard rv" id="print" data-rv="0">
       <div class="shot"><img src="../assets/shop/print.jpg" alt="أربع قطع مطبوعة: وجه كيس، ووجه علبة، ودفتر فواتير، وبطاقة ولاء سوداء" width="1400" height="1120" loading="lazy" decoding="async"></div>
       <div class="in">
-        <div class="head"><h3>حزمة مطبوعات</h3><div class="price" dir="ltr">$16</div></div>
+        <div class="head"><h3>حزمة مطبوعات</h3><div class="price" dir="ltr">$24</div></div>
         <p>الكيس والعلبة ودفتر الفواتير وبطاقة الولاء، على علامة واحدة.</p>
         <ul class="plist"><li>وجه كيس <span dir="ltr">180×240</span>، ووجه علبة <span dir="ltr">126×126</span></li><li>دفتر فواتير A5، وبطاقة ولاء <span dir="ltr">85×55</span></li><li>ملفات المصدر وملفات الطبع لكل قطعة</li></ul>
+        <p class="upsell">الحزمة بداية، مش النهاية. لو عايزها بعلامتك وبمقاسك، الاستوديو يعملها.</p>
         <div class="buy"><a class="btn solid" href="https://wa.me/201062946286?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%AD%D8%B2%D9%85%D8%A9+%D8%A7%D9%84%D9%85%D8%B7%D8%A8%D9%88%D8%B9%D8%A7%D8%AA+%D9%85%D9%86+%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%B1.">اطلب على واتساب</a><a class="btn" href="mailto:gaafar48434@gmail.com?subject=طلب:%20حزمة%20مطبوعات">أو بالبريد</a></div>
       </div>
     </article>
-    <article class="pcard wide rv" id="bundle" data-rv="0">
-      <div class="shot"><img src="../assets/shop/bundle.jpg" alt="ملصق A3 وقائمة طعام وبطاقة عمل بجانب بعض" width="1400" height="1120" loading="lazy" decoding="async"></div>
+    <article class="pcard lic rv" id="licence" data-rv="0">
+      <div class="shot plain"><div class="licmark"><span>∞</span><b>ترخيص موسّع</b></div></div>
       <div class="in">
-        <div class="head"><h3>الحزمة الكاملة</h3><div class="price" dir="ltr">$49</div></div>
-        <p>الحزم السبع كلها، بسعر أقل من مجموعها بـ 33 دولارًا.</p>
-        <ul class="plist"><li>الحزم السبع كلها في ملف واحد</li><li>سعر أقل من مجموعها بـ 33 دولارًا</li><li>تحديثات الملفات مجانًا لمدة سنة</li></ul>
-        <div class="buy"><a class="btn solid" href="https://wa.me/201062946286?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A7%D9%84%D8%AD%D8%B2%D9%85%D8%A9+%D8%A7%D9%84%D9%83%D8%A7%D9%85%D9%84%D8%A9+%D9%85%D9%86+%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%B1.">اطلب على واتساب</a><a class="btn" href="mailto:gaafar48434@gmail.com?subject=طلب:%20الحزمة%20الكاملة">أو بالبريد</a></div>
+        <div class="head"><h3>ترخيص موسّع · أي حزمة</h3><div class="price" dir="ltr">$29</div></div>
+        <p>الترخيص العادي لمشروع واحد. الموسّع يفتح المشروع لعملاء بلا حد، بنفس الملفات.</p>
+        <ul class="plist"><li>مشاريع عملاء بلا حد، في أي وقت</li><li>يشمل كل تحديثات الملفات</li><li>يُضاف إلى أي حزمة في المتجر</li></ul>
+        <p class="upsell">يُضاف إلى الحزمة اللي تختارها.</p>
+        <div class="buy"><a class="btn solid" href="https://wa.me/201062946286?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85+%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C+%D8%B9%D8%A7%D9%8A%D8%B2+%D8%A3%D8%B3%D8%A3%D9%84+%D8%B9%D9%86+%D9%82%D9%88%D8%A7%D9%84%D8%A8+%D8%A7%D9%84%D9%85%D8%AA%D8%AC%D8%B1.">اطلب على واتساب</a><a class="btn" href="mailto:gaafar48434@gmail.com?subject=ترخيص%20موسّع">أو بالبريد</a></div>
       </div>
     </article>
   </div>
