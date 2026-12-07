@@ -176,6 +176,17 @@ header.site .nav{height:auto; padding-block:14px}
   .rtl .est{grid-template-areas:"total head" "total note" "send rows" "send sheets"}
 }
 </style>
+<style>
+/* v10 */
+.est-rows{justify-items:start; max-width:none}
+.est-rows label{gap:10px}
+.est-rows label span{margin-inline-start:10px}
+@media (min-width:901px){
+  .est{column-gap:40px}
+  .est-out{justify-self:end; text-align:start}
+  .est-send{justify-self:end}
+}
+</style>
 </head>
 <body class="rtl">
 <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
