@@ -86,6 +86,22 @@
 .facts p{font-size:15.5px; line-height:1.7; margin:0}
 @media (max-width:760px){.facts{grid-template-columns:1fr; gap:18px}}
 </style>
+<style>
+/* v3 */
+#services{max-width:760px; margin-inline-start:0; margin-inline-end:auto}
+#work{max-width:none; background:#0F1417; color:#F4F0E8; padding-block:70px; margin-top:8px}
+#work .shead h2{color:#F4F0E8}
+#work .card .body, #work .card{color:#0F1417}
+#work .wrap-in{max-width:1120px; margin-inline:auto; padding-inline:24px}
+.how{display:grid; grid-template-columns:1.25fr .75fr; gap:56px; align-items:start; margin-top:8px}
+.how-t h3{font-size:22px; margin-bottom:14px}
+.how-t p{font-size:17px; line-height:1.75; margin-bottom:12px}
+.spec{margin:0; border-top:1px solid #D9D3C7}
+.spec div{display:flex; justify-content:space-between; gap:14px; padding:9px 0; border-bottom:1px solid #D9D3C7; font-size:14.5px}
+.spec dt{color:#7C878E}
+.spec dd{margin:0; font-weight:700; text-align:end}
+@media (max-width:760px){.how{grid-template-columns:1fr; gap:26px} #work{padding-block:48px}}
+</style>
 </head>
 <body class="en">
 <a class="skip" href="#main">Skip to content</a>
@@ -110,15 +126,15 @@
 <main id="main">
 <div class="wrap hero">
   <div class="rv" data-rv="0">
-    <div class="kicker">Identity · Print · Short video · Arabic and English</div>
-    <h1 class="h1-hero">One thread runs through all of it.</h1>
-    <p class="lede">A design studio that builds the whole identity: the mark, the colour and type system, print-ready artwork, post packs and short edits. Arabic and English, with one system tying every piece together.</p>
+    <div class="kicker">Identities and print, Arabic and English</div>
+    <h1 class="h1-hero">I design the whole identity, not just a logo.</h1>
+    <p class="lede">A mark, colours and type, a card, and print files the printer can take as they are. Send the brief on WhatsApp and you get a price and a date in writing before I start.</p>
     <p class="byline"><b>أحمد نجم</b> · خيط ستوديو</p>
     <div class="cta">
       <a class="btn solid" href="#work">See the work</a>
       <a class="btn" href="https://wa.me/201062946286">Message on WhatsApp</a>
     </div>
-    <p class="avail"><span class="dot" aria-hidden="true"></span>One project at a time, and there is room right now.</p>
+    <p class="avail"><span class="dot" aria-hidden="true"></span>One project at a time. There is room now.</p>
   </div>
   <div class="side rv" data-rv="65">
     <img class="heroimg" src="../assets/cases/bunn-lead.jpg" alt="The Bunn identity: the mark in an arch on a green ground of coffee beans, with the colour board and pattern beside it" width="1200" height="750" loading="eager" fetchpriority="high" decoding="async">
@@ -129,7 +145,7 @@
 <div class="wrap"><hr class="rule"></div>
 
 <section class="wrap" id="work">
-  <div class="shead rv" data-rv="0"><h2>Selected work</h2><div class="n">01</div></div>
+  <div class="shead rv" data-rv="0"><h2>Work from the studio</h2></div>
   <div class="cards compact">
     <a class="card lead rv" href="work/bunn.html" data-rv="0">
       <div class="thumb"><img src="../assets/cases/bunn-lead.jpg" alt="The Bunn identity board: the mark inside an arch on a green ground of coffee beans, with the colour board and pattern beside it" width="1200" height="750" loading="eager" decoding="async" fetchpriority="high"></div>
@@ -156,11 +172,11 @@
   <p style="margin-top:20px"><a href="work.html" style="border-bottom:1px solid var(--accent);padding-bottom:2px">All work</a></p>
 </section>
 <section class="wrap" id="services">
-  <div class="shead rv" data-rv="0"><h2>What we make</h2><div class="n">02</div></div>
+  <div class="shead rv" data-rv="0"><h2>Prices</h2></div>
   <div class="packs">
     <article class="pack rv" data-rv="0">
       <div class="pk-top"><span class="num">01</span><h3>Complete visual identity</h3><span class="pk-price"><span class="cur">$</span>150</span></div>
-      <p class="pk-lede">A mark, a colour and type system, an identity board, a card, and three post templates.</p>
+      <p class="pk-lede">A mark, colours and type, the identity board, a card, and 3 post templates.</p>
       <ul class="pk-list">
         <li>The mark in three lockups: horizontal, stacked, and the mark alone</li>
         <li>Colours with their codes, and the contrast ratio of every pair</li>
@@ -177,7 +193,7 @@
     </article>
     <article class="pack rv" data-rv="65">
       <div class="pk-top"><span class="num">02</span><h3>Print pack</h3><span class="pk-price"><span class="cur">$</span>110</span></div>
-      <p class="pk-lede">Six print pieces ready for the printer, from the price list to the bag face.</p>
+      <p class="pk-lede">Six printed pieces, ready for the printer as they are.</p>
       <ul class="pk-list">
         <li>A price list or menu, A4 or A5</li>
         <li>A business card, 85×55</li>
@@ -194,7 +210,7 @@
     </article>
     <article class="pack rv" data-rv="130">
       <div class="pk-top"><span class="num">03</span><h3>Sheet cleanup</h3><span class="pk-price"><span class="cur">$</span>35<span class="per">per sheet</span></span></div>
-      <p class="pk-lede">One sheet, one pass, and totals that match their source again.</p>
+      <p class="pk-lede">One sheet, one pass, and the numbers match the source again.</p>
       <ul class="pk-list">
         <li>Duplicates removed, columns unified under one header row</li>
         <li>Dates and numbers in one format each</li>
@@ -245,15 +261,25 @@
     <a class="btn solid est-send" href="mailto:gaafar48434@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9">Send this request</a>
   </form>
   <p class="curline">Payment in Egyptian pounds is available at the day's rate.</p>
-  <p class="pk-more">Also: post packs, short edits, and bilingual design.</p>
+  <p class="pk-more">I also do post packs and short edits.</p>
 </section>
 
 <section class="wrap">
-  <div class="shead rv" data-rv="0"><h2>How a project runs</h2><div class="n">03</div></div>
-  <div class="steps">
-    <div class="step rv" data-rv="0"><div class="n">Step 01</div><h3>Brief</h3><p>You get the scope, the price and the dates. No work starts before you agree to what is written.</p></div>
-    <div class="step rv" data-rv="65"><div class="n">Step 02</div><h3>Presentation</h3><p>One or two rounds of changes, then final files in the formats you ask for.</p></div>
-    <div class="step rv" data-rv="130"><div class="n">Step 03</div><h3>Delivery</h3><p>Source files, print-ready artwork and post packs. Everything written down, from the first round to delivery.</p></div>
+  <div class="shead rv" data-rv="0"><h2>How it works</h2></div>
+  <div class="how">
+    <div class="how-t rv" data-rv="0">
+      <h3>The way it runs</h3>
+      <p>You send the brief on WhatsApp: the business name, what it does, the city, and when you need it.</p>
+      <p>I answer with a price and a date in writing. You agree, I start.</p>
+      <p>Two rounds of changes, then the final files.</p>
+    </div>
+    <dl class="spec rv" data-rv="65">
+      <div><dt>Card</dt><dd>85×55 mm, 250 gsm</dd></div>
+      <div><dt>Printer bleed</dt><dd>3 mm every side</dd></div>
+      <div><dt>Colour</dt><dd>CMYK, crop marks</dd></div>
+      <div><dt>Images</dt><dd>300 dpi at final size</dd></div>
+      <div><dt>Identity board</dt><dd>A3</dd></div>
+    </dl>
   </div>
   <p class="note">Any work outside the agreed scope is priced in writing before it starts.</p>
 
@@ -283,7 +309,7 @@
 </main>
 
 <section class="wrap" id="faq">
-  <div class="shead rv" data-rv="0"><h2>Questions before you write</h2><div class="n">04</div></div>
+  <div class="shead rv" data-rv="0"><h2>Questions before you write</h2></div>
   <div class="faq">
     <details class="rv" data-rv="0"><summary>How long does a project take?</summary><p>Ten working days for an identity, seven for a print pack, three for a sheet cleanup. The clock starts the day the brief and the material arrive, and the dates are written into the quote before work begins.</p></details>
     <details class="rv" data-rv="65"><summary>What do I send before work starts?</summary><p>The business name in Arabic and Latin, what it does, the city, two or three references you like or hate, and the date you need.</p></details>
@@ -296,7 +322,7 @@
 </section>
 
 <section class="wrap" id="feedback">
-  <div class="shead rv" data-rv="0"><h2>Tell us what you think</h2><div class="n">05</div></div>
+  <div class="shead rv" data-rv="0"><h2>Tell us what you think</h2></div>
   <div class="fbwrap">
     <form class="fbform rv" data-rv="0" action="mailto:gaafar48434@gmail.com" method="post"
           enctype="text/plain" data-mail="gaafar48434@gmail.com" data-subject="Site feedback"
@@ -315,8 +341,8 @@
 </section>
 
 <section class="wrap ctablk" id="brief">
-  <div class="shead rv" data-rv="0"><h2>Have a project?</h2><div class="n">06</div></div>
-  <p class="lede rv" data-rv="65">Send the brief on WhatsApp: the business name, what it does, the city, and the date you need it by. The answer comes back as a written proposal: scope, price, dates.</p>
+  <div class="shead rv" data-rv="0"><h2>Want to start?</h2></div>
+  <p class="lede rv" data-rv="65">Send a WhatsApp with the business name, what it does, the city, and when you need it. You get a price and a date in writing.</p>
   <p class="cta rv" data-rv="130"><a class="btn solid" href="https://wa.me/201062946286">Send the brief on WhatsApp</a><a class="btn" href="mailto:gaafar48434@gmail.com?subject=Brief">Or by email</a></p>
 </section>
 

@@ -86,6 +86,22 @@
 .facts p{font-size:15.5px; line-height:1.7; margin:0}
 @media (max-width:760px){.facts{grid-template-columns:1fr; gap:18px}}
 </style>
+<style>
+/* v3 */
+#services{max-width:760px; margin-inline-start:0; margin-inline-end:auto}
+#work{max-width:none; background:#0F1417; color:#F4F0E8; padding-block:70px; margin-top:8px}
+#work .shead h2{color:#F4F0E8}
+#work .card .body, #work .card{color:#0F1417}
+#work .wrap-in{max-width:1120px; margin-inline:auto; padding-inline:24px}
+.how{display:grid; grid-template-columns:1.25fr .75fr; gap:56px; align-items:start; margin-top:8px}
+.how-t h3{font-size:22px; margin-bottom:14px}
+.how-t p{font-size:17px; line-height:1.75; margin-bottom:12px}
+.spec{margin:0; border-top:1px solid #D9D3C7}
+.spec div{display:flex; justify-content:space-between; gap:14px; padding:9px 0; border-bottom:1px solid #D9D3C7; font-size:14.5px}
+.spec dt{color:#7C878E}
+.spec dd{margin:0; font-weight:700; text-align:end}
+@media (max-width:760px){.how{grid-template-columns:1fr; gap:26px} #work{padding-block:48px}}
+</style>
 </head>
 <body class="rtl">
 <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
@@ -110,15 +126,15 @@
 <main id="main">
 <div class="wrap hero">
   <div class="rv" data-rv="0">
-    <div class="kicker">هوية · مطبوعات · فيديو قصير · عربي وإنجليزي</div>
-    <h1 class="h1-hero">خيط واحد يمشي في كل الشغل.</h1>
-    <p class="lede">استوديو تصميم يبني الهوية كاملة: العلامة، ولوحة الألوان والخط، والمطبوعات الجاهزة للطبع، وحزم المنشورات، والمونتاج القصير. عربي وإنجليزي، ونظام واحد يربط كل قطعة.</p>
+    <div class="kicker">بصمم هويات ومطبوعات، عربي وإنجليزي</div>
+    <h1 class="h1-hero">بصمم الهوية كلها، مش لوجو وخلاص.</h1>
+    <p class="lede">شعار، وألوان وخط، وكرت، ومطبوعات جاهزة تروح للمطبعة من غير تعديل. تبعتلي الموجز على واتساب، وأرد عليك بسعر ومدة مكتوبين قبل ما أبدأ.</p>
     <p class="byline"><b>أحمد نجم</b> · خيط ستوديو</p>
     <div class="cta">
       <a class="btn solid" href="#work">شاهد الأعمال</a>
       <a class="btn" href="https://wa.me/201062946286">كلّمنا على واتساب</a>
     </div>
-    <p class="avail"><span class="dot" aria-hidden="true"></span>نأخذ مشروعًا واحدًا في الوقت الواحد، والمكان متاح الآن.</p>
+    <p class="avail"><span class="dot" aria-hidden="true"></span>بشتغل على مشروع واحد في المرة. فيه مكان دلوقتي.</p>
   </div>
   <div class="side rv" data-rv="65">
     <img class="heroimg" src="assets/cases/bunn-lead.jpg" alt="هوية بُنّ: العلامة داخل قوس على خلفية خضراء بحبات القهوة، وبجانبها لوحة الألوان والنقشة" width="1200" height="750" loading="eager" fetchpriority="high" decoding="async">
@@ -129,7 +145,7 @@
 <div class="wrap"><hr class="rule"></div>
 
 <section class="wrap" id="work">
-  <div class="shead rv" data-rv="0"><h2>نماذج من العمل</h2><div class="n">01</div></div>
+  <div class="shead rv" data-rv="0"><h2>شغل من الاستوديو</h2></div>
   <div class="cards compact">
     <a class="card lead rv" href="work/bunn.html" data-rv="0">
       <div class="thumb"><img src="assets/cases/bunn-lead.jpg" alt="لوحة هوية بُنّ: العلامة داخل قوس على خلفية خضراء بحبات القهوة، وبجانبها لوحة الألوان والنقشة" width="1200" height="750" loading="eager" decoding="async" fetchpriority="high"></div>
@@ -156,62 +172,62 @@
   <p style="margin-top:20px"><a href="work.html" style="border-bottom:1px solid var(--accent);padding-bottom:2px">كل الأعمال</a></p>
 </section>
 <section class="wrap" id="services">
-  <div class="shead rv" data-rv="0"><h2>ما نصنعه</h2><div class="n">02</div></div>
+  <div class="shead rv" data-rv="0"><h2>الأسعار</h2></div>
   <div class="packs">
     <article class="pack rv" data-rv="0">
       <div class="pk-top"><span class="num">01</span><h3>هوية بصرية كاملة</h3><span class="pk-price"><span class="cur">$</span>150</span></div>
-      <p class="pk-lede">علامة، ونظام ألوان وخط، ولوحة هوية، وبطاقة، وثلاثة قوالب منشورات.</p>
+      <p class="pk-lede">شعار، وألوان وخط، ولوحة الهوية، وكرت، و3 قوالب بوستات.</p>
       <ul class="pk-list">
-        <li>العلامة بثلاث صيغ: أفقية، ومكدَّسة، والعلامة وحدها</li>
-        <li>ألوان بأكوادها، ونسب التباين بين كل زوج</li>
-        <li>خطان، بمقاساتهما وأوزانهما، عربي ولاتيني</li>
-        <li>لوحة هوية A3، وبطاقة عمل جاهزة للطبع</li>
-        <li>ثلاثة قوالب منشورات 1080×1350 بالنظام نفسه</li>
+        <li>الشعار بثلاث صيغ: أفقي، ومكدس، والشعار لوحده</li>
+        <li>الألوان بأكوادها، ونسبة التباين بين كل لونين</li>
+        <li>خطين بمقاساتهم وأوزانهم، عربي ولاتيني</li>
+        <li>لوحة هوية A3، وكرت جاهز للمطبعة</li>
+        <li>3 قوالب بوستات 1080×1350 بنفس النظام</li>
       </ul>
       <dl class="pk-meta">
         <div><dt>المدة</dt><dd>عشرة أيام عمل</dd></div>
         <div><dt>التعديلات</dt><dd>جولتان</dd></div>
-        <div><dt>تناسب</dt><dd>مشروعًا يفتح قريبًا، أو علامة تُراجع نفسها</dd></div>
+        <div><dt>تناسب</dt><dd>حد فاتح مشروع، أو عنده هوية وعايز يرتبها</dd></div>
       </dl>
       <a class="btn pk-cta" href="mailto:gaafar48434@gmail.com?subject=%D8%B9%D8%B1%D8%B6%20%D9%87%D9%88%D9%8A%D8%A9">اطلب عرضًا</a>
     </article>
     <article class="pack rv" data-rv="65">
       <div class="pk-top"><span class="num">02</span><h3>حزمة مطبوعات</h3><span class="pk-price"><span class="cur">$</span>110</span></div>
-      <p class="pk-lede">ست قطع مطبوعة جاهزة للمطبعة، من قائمة الأسعار إلى وجه الكيس.</p>
+      <p class="pk-lede">ست قطع مطبوعة، جاهزة تروح للمطبعة من غير تعديل.</p>
       <ul class="pk-list">
-        <li>قائمة أسعار أو منيو، A4 أو A5</li>
-        <li>بطاقة عمل 85×55</li>
-        <li>ملصق دائري 50 مم، وملصق A3</li>
-        <li>وجه كيس ورقي، ووجه علبة</li>
-        <li>القطع نفسها PNG للشاشة</li>
+        <li>منيو أو قائمة أسعار، A4 أو A5</li>
+        <li>كرت 85×55</li>
+        <li>استيكر دايرة 50 مم، واستيكر A3</li>
+        <li>وش شنطة ورق، ووش علبة</li>
+        <li>نفس القطع PNG للشاشة</li>
       </ul>
       <dl class="pk-meta">
         <div><dt>المدة</dt><dd>سبعة أيام عمل</dd></div>
         <div><dt>التعديلات</dt><dd>جولتان</dd></div>
-        <div><dt>تناسب</dt><dd>من عنده هوية ويحتاج مطبوعاته جاهزة للمطبعة</dd></div>
+        <div><dt>تناسب</dt><dd>حد عنده هوية ومحتاج مطبوعاته</dd></div>
       </dl>
       <a class="btn pk-cta" href="mailto:gaafar48434@gmail.com?subject=%D8%B9%D8%B1%D8%B6%20%D9%85%D8%B7%D8%A8%D9%88%D8%B9%D8%A7%D8%AA">اطلب عرضًا</a>
     </article>
     <article class="pack rv" data-rv="130">
       <div class="pk-top"><span class="num">03</span><h3>تنظيف جدول</h3><span class="pk-price"><span class="cur">$</span>35<span class="per">للجدول</span></span></div>
-      <p class="pk-lede">جدول واحد، وتمريرة واحدة، وأرقام تعود تطابق مصدرها.</p>
+      <p class="pk-lede">جدول واحد، ومرة واحدة، والأرقام ترجع تطابق المصدر.</p>
       <ul class="pk-list">
-        <li>التكرار يُحذف، والأعمدة تُوحَّد تحت سطر واحد</li>
-        <li>التواريخ والأرقام بصيغة واحدة لكل نوع</li>
-        <li>الصفوف التي تحتاج قرارًا تُعلَّم في عمود جديد ولا تُحذف</li>
-        <li>الإجمالي يُطابَق على المصدر</li>
-        <li>ملف xlsx نظيف، وورقة واحدة فيها ما دخل وما خرج</li>
+        <li>التكرار بيتشال، والأعمدة بتتوحد</li>
+        <li>التواريخ والأرقام بصيغة واحدة</li>
+        <li>الصفوف اللي محتاجة قرار بتتعلم في عمود جديد، ومش بتتشال</li>
+        <li>الإجمالي بيتطابق على المصدر</li>
+        <li>ملف xlsx نضيف، وورقة فيها دخل إيه وخرج إيه</li>
       </ul>
       <dl class="pk-meta">
         <div><dt>المدة</dt><dd>ثلاثة أيام عمل</dd></div>
         <div><dt>التعديلات</dt><dd>تمريرة واحدة</dd></div>
-        <div><dt>تناسب</dt><dd>من عنده جدول يكرر نفسه ولا يثق في أرقامه</dd></div>
+        <div><dt>تناسب</dt><dd>حد عنده جدول بيكرر نفسه</dd></div>
       </dl>
       <a class="btn pk-cta" href="mailto:gaafar48434@gmail.com?subject=%D8%B9%D8%B1%D8%B6%20%D8%AA%D9%86%D8%B8%D9%8A%D9%81%20%D8%AC%D8%AF%D8%A7%D9%88%D9%84">اطلب عرضًا</a>
     </article>
   </div>
   
-  <p class="pk-note">الأسعار بالدولار. الطبع والتوصيل ليسا ضمن السعر.</p>
+  <p class="pk-note">الأسعار بالدولار. الطبع والتوصيل مش داخلين في السعر.</p>
 
   <div class="cmpwrap" role="region" aria-labelledby="cmp-cap" tabindex="0">
     <table class="cmp">
@@ -245,15 +261,25 @@
     <a class="btn solid est-send" href="mailto:gaafar48434@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9">أرسل هذا الطلب</a>
   </form>
   <p class="curline">الدفع بالجنيه المصري متاح على سعر اليوم.</p>
-  <p class="pk-more">وأيضًا: حزم منشورات، ومونتاج قصير، وتصميم ثنائي اللغة.</p>
+  <p class="pk-more">وبعمل كمان حزم بوستات، ومونتاج قصير.</p>
 </section>
 
 <section class="wrap">
-  <div class="shead rv" data-rv="0"><h2>كيف يسير المشروع</h2><div class="n">03</div></div>
-  <div class="steps">
-    <div class="step rv" data-rv="0"><div class="n">الخطوة 01</div><h3>الموجز</h3><p>نرسل لك النطاق، والسعر، والمواعيد. لا يبدأ عمل قبل أن توافق على المكتوب.</p></div>
-    <div class="step rv" data-rv="65"><div class="n">الخطوة 02</div><h3>العرض</h3><p>جولة أو جولتان من التعديلات، ثم ملفات نهائية بالصيغ التي تطلبها.</p></div>
-    <div class="step rv" data-rv="130"><div class="n">الخطوة 03</div><h3>التسليم</h3><p>ملفات مصدر، ومطبوعات جاهزة، وحزم منشورات. كل شيء مكتوب من أول جولة إلى التسليم.</p></div>
+  <div class="shead rv" data-rv="0"><h2>إزاي بنشتغل</h2></div>
+  <div class="how">
+    <div class="how-t rv" data-rv="0">
+      <h3>الطريقة</h3>
+      <p>تبعتلي الموجز على واتساب: اسم النشاط، وبيعمل إيه، والمدينة، وامتى محتاجه.</p>
+      <p>أرد عليك بسعر ومدة مكتوبين. توافق، أبدأ.</p>
+      <p>جولتين تعديل، وبعدهم الملفات النهائية.</p>
+    </div>
+    <dl class="spec rv" data-rv="65">
+      <div><dt>الكرت</dt><dd>85×55 مم، ورق 250 جرام</dd></div>
+      <div><dt>الزيادة للمطبعة</dt><dd>3 مم من كل ناحية</dd></div>
+      <div><dt>الألوان</dt><dd>CMYK، وعلامات قص</dd></div>
+      <div><dt>الصور</dt><dd>300 dpi على المقاس النهائي</dd></div>
+      <div><dt>لوحة الهوية</dt><dd>A3</dd></div>
+    </dl>
   </div>
   <p class="note">أي شغل خارج النطاق المتفق عليه يُسعَّر كتابةً قبل أن يبدأ.</p>
 
@@ -283,20 +309,20 @@
 </main>
 
 <section class="wrap" id="faq">
-  <div class="shead rv" data-rv="0"><h2>أسئلة قبل أن تكتب</h2><div class="n">04</div></div>
+  <div class="shead rv" data-rv="0"><h2>أسئلة قبل أن تكتب</h2></div>
   <div class="faq">
-    <details class="rv" data-rv="0"><summary>كم يستغرق المشروع؟</summary><p>الهوية عشرة أيام عمل، وحزمة المطبوعات سبعة، وتنظيف الجدول ثلاثة. المدة تبدأ من يوم وصول الموجز والمواد، وتُكتب في العرض قبل البدء.</p></details>
-    <details class="rv" data-rv="65"><summary>ماذا أرسل قبل أن يبدأ الشغل؟</summary><p>اسم النشاط بالعربي وباللاتيني، وما يفعله، والمدينة، ومرجعان أو ثلاثة تحبها أو تكرهها، والموعد الذي تحتاجه.</p></details>
-    <details class="rv" data-rv="130"><summary>هل تعملون بالإنجليزية؟</summary><p>نعم. الموقع مكتوب بالعربية والإنجليزية، والملفات تُسلَّم باللغتين عند الطلب.</p></details>
-    <details class="rv" data-rv="195"><summary>كم جولة تعديل؟</summary><p>جولتان في كل مشروع: الأولى على الاتجاه، والثانية على التفاصيل. ما بعدهما شغل جديد بموجزه.</p></details>
+    <details class="rv" data-rv="0"><summary>بياخد وقت قد إيه؟</summary><p>الهوية 10 أيام عمل، والمطبوعات 7، والجدول 3. المدة بتبدأ من يوم ما توصلني المواد، وبتتكتب في العرض.</p></details>
+    <details class="rv" data-rv="65"><summary>أبعت إيه الأول؟</summary><p>اسم النشاط بالعربي وباللاتيني، وبيعمل إيه، والمدينة، ومرجع أو اتنين بتحبهم، وامتى محتاجه.</p></details>
+    <details class="rv" data-rv="130"><summary>بتشتغل بالإنجليزي؟</summary><p>أيوه. الموقع بالعربي والإنجليزي، والملفات بتتسلم بالاتنين لو طلبت.</p></details>
+    <details class="rv" data-rv="195"><summary>كام تعديل؟</summary><p>جولتين: واحدة على الاتجاه، وواحدة على التفاصيل. بعدهم أي شغل جديد بيبقى بموجزه.</p></details>
     <details class="rv" data-rv="260"><summary>من يملك الملفات؟</summary><p>أنت، عند اكتمال الدفع: ملفات المصدر، وPDF جاهز للطبع، والخطوط مرخَّصة باسمك.</p></details>
-    <details class="rv" data-rv="325"><summary>هل تعملون مع عملاء خارج مصر؟</summary><p>نعم، عن بُعد. الموجز والمراجعات تُكتب، والملفات تُسلَّم إلكترونيًا، والدفع كما يُتفق عليه في العرض.</p></details>
-    <details class="rv" data-rv="390"><summary>كيف يُحدَّد السعر؟</summary><p>سعر ثابت للنطاق، مكتوب في العرض قبل أن يبدأ أي شغل، ولا يتغيّر إلا إذا تغيّر النطاق بطلب منك.</p></details>
+    <details class="rv" data-rv="325"><summary>بتشتغل برة مصر؟</summary><p>أيوه، عن بعد. كل حاجة بتتكتب، والملفات بتتبعت أونلاين.</p></details>
+    <details class="rv" data-rv="390"><summary>السعر بيتحدد إزاي؟</summary><p>سعر ثابت مكتوب في العرض. مش بيتغير غير لو النطاق اتغير بطلب منك.</p></details>
   </div>
 </section>
 
 <section class="wrap" id="feedback">
-  <div class="shead rv" data-rv="0"><h2>قل لنا رأيك</h2><div class="n">05</div></div>
+  <div class="shead rv" data-rv="0"><h2>قل لنا رأيك</h2></div>
   <div class="fbwrap">
     <form class="fbform rv" data-rv="0" action="mailto:gaafar48434@gmail.com" method="post"
           enctype="text/plain" data-mail="gaafar48434@gmail.com" data-subject="رأي في الموقع"
@@ -315,8 +341,8 @@
 </section>
 
 <section class="wrap ctablk" id="brief">
-  <div class="shead rv" data-rv="0"><h2>عندك مشروع؟</h2><div class="n">06</div></div>
-  <p class="lede rv" data-rv="65">أرسل الموجز على واتساب: اسم النشاط، وما يفعله، والمدينة، والموعد الذي تحتاجه. الرد يأتي بالعرض المكتوب: النطاق، والسعر، والمواعيد.</p>
+  <div class="shead rv" data-rv="0"><h2>عايز تبدأ؟</h2></div>
+  <p class="lede rv" data-rv="65">ابعت على واتساب: اسم النشاط، وبيعمل إيه، والمدينة، وامتى محتاجه. هرد عليك بسعر ومدة مكتوبين.</p>
   <p class="cta rv" data-rv="130"><a class="btn solid" href="https://wa.me/201062946286">أرسل الموجز على واتساب</a><a class="btn" href="mailto:gaafar48434@gmail.com?subject=%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2">أو بالبريد</a></p>
 </section>
 
