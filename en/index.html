@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Khayt Studio · Identity, print and short video, Arabic and English</title>
 <meta name="description" content="Khayt Studio is a small design and editing studio working in Arabic and English: visual identities, print-ready artwork, post packs and short edits. Fixed scope, fixed price.">
-<link rel="stylesheet" href="../assets/style.css?v=bc160e04">
+<link rel="stylesheet" href="../assets/style.css?v=720b5d93">
 <link rel="stylesheet" href="../assets/ui.css?v=56d2beca">
 <link rel="stylesheet" href="../assets/motion.css?v=00ab8f9f">
-<link rel="stylesheet" href="../assets/en.css?v=50ca99ce">
+<link rel="stylesheet" href="../assets/en.css?v=3c1e0627">
 <script>
 (function(d){
   if(!('IntersectionObserver' in window))return;
@@ -28,6 +28,7 @@
 #work,#services,#contact{scroll-margin-top:96px}
 @media (max-width:600px){#work,#services,#contact{scroll-margin-top:120px}}
 </style>
+<link rel="stylesheet" href="../assets/print.css?v=ad1e3efe" media="print">
 <!-- share -->
 <link rel="canonical" href="https://khayt-studio.github.io/en/">
 <link rel="alternate" hreflang="ar" href="https://khayt-studio.github.io/">
@@ -54,15 +55,16 @@
 <!-- /share -->
 </head>
 <body class="en">
+<a class="skip" href="#main">Skip to content</a>
 <header class="site">
   <div class="wrap nav">
     <a class="brand" href="index.html">
       <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#0F1417"/><rect x="15" y="17" width="21" height="5" rx="2.5" fill="#F4F0E8"/><rect x="24" y="29.5" width="25" height="5" rx="2.5" fill="#D9542B"/><rect x="15" y="42" width="17" height="5" rx="2.5" fill="#F4F0E8"/></svg>
       <span>
-        <span class="nm">Khayt Studio <span dir="rtl" lang="ar">· خيط ستوديو</span></span>
+        <span class="nm">خيط ستوديو <span lang="en" dir="ltr">· Khayt Studio</span></span>
       </span>
     </a>
-    <nav class="links">
+    <nav class="links" aria-label="Navigation">
       <a href="#work">Work</a>
       <a href="#services">Services</a>
       <a href="mailto:gaafar48434@gmail.com">Contact</a>
@@ -72,7 +74,7 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <div class="wrap hero">
   <div class="rv" data-rv="0">
     <div class="kicker">Identity · Print · Short video · Arabic and English</div>
@@ -82,6 +84,7 @@
       <a class="btn solid" href="#work">See the work</a>
       <a class="btn" href="mailto:gaafar48434@gmail.com?subject=Brief">Send the brief</a>
     </div>
+    <p class="avail"><span class="dot" aria-hidden="true"></span>One project at a time, and there is room right now.</p>
   </div>
   <div class="side rv" data-rv="65">
     <div class="ar">Every piece comes off the same thread.</div>
@@ -95,7 +98,7 @@
   <div class="shead rv" data-rv="0"><h2>What we make</h2><div class="n">01</div></div>
   <div class="packs">
     <article class="pack rv" data-rv="0">
-      <div class="pk-top"><span class="num">01</span><h3>Complete visual identity</h3></div>
+      <div class="pk-top"><span class="num">01</span><h3>Complete visual identity</h3><span class="pk-price"><span class="cur">$</span>190</span></div>
       <p class="pk-lede">A mark, a colour and type system, an identity board, a card, and three post templates.</p>
       <ul class="pk-list">
         <li>The mark in three lockups: horizontal, stacked, and the mark alone</li>
@@ -112,7 +115,7 @@
       <a class="btn pk-cta" href="mailto:gaafar48434@gmail.com?subject=%D8%B9%D8%B1%D8%B6%20%D9%87%D9%88%D9%8A%D8%A9">Ask for a quote</a>
     </article>
     <article class="pack rv" data-rv="65">
-      <div class="pk-top"><span class="num">02</span><h3>Print pack</h3></div>
+      <div class="pk-top"><span class="num">02</span><h3>Print pack</h3><span class="pk-price"><span class="cur">$</span>140</span></div>
       <p class="pk-lede">Six print pieces ready for the printer, from the price list to the bag face.</p>
       <ul class="pk-list">
         <li>A price list or menu, A4 or A5</li>
@@ -129,7 +132,7 @@
       <a class="btn pk-cta" href="mailto:gaafar48434@gmail.com?subject=%D8%B9%D8%B1%D8%B6%20%D9%85%D8%B7%D8%A8%D9%88%D8%B9%D8%A7%D8%AA">Ask for a quote</a>
     </article>
     <article class="pack rv" data-rv="130">
-      <div class="pk-top"><span class="num">03</span><h3>Sheet cleanup</h3></div>
+      <div class="pk-top"><span class="num">03</span><h3>Sheet cleanup</h3><span class="pk-price"><span class="cur">$</span>45<span class="per">per sheet</span></span></div>
       <p class="pk-lede">One sheet, one pass, and totals that match their source again.</p>
       <ul class="pk-list">
         <li>Duplicates removed, columns unified under one header row</li>
@@ -146,6 +149,40 @@
       <a class="btn pk-cta" href="mailto:gaafar48434@gmail.com?subject=%D8%B9%D8%B1%D8%B6%20%D8%AA%D9%86%D8%B8%D9%8A%D9%81%20%D8%AC%D8%AF%D8%A7%D9%88%D9%84">Ask for a quote</a>
     </article>
   </div>
+  
+  <p class="pk-note">Prices are in US dollars. Printing and delivery are not included.</p>
+
+  <div class="cmpwrap" role="region" aria-labelledby="cmp-cap" tabindex="0">
+    <table class="cmp">
+      <caption id="cmp-cap">The three packages, side by side</caption>
+      <thead>
+        <tr><th scope="col"><span aria-hidden="true">—</span><span class="sr">Package</span></th>
+        <th scope="col">Complete visual identity</th><th scope="col">Print pack</th><th scope="col">Sheet cleanup</th></tr>
+      </thead>
+      <tbody>
+        <tr><th scope="row">Price</th><td>$190</td><td>$140</td><td>$45 per sheet</td></tr>
+        <tr><th scope="row">Timeline</th><td>Ten working days</td><td>Seven working days</td><td>Three working days</td></tr>
+        <tr><th scope="row">Revisions</th><td>Two rounds</td><td>Two rounds</td><td>One pass</td></tr>
+        <tr><th scope="row">You receive</th><td>Source files, plus SVG, PDF and PNG</td><td>Six print-ready PDFs, plus PNG for screen</td><td>A clean .xlsx, and a page of what went in and out</td></tr>
+        <tr><th scope="row">Fits</th><td>A business opening soon</td><td>Anyone who has the identity and needs the print</td><td>A sheet whose numbers you no longer trust</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <form class="est" hidden aria-labelledby="est-h">
+    <h3 id="est-h">Work out the total</h3>
+    <p class="est-note">Pick what you need. The total is the listed prices added up, and anything outside the scope is quoted in writing before it starts.</p>
+    <div class="est-rows">
+      <label><input type="checkbox" name="p" value="190">Complete visual identity <span>$190</span></label>
+      <label><input type="checkbox" name="p" value="140">Print pack <span>$140</span></label>
+      <label><input type="checkbox" name="p" value="45">Sheet cleanup <span>$45</span></label>
+    </div>
+    <div class="est-sheets"><label for="est-sheets" id="est-sheets-l">Number of sheets</label>
+      <input id="est-sheets" type="number" min="1" max="5" step="1" value="1" inputmode="numeric">
+      <span class="hint">up to 500 rows per sheet</span></div>
+    <p class="est-out">Total: <b data-total>$0</b></p>
+    <a class="btn solid est-send" href="mailto:gaafar48434@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9">Send this request</a>
+  </form>
   <p class="pk-more">Also: post packs, short edits, and bilingual design.</p>
 </section>
 
@@ -185,23 +222,23 @@
   <div class="shead rv" data-rv="0"><h2>Selected work</h2><div class="n">03</div></div>
   <div class="cards compact">
     <a class="card lead rv" href="work/bunn.html" data-rv="0">
-      <div class="thumb"><img src="../assets/cases/bunn-lead.jpg" alt="The Bunn identity board: the mark inside an arch on a green ground of coffee beans, with the colour board and pattern beside it"></div>
+      <div class="thumb"><img src="../assets/cases/bunn-lead.jpg" alt="The Bunn identity board: the mark inside an arch on a green ground of coffee beans, with the colour board and pattern beside it" width="1200" height="750" loading="eager" decoding="async" fetchpriority="high"></div>
       <div class="body"><div class="tag">Imagined client</div><h3>Bunn identity <span class="arb" dir="rtl" lang="ar">(بُنّ)</span></h3><p>A complete identity for a coffee roastery in Port Said: mark, identity board, storefront, menu, cup and posts.</p><div class="meta"><span>Visual identity</span><span>7 pieces</span></div></div>
     </a>
     <a class="card rv" href="work/khamira.html" data-rv="65">
-      <div class="thumb"><img src="../assets/cases/khamira-card.jpg" alt="A one-colour kraft bag: the wheat ear and the word on the face, the description on the side"></div>
+      <div class="thumb"><img src="../assets/cases/khamira-card.jpg" alt="A one-colour kraft bag: the wheat ear and the word on the face, the description on the side" width="1080" height="1350" loading="lazy" decoding="async"></div>
       <div class="body"><div class="tag">Imagined client</div><h3>Khamira identity <span class="arb" dir="rtl" lang="ar">(خميرة)</span></h3><p>A complete identity for a bakery in Port Said: mark, colour and type board, usage sheet, two signs, bag, box, sticker, card and price list.</p><div class="meta"><span>Visual identity</span><span>10 pieces</span></div></div>
     </a>
     <a class="card rv" href="work/fenjan.html" data-rv="130">
-      <div class="thumb"><img src="../assets/cases/card-01.png" alt="Fenjan A3 poster: «Roasted every three days» in large Arabic type, the mark on a dark band at the foot of the sheet"></div>
+      <div class="thumb"><img src="../assets/cases/card-01.jpg" alt="Fenjan A3 poster: «Roasted every three days» in large Arabic type, the mark on a dark band at the foot of the sheet" width="1080" height="1350" loading="lazy" decoding="async"></div>
       <div class="body"><div class="tag">Imagined client</div><h3>Fenjan print pack <span class="arb" dir="rtl" lang="ar">(فنجان)</span></h3><p>A print pack for a roastery: A3 poster, price list, card, 50 mm sticker, gift box and print sheet.</p><div class="meta"><span>Print</span><span>6 pieces</span></div></div>
     </a>
     <a class="card rv" href="work/northgate.html" data-rv="195">
-      <div class="thumb"><img src="../assets/cases/card-03.png" alt="The Northgate physiotherapy leaflet card"></div>
+      <div class="thumb"><img src="../assets/cases/card-03.jpg" alt="The Northgate physiotherapy leaflet card" width="1080" height="1350" loading="lazy" decoding="async"></div>
       <div class="body"><div class="tag">Imagined client</div><h3>Northgate leaflet <span class="arb" dir="rtl" lang="ar">(نورثغيت)</span></h3><p>A two-page leaflet for a physiotherapy clinic, Arabic and English on one grid.</p><div class="meta"><span>Bilingual</span><span>Editorial</span></div></div>
     </a>
     <a class="card rv" href="work/sheet-rescue.html" data-rv="260">
-      <div class="thumb"><img src="../assets/cases/card-04.png" alt="The Sheet Rescue service card"></div>
+      <div class="thumb"><img src="../assets/cases/card-04.jpg" alt="The Sheet Rescue service card" width="1080" height="1350" loading="lazy" decoding="async"></div>
       <div class="body"><div class="tag">A sample of our own</div><h3>Sheet Rescue</h3><p>A record-cleaning sample: 208 rows in, 8 duplicates removed, 6 rows flagged for review, 194 out clean.</p><div class="meta"><span>Data</span><span>Sheets</span></div></div>
     </a>
   </div>
@@ -257,5 +294,6 @@
 <script src="../assets/reveal.js?v=7f9e3c64"></script>
 <script src="../assets/sound.js?v=7d6d7bcc" defer></script>
 <script src="../assets/form.js?v=ed314485" defer></script>
+<script src="../assets/tools.js?v=91985a60" defer></script>
 </body>
 </html>

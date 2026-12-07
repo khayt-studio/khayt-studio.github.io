@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Work · Khayt Studio</title>
 <meta name="description" content="Five projects made by the studio: the Bunn identity, a bakery identity, the Fenjan print pack, the Northgate leaflet and a sheet cleanup. Four are for an imagined client, the fifth is a sample of our own work.">
-<link rel="stylesheet" href="../assets/style.css?v=bc160e04">
+<link rel="stylesheet" href="../assets/style.css?v=720b5d93">
 <link rel="stylesheet" href="../assets/ui.css?v=56d2beca">
 <link rel="stylesheet" href="../assets/motion.css?v=00ab8f9f">
-<link rel="stylesheet" href="../assets/en.css?v=50ca99ce">
+<link rel="stylesheet" href="../assets/en.css?v=3c1e0627">
 <script>
 (function(d){
   if(!('IntersectionObserver' in window))return;
@@ -26,6 +26,7 @@
   nav.links{flex:0 0 100%; gap:20px; font-size:14px}
 }
 </style>
+<link rel="stylesheet" href="../assets/print.css?v=ad1e3efe" media="print">
 <!-- share -->
 <link rel="canonical" href="https://khayt-studio.github.io/en/work.html">
 <link rel="alternate" hreflang="ar" href="https://khayt-studio.github.io/work.html">
@@ -52,14 +53,15 @@
 <!-- /share -->
 </head>
 <body class="en">
+<a class="skip" href="#main">Skip to content</a>
 <header class="site">
   <div class="wrap nav">
     <a class="brand" href="index.html">
       <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#0F1417"/><rect x="15" y="17" width="21" height="5" rx="2.5" fill="#F4F0E8"/><rect x="24" y="29.5" width="25" height="5" rx="2.5" fill="#D9542B"/><rect x="15" y="42" width="17" height="5" rx="2.5" fill="#F4F0E8"/></svg>
-      <span><span class="nm">Khayt Studio <span dir="rtl" lang="ar">· خيط ستوديو</span></span></span>
+      <span><span class="nm">خيط ستوديو <span lang="en" dir="ltr">· Khayt Studio</span></span></span>
     </a>
-    <nav class="links">
-      <a class="on" href="work.html">Work</a>
+    <nav class="links" aria-label="Navigation">
+      <a class="on" aria-current="page" href="work.html">Work</a>
       <a href="index.html#services">Services</a>
       <a href="mailto:gaafar48434@gmail.com">Contact</a>
       <a class="lang" href="../work.html" hreflang="ar" lang="ar" data-lang="ar">ع</a>
@@ -68,7 +70,7 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <div class="wrap" style="padding-top:28px; padding-bottom:8px">
   <div class="kicker">Work</div>
   <h1 style="margin:16px 0 0">Five projects.</h1>
@@ -76,25 +78,33 @@
 </div>
 
 <section class="wrap" style="padding-top:36px">
-  <div class="workgrid">
-    <a class="card lead rv" href="work/bunn.html" data-rv="0">
-      <div class="thumb"><img src="../assets/cases/bunn-lead.jpg" alt="The Bunn identity board: the mark inside an arch on a green ground of coffee beans, with the colour board and pattern beside it"></div>
+  <div class="filters" hidden aria-label="Filter the work">
+      <button type="button" class="chip" data-f="all" aria-pressed="true">All <span>5</span></button>
+      <button type="button" class="chip" data-f="id" aria-pressed="false">Visual identity <span>2</span></button>
+      <button type="button" class="chip" data-f="print" aria-pressed="false">Print <span>1</span></button>
+      <button type="button" class="chip" data-f="bi" aria-pressed="false">Bilingual <span>1</span></button>
+      <button type="button" class="chip" data-f="data" aria-pressed="false">Data <span>1</span></button>
+    </div>
+    <p class="filters-status" role="status" aria-live="polite" hidden></p>
+    <div class="workgrid">
+    <a class="card lead rv" href="work/bunn.html" data-cat="id" data-rv="0">
+      <div class="thumb"><img src="../assets/cases/bunn-lead.jpg" alt="The Bunn identity board: the mark inside an arch on a green ground of coffee beans, with the colour board and pattern beside it" width="1200" height="750" loading="eager" decoding="async" fetchpriority="high"></div>
       <div class="body"><div class="tag">Imagined client</div><h3>Bunn identity <span class="arb" dir="rtl" lang="ar">(بُنّ)</span></h3><p>A complete identity for a coffee roastery in Port Said: mark, identity board, storefront, menu, cup and posts.</p><div class="meta"><span>Visual identity</span><span>7 pieces</span></div></div>
     </a>
-    <a class="card rv" href="work/khamira.html" data-rv="65">
-      <div class="thumb"><img src="../assets/cases/khamira-card.jpg" alt="A one-colour kraft bag: the wheat ear and the word on the face, the description on the side"></div>
+    <a class="card rv" href="work/khamira.html" data-cat="id" data-rv="65">
+      <div class="thumb"><img src="../assets/cases/khamira-card.jpg" alt="A one-colour kraft bag: the wheat ear and the word on the face, the description on the side" width="1080" height="1350" loading="lazy" decoding="async"></div>
       <div class="body"><div class="tag">Imagined client</div><h3>Khamira identity <span class="arb" dir="rtl" lang="ar">(خميرة)</span></h3><p>A complete identity for a bakery in Port Said: mark, colour and type board, usage sheet, two signs, bag, box, sticker, card and price list.</p><div class="meta"><span>Visual identity</span><span>10 pieces</span></div></div>
     </a>
-    <a class="card rv" href="work/fenjan.html" data-rv="130">
-      <div class="thumb"><img src="../assets/cases/card-01.png" alt="Fenjan A3 poster: «Roasted every three days» in large Arabic type, the mark on a dark band at the foot of the sheet"></div>
+    <a class="card rv" href="work/fenjan.html" data-cat="print" data-rv="130">
+      <div class="thumb"><img src="../assets/cases/card-01.jpg" alt="Fenjan A3 poster: «Roasted every three days» in large Arabic type, the mark on a dark band at the foot of the sheet" width="1080" height="1350" loading="lazy" decoding="async"></div>
       <div class="body"><div class="tag">Imagined client</div><h3>Fenjan print pack <span class="arb" dir="rtl" lang="ar">(فنجان)</span></h3><p>A print pack for a roastery: A3 poster, price list, card, 50 mm sticker, gift box and print sheet.</p><div class="meta"><span>Print</span><span>6 pieces</span></div></div>
     </a>
-    <a class="card rv" href="work/northgate.html" data-rv="195">
-      <div class="thumb"><img src="../assets/cases/card-03.png" alt="The Northgate physiotherapy leaflet card"></div>
+    <a class="card rv" href="work/northgate.html" data-cat="bi" data-rv="195">
+      <div class="thumb"><img src="../assets/cases/card-03.jpg" alt="The Northgate physiotherapy leaflet card" width="1080" height="1350" loading="lazy" decoding="async"></div>
       <div class="body"><div class="tag">Imagined client</div><h3>Northgate leaflet <span class="arb" dir="rtl" lang="ar">(نورثغيت)</span></h3><p>A two-page leaflet for a physiotherapy clinic, Arabic and English on one grid.</p><div class="meta"><span>Bilingual</span><span>Editorial</span></div></div>
     </a>
     <a class="card rv" href="work/sheet-rescue.html" data-rv="260">
-      <div class="thumb"><img src="../assets/cases/card-04.png" alt="The Sheet Rescue service card"></div>
+      <div class="thumb"><img src="../assets/cases/card-04.jpg" alt="The Sheet Rescue service card" width="1080" height="1350" loading="lazy" decoding="async"></div>
       <div class="body"><div class="tag">A sample of our own</div><h3>Sheet Rescue</h3><p>A record-cleaning sample: 208 rows in, 8 duplicates removed, 6 rows flagged for review, 194 out clean.</p><div class="meta"><span>Data</span><span>Sheets</span></div></div>
     </a>
   </div>
@@ -117,5 +127,6 @@
 <script src="../assets/reveal.js?v=7f9e3c64"></script>
 <script src="../assets/sound.js?v=7d6d7bcc" defer></script>
 <script src="../assets/form.js?v=ed314485" defer></script>
+<script src="../assets/tools.js?v=91985a60" defer></script>
 </body>
 </html>

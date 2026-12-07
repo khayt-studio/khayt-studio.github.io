@@ -59,3 +59,8 @@ html[lang="en"] body, body.en{
 .en .pk-top .num{letter-spacing:.16em}
 .en .pk-meta{font-size:13px}
 .en .faq summary{font-size:17px}
+
+/* v3 ltr fixes */
+.skip{left:10px;right:auto}
+.pk-price{margin-left:auto;margin-right:0}
+.est-rows label span{margin-left:auto;margin-right:0}

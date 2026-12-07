@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>أعمالنا · خيط ستوديو</title>
 <meta name="description" content="خمسة مشاريع صنعها الاستوديو: هوية بُنّ، وحزمة هوية لمخبز، وحزمة فنجان للمطبوعات، ومطوية نورثغيت، وتنظيف جداول. أربعة منها لعميل متخيَّل، والخامس نموذج من عملنا.">
-<link rel="stylesheet" href="assets/style.css?v=bc160e04">
+<link rel="stylesheet" href="assets/style.css?v=720b5d93">
 <link rel="stylesheet" href="assets/rtl.css?v=c9d47b79">
 <link rel="stylesheet" href="assets/ui.css?v=56d2beca">
 <link rel="stylesheet" href="assets/motion.css?v=00ab8f9f">
@@ -26,6 +26,7 @@
   nav.links{flex:0 0 100%; gap:20px; font-size:14px}
 }
 </style>
+<link rel="stylesheet" href="assets/print.css?v=ad1e3efe" media="print">
 <!-- share -->
 <link rel="canonical" href="https://khayt-studio.github.io/work.html">
 <link rel="alternate" hreflang="ar" href="https://khayt-studio.github.io/work.html">
@@ -52,14 +53,15 @@
 <!-- /share -->
 </head>
 <body class="rtl">
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
 <header class="site">
   <div class="wrap nav">
     <a class="brand" href="index.html">
       <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#0F1417"/><rect x="15" y="17" width="21" height="5" rx="2.5" fill="#F4F0E8"/><rect x="24" y="29.5" width="25" height="5" rx="2.5" fill="#D9542B"/><rect x="15" y="42" width="17" height="5" rx="2.5" fill="#F4F0E8"/></svg>
-      <span><span class="nm">خيط ستوديو <span>· Khayt Studio</span></span></span>
+      <span><span class="nm">خيط ستوديو <span lang="en" dir="ltr">· Khayt Studio</span></span></span>
     </a>
-    <nav class="links">
-      <a class="on" href="work.html">أعمالنا</a>
+    <nav class="links" aria-label="التنقل">
+      <a class="on" aria-current="page" href="work.html">أعمالنا</a>
       <a href="index.html#services">الخدمات</a>
       <a href="mailto:gaafar48434@gmail.com">تواصل</a>
       <a class="lang" href="en/work.html" hreflang="en" lang="en" data-lang="en">EN</a>
@@ -68,7 +70,7 @@
   </div>
 </header>
 
-<main>
+<main id="main">
 <div class="wrap" style="padding-top:28px; padding-bottom:8px">
   <div class="kicker">أعمالنا</div>
   <h1 style="margin:16px 0 0">خمسة مشاريع.</h1>
@@ -76,25 +78,33 @@
 </div>
 
 <section class="wrap" style="padding-top:36px">
-  <div class="workgrid">
-    <a class="card lead rv" href="work/bunn.html" data-rv="0">
-      <div class="thumb"><img src="assets/cases/bunn-lead.jpg" alt="لوحة هوية بُنّ: العلامة داخل قوس على خلفية خضراء بحبات القهوة، وبجانبها لوحة الألوان والنقشة"></div>
+  <div class="filters" hidden aria-label="تصفية الأعمال">
+      <button type="button" class="chip" data-f="all" aria-pressed="true">الكل <span>5</span></button>
+      <button type="button" class="chip" data-f="id" aria-pressed="false">هوية بصرية <span>2</span></button>
+      <button type="button" class="chip" data-f="print" aria-pressed="false">مطبوعات <span>1</span></button>
+      <button type="button" class="chip" data-f="bi" aria-pressed="false">ثنائي اللغة <span>1</span></button>
+      <button type="button" class="chip" data-f="data" aria-pressed="false">بيانات <span>1</span></button>
+    </div>
+    <p class="filters-status" role="status" aria-live="polite" hidden></p>
+    <div class="workgrid">
+    <a class="card lead rv" href="work/bunn.html" data-cat="id" data-rv="0">
+      <div class="thumb"><img src="assets/cases/bunn-lead.jpg" alt="لوحة هوية بُنّ: العلامة داخل قوس على خلفية خضراء بحبات القهوة، وبجانبها لوحة الألوان والنقشة" width="1200" height="750" loading="eager" decoding="async" fetchpriority="high"></div>
       <div class="body"><div class="tag">عميل متخيَّل</div><h3>هوية بُنّ</h3><p>هوية كاملة لمقهى في بورسعيد: علامة، ولوحة هوية، وواجهة، وقائمة، وكوب، ومنشورات.</p><div class="meta"><span>هوية بصرية</span><span>7 قطع</span></div></div>
     </a>
-    <a class="card rv" href="work/khamira.html" data-rv="65">
-      <div class="thumb"><img src="assets/cases/khamira-card.jpg" alt="كيس كرافت بلون واحد: السنبلة والكلمة على الوجه، والوصف على الجانب"></div>
+    <a class="card rv" href="work/khamira.html" data-cat="id" data-rv="65">
+      <div class="thumb"><img src="assets/cases/khamira-card.jpg" alt="كيس كرافت بلون واحد: السنبلة والكلمة على الوجه، والوصف على الجانب" width="1080" height="1350" loading="lazy" decoding="async"></div>
       <div class="body"><div class="tag">عميل متخيَّل</div><h3>هوية خميرة</h3><p>هوية كاملة لمخبز في بورسعيد: علامة، ولوحة ألوان وخط، وورقة استخدام، ولافتتان، وحقيبة، وعلبة، وملصق، وبطاقة، وقائمة أسعار.</p><div class="meta"><span>هوية بصرية</span><span>10 قطع</span></div></div>
     </a>
-    <a class="card rv" href="work/fenjan.html" data-rv="130">
-      <div class="thumb"><img src="assets/cases/card-01.png" alt="ملصق فنجان A3: «بن محمّص · كل ثلاثة أيام» بخط عربي كبير، والشعار على شريط داكن أسفل الورقة"></div>
+    <a class="card rv" href="work/fenjan.html" data-cat="print" data-rv="130">
+      <div class="thumb"><img src="assets/cases/card-01.jpg" alt="ملصق فنجان A3: «بن محمّص · كل ثلاثة أيام» بخط عربي كبير، والشعار على شريط داكن أسفل الورقة" width="1080" height="1350" loading="lazy" decoding="async"></div>
       <div class="body"><div class="tag">عميل متخيَّل</div><h3>حزمة فنجان للمطبوعات</h3><p>حزمة مطبوعات لمحمصة: ملصق A3، وقائمة أسعار، وبطاقة، وملصق 50 مم، وعلبة، وورقة طباعة.</p><div class="meta"><span>مطبوعات</span><span>6 قطع</span></div></div>
     </a>
-    <a class="card rv" href="work/northgate.html" data-rv="195">
-      <div class="thumb"><img src="assets/cases/card-03.png" alt="بطاقة مطوية نورثغيت للعلاج الطبيعي"></div>
+    <a class="card rv" href="work/northgate.html" data-cat="bi" data-rv="195">
+      <div class="thumb"><img src="assets/cases/card-03.jpg" alt="بطاقة مطوية نورثغيت للعلاج الطبيعي" width="1080" height="1350" loading="lazy" decoding="async"></div>
       <div class="body"><div class="tag">عميل متخيَّل</div><h3>مطوية نورثغيت</h3><p>مطوية من صفحتين لعيادة علاج طبيعي، عربي وإنجليزي على شبكة واحدة.</p><div class="meta"><span>ثنائي اللغة</span><span>تحريري</span></div></div>
     </a>
     <a class="card rv" href="work/sheet-rescue.html" data-rv="260">
-      <div class="thumb"><img src="assets/cases/card-04.png" alt="بطاقة خدمة تنظيف الجداول"></div>
+      <div class="thumb"><img src="assets/cases/card-04.jpg" alt="بطاقة خدمة تنظيف الجداول" width="1080" height="1350" loading="lazy" decoding="async"></div>
       <div class="body"><div class="tag">نموذج من عملنا</div><h3>تنظيف الجداول</h3><p>نموذج تنظيف سجلات: 208 صفًا دخلت، و8 تكرارات أُزيلت، و6 صفوف عُلِّمت للمراجعة، و194 صفًا خرجت نظيفة.</p><div class="meta"><span>بيانات</span><span>جداول</span></div></div>
     </a>
   </div>
@@ -117,5 +127,6 @@
 <script src="assets/reveal.js?v=7f9e3c64"></script>
 <script src="assets/sound.js?v=7d6d7bcc" defer></script>
 <script src="assets/form.js?v=ed314485" defer></script>
+<script src="assets/tools.js?v=91985a60" defer></script>
 </body>
 </html>
