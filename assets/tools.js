@@ -14,7 +14,7 @@
           for (var i = 0; i < boxes.length; i++) {
             if (!boxes[i].checked) continue;
             var v = parseInt(boxes[i].value, 10) || 0;
-            if (v === 45) {
+            if (v === 35) {
               var k = Math.max(1, Math.min(5, parseInt(sheets && sheets.value, 10) || 1));
               total += v * k;
               picked.push(boxes[i].closest('label').textContent.replace(/\s*\$\d+\s*$/, '').trim());
@@ -23,7 +23,7 @@
           out.textContent = fmt(total);
           if (send) {
             var body = picked.length ? picked.join(' · ') : '';
-            if (sheets && sheets.value && est.querySelector('input[value="45"]').checked) {
+            if (sheets && sheets.value && est.querySelector('input[value="35"]').checked) {
               body += ' · ' + sheets.previousElementSibling.textContent.trim() + ': ' + sheets.value;
             }
             body += ' · ' + out.parentNode.textContent.replace(/\s+/g, ' ').trim();
