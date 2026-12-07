@@ -209,7 +209,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,[
 .avail{display:flex;align-items:center;gap:10px;margin:26px 0 0;font-size:14.5px;color:#2A3439}
 .avail .dot{width:7px;height:7px;border-radius:50%;background:#D9542B;
   box-shadow:0 0 0 4px rgba(217,84,43,.14);flex:0 0 auto}
-.pk-price{margin-inline-start:auto;font-size:21px;font-weight:600;color:#0F1417;
+.pk-price{direction:ltr;unicode-bidi:isolate;margin-inline-start:auto;font-size:21px;font-weight:600;color:#0F1417;
   font-variant-numeric:tabular-nums;white-space:nowrap}
 .pk-price .cur{font-size:13px;font-weight:500;color:#7C878E;margin-inline-end:1px}
 .pk-price .per{font-size:12px;font-weight:500;color:#7C878E;margin-inline-start:5px}
@@ -224,7 +224,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,[
 .est{margin:32px 0 0;padding:22px 22px 20px;border:1px solid #E2DCD0;border-radius:14px;background:#FAF7F1}
 .est h3{margin:0 0 6px;font-size:17px}
 .est-note{margin:0 0 16px;font-size:13px;color:#7C878E}
-.est-rows{display:grid;gap:10px}
+.est-rows{display:grid;gap:10px;max-width:540px}
 .est-rows label{display:flex;align-items:center;gap:10px;font-size:15px;cursor:pointer}
 .est-rows label span{margin-inline-start:auto;color:#7C878E;font-size:14px;font-variant-numeric:tabular-nums}
 .est-rows input{width:17px;height:17px;accent-color:#D9542B;flex:0 0 auto}
@@ -233,7 +233,7 @@ a:focus-visible,button:focus-visible,summary:focus-visible,input:focus-visible,[
   border-radius:8px;background:#fff;text-align:center}
 .est-sheets .hint{font-size:12.5px;color:#7C878E}
 .est-out{margin:18px 0 0;font-size:17px;display:flex;align-items:baseline;gap:8px}
-.est-out b{font-size:22px;font-variant-numeric:tabular-nums}
+.est-out b{font-size:22px;direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums}
 .est-send{margin-top:16px}
 .filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px}
 .chip{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;font:inherit;font-size:13.5px;
