@@ -146,6 +146,15 @@ header.site .nav{height:auto; padding-block:14px}
   #work .cards .card.lead{grid-column:auto}
 }
 </style>
+<style>
+/* v8 */
+@media (max-width:600px){
+  #work .cards .card, #work .cards .card.lead{flex-direction:column}
+  #work .cards .card .thumb, #work .cards .card.lead .thumb{flex:0 0 auto; width:100%;
+    aspect-ratio:4/5; border-inline-end:0; border-bottom:1px solid var(--rule)}
+  #work .cards .card .body, #work .cards .card.lead .body{padding:16px 18px 20px}
+}
+</style>
 </head>
 <body class="en">
 <a class="skip" href="#main">Skip to content</a>
