@@ -1,0 +1,45 @@
+/* English edition. The base sheets were written for Latin type and then
+   re-tuned for Arabic in rtl.css and home.css; this file puts the Latin
+   setting back: Latin first, tighter leading, no Arabic letter-spacing. */
+html[lang="en"] body, body.en{
+  font-family:"Carlito","DejaVu Sans",sans-serif;
+  direction:ltr; text-align:left; line-height:1.62;
+}
+.en h1,.en .h1-hero,.en h2,.en h3{letter-spacing:-.015em}
+.en .h1-hero{line-height:1.05; max-width:17ch}
+.en h1{line-height:1.08}
+.en h2{line-height:1.15}
+.en h3{line-height:1.25}
+.en p,.en .lede{line-height:1.62}
+.en .kicker{letter-spacing:.16em; text-transform:uppercase; font-size:11px}
+.en .lede{max-width:56ch}
+.en .note{line-height:1.6}
+.en .disc{line-height:1.6}
+/* header: brand, links and the switch on one line */
+.en a.lang{font-family:"Carlito","DejaVu Sans",sans-serif;font-size:13px;color:var(--grey,#7C878E);
+  border:1px solid var(--rule2,#C9C3B6);padding:3px 9px;letter-spacing:.06em;line-height:1.4}
+.en a.lang:hover{border-color:var(--ink,#0F1417);color:var(--ink,#0F1417)}
+.en a.lang:focus-visible{outline:2px solid var(--accent,#D9542B);outline-offset:3px}
+.en .brand .nm span{font-family:"Carlito","DejaVu Sans",sans-serif;font-size:14px}
+/* case pages (home.css base) */
+.en .proj h1{line-height:1.02}
+.en .proj .lede{line-height:1.55;max-width:62ch}
+.en .pb figcaption b,.en .prow figcaption b{line-height:1.3}
+.en .pb figcaption span,.en .prow figcaption span{line-height:1.45}
+.en footer .in{line-height:1.6}
+.en .topbar .lang{margin-left:auto}
+.en .topbar .brand .word{letter-spacing:-.01em}
+.en .pclose .pt{line-height:1.2}
+.en .counts .cc span{letter-spacing:.15em}
+@media (max-width:820px){
+  .en .proj .lede{line-height:1.5}
+  .en .h1-hero{max-width:12ch}
+}
+/* the hero callout is Arabic-set in the base sheet: Latin it back */
+.en .hero .side .ar,.en .hero .side .ar2{
+  font-family:inherit; direction:ltr; text-align:left;
+  font-size:22px; line-height:1.3; margin:0 0 12px;
+}
+.en .hero .side .ar2{font-size:14px; line-height:1.6; color:var(--grey,#7C878E); margin-top:2px}
+/* the counts strip reads left to right in English, so the arrow turns round */
+.en .counts .arw svg{transform:scaleX(-1)}
