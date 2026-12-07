@@ -133,6 +133,19 @@ header.site .nav{height:auto; padding-block:14px}
   #work .cards .card.lead{grid-column:auto}
 }
 </style>
+<style>
+/* v7 */
+.wrap.hero{padding-inline:32px}
+#work .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
+#work .cards .card.lead{grid-column:span 2}
+#work .cards .card{min-width:0}
+#work .cards .card .body, #work .cards .card .thumb{min-width:0}
+@media (max-width:900px){
+  .wrap.hero{padding-inline:20px}
+  #work .cards{grid-template-columns:minmax(0,1fr)}
+  #work .cards .card.lead{grid-column:auto}
+}
+</style>
 </head>
 <body class="rtl">
 <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
