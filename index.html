@@ -195,6 +195,22 @@ header.site .nav{height:auto; padding-block:14px}
   .est-send{justify-self:start}
 }
 </style>
+<style>
+/* v12 */
+@media (min-width:901px){
+  .est{grid-template-columns:1fr 1fr; column-gap:48px; justify-content:stretch;
+    grid-template-areas:"head total" "note total" "rows send" "sheets send" ". facts"}
+  .est-facts{grid-area:facts; align-self:start; margin-top:18px; display:grid; gap:10px; font-size:15px; color:#2A3439}
+  .est-facts p{margin:0; line-height:1.6}
+  .rtl .est{grid-template-areas:"total head" "total note" "send rows" "send sheets" "facts ."}
+  .est-out{justify-self:start}
+  .est-send{justify-self:start}
+}
+@media (max-width:900px){
+  .est-facts{display:grid; gap:10px; margin-top:16px; font-size:15px; color:#2A3439}
+  .est-facts p{margin:0; line-height:1.6}
+}
+</style>
 </head>
 <body class="rtl">
 <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
@@ -320,7 +336,7 @@ header.site .nav{height:auto; padding-block:14px}
     </article>
   </div>
   
-  <p class="pk-note">الأسعار بالدولار. الطبع والتوصيل مش داخلين في السعر.</p>
+  
 
   <div class="cmpwrap" role="region" aria-labelledby="cmp-cap" tabindex="0">
     <table class="cmp">
@@ -352,8 +368,9 @@ header.site .nav{height:auto; padding-block:14px}
       <span class="hint">حتى 500 صف للجدول الواحد</span></div>
     <p class="est-out">الإجمالي: <b data-total>$0</b></p>
     <a class="btn solid est-send" href="mailto:gaafar48434@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9">أرسل هذا الطلب</a>
+  <div class="est-facts"><p>الأسعار بالدولار. الطبع والتوصيل مش داخلين في السعر.</p><p>الدفع بالجنيه المصري متاح على سعر اليوم.</p></div>
   </form>
-  <p class="curline">الدفع بالجنيه المصري متاح على سعر اليوم.</p>
+  
   <p class="pk-more">وبعمل كمان حزم بوستات، ومونتاج قصير.</p>
 </section>
 

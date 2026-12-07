@@ -195,6 +195,22 @@ header.site .nav{height:auto; padding-block:14px}
   .est-send{justify-self:start}
 }
 </style>
+<style>
+/* v12 */
+@media (min-width:901px){
+  .est{grid-template-columns:1fr 1fr; column-gap:48px; justify-content:stretch;
+    grid-template-areas:"head total" "note total" "rows send" "sheets send" ". facts"}
+  .est-facts{grid-area:facts; align-self:start; margin-top:18px; display:grid; gap:10px; font-size:15px; color:#2A3439}
+  .est-facts p{margin:0; line-height:1.6}
+  .rtl .est{grid-template-areas:"total head" "total note" "send rows" "send sheets" "facts ."}
+  .est-out{justify-self:start}
+  .est-send{justify-self:start}
+}
+@media (max-width:900px){
+  .est-facts{display:grid; gap:10px; margin-top:16px; font-size:15px; color:#2A3439}
+  .est-facts p{margin:0; line-height:1.6}
+}
+</style>
 </head>
 <body class="en">
 <a class="skip" href="#main">Skip to content</a>
@@ -320,7 +336,7 @@ header.site .nav{height:auto; padding-block:14px}
     </article>
   </div>
   
-  <p class="pk-note">Prices are in US dollars. Printing and delivery are not included.</p>
+  
 
   <div class="cmpwrap" role="region" aria-labelledby="cmp-cap" tabindex="0">
     <table class="cmp">
@@ -352,8 +368,9 @@ header.site .nav{height:auto; padding-block:14px}
       <span class="hint">up to 500 rows per sheet</span></div>
     <p class="est-out">Total: <b data-total>$0</b></p>
     <a class="btn solid est-send" href="mailto:gaafar48434@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9">Send this request</a>
+  <div class="est-facts"><p>Prices are in US dollars. Printing and delivery are not included.</p><p>Payment in Egyptian pounds is available at the day's rate.</p></div>
   </form>
-  <p class="curline">Payment in Egyptian pounds is available at the day's rate.</p>
+  
   <p class="pk-more">I also do post packs and short edits.</p>
 </section>
 
