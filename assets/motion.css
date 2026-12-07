@@ -62,20 +62,20 @@ body.rtl .btn:not(.solid):hover{background:rgba(15,20,23,.07);border-color:#0F14
 .js .shead{position:relative;border-top-color:transparent}
 .js .shead::before{
   content:"";position:absolute;left:0;right:0;top:-1px;height:1px;background:#0F1417;
-  transform-origin:right center;transition:transform .7s cubic-bezier(.22,.61,.36,1)}
+  transform-origin:right center;transition:transform .4s cubic-bezier(.22,.61,.36,1)}
 .js .shead.rv:not(.in)::before{transform:scaleX(0)}
 .js .shead.rv.in::before{transform:scaleX(1)}
 .js .shead h2,.js .proj h1{
-  transition:clip-path .62s cubic-bezier(.22,.61,.36,1),
-             transform .62s cubic-bezier(.22,.61,.36,1)}
+  transition:clip-path .4s cubic-bezier(.22,.61,.36,1),
+             transform .4s cubic-bezier(.22,.61,.36,1)}
 .js .shead.rv:not(.in) h2,.js .proj h1.rv:not(.in){
   clip-path:inset(100% 0 0 0);transform:translateY(14px)}
 .js .shead.rv.in h2,.js .proj h1.rv.in{clip-path:inset(0);transform:none}
 
 /* ---------- scroll reveal ---------- */
 .js .rv{opacity:0;transform:translateY(16px);
-  transition:opacity .52s cubic-bezier(.22,.61,.36,1),
-             transform .52s cubic-bezier(.22,.61,.36,1),
+  transition:opacity .34s cubic-bezier(.22,.61,.36,1),
+             transform .34s cubic-bezier(.22,.61,.36,1),
              translate .16s cubic-bezier(.22,.61,.36,1)}
 .js .rv.in{opacity:1;transform:none}
 .js .rv.shead{opacity:1;transform:none;transition:none}
@@ -83,11 +83,11 @@ body.rtl .btn:not(.solid):hover{background:rgba(15,20,23,.07);border-color:#0F14
 
 /* cards rise 12px and their image settles from 1.04 to exactly 1 */
 .js .rv.card{transform:translateY(12px);
-  transition:opacity .62s cubic-bezier(.22,.61,.36,1),
-             transform .62s cubic-bezier(.22,.61,.36,1)}
+  transition:opacity .4s cubic-bezier(.22,.61,.36,1),
+             transform .4s cubic-bezier(.22,.61,.36,1)}
 .js .rv.card.in{transform:none}
 .js .rv .thumb img{transform:scale(1.04);
-  transition:transform .7s cubic-bezier(.22,.61,.36,1)}
+  transition:transform .4s cubic-bezier(.22,.61,.36,1)}
 .js .rv.in .thumb img{transform:scale(1)}
 
 /* Sheet Rescue: the duplicates strike out one after another as the table
@@ -109,4 +109,15 @@ body.rtl .btn:not(.solid):hover{background:rgba(15,20,23,.07);border-color:#0F14
   .js .rv .thumb img{transform:none!important}
   .card,.card .thumb img,.btn,.fmeta a,.fmail,.svc,
   nav.links a::after,.topbar nav a::after,.js .shead h2,.js .proj h1{transition:none!important}
+}
+
+/* ---------- press: the control moves down a hair under the finger ---------- */
+.btn,a.lang,.snd{transition:transform .12s cubic-bezier(.22,.61,.36,1),
+  background-color .16s cubic-bezier(.22,.61,.36,1),
+  border-color .16s cubic-bezier(.22,.61,.36,1),
+  color .16s cubic-bezier(.22,.61,.36,1)}
+.btn:active,a.lang:active,.snd:active{transform:translateY(1px)}
+@media (prefers-reduced-motion:reduce){
+  .btn,a.lang,.snd{transition:none!important}
+  .btn:active,a.lang:active,.snd:active{transform:none!important}
 }

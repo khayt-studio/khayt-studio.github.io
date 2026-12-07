@@ -159,3 +159,34 @@ footer.site{border-top:1px solid var(--ink); margin-top:48px; padding:36px 0 56p
   nav.links{gap:18px; font-size:14px}
   .wrap{padding:0 20px}
 }
+
+/* header: the sound toggle, next to the language switch */
+.snd{display:inline-flex; align-items:center; justify-content:center; width:27px; height:25px;
+  padding:0; background:transparent; border:1px solid var(--rule2); color:var(--grey);
+  cursor:pointer; line-height:1; font:inherit}
+.snd svg{width:14px; height:14px; display:block}
+.snd .waves{opacity:0}
+.snd.on{color:var(--ink); border-color:var(--ink)}
+.snd.on .waves{opacity:1}
+.snd:focus-visible{outline:2px solid var(--accent); outline-offset:3px}
+nav.links .snd{margin-inline-start:-14px}
+@media (max-width:600px){nav.links .snd{margin-inline-start:-8px}}
+
+/* feedback: three fields and the address, nothing else */
+.fbwrap{display:grid; grid-template-columns:1.15fr .85fr; gap:56px; align-items:start}
+.fbform{display:grid; gap:16px; max-width:560px; margin:0}
+.fbform label{display:block; font-size:13px; color:var(--grey)}
+.fbform input,.fbform textarea{display:block; width:100%; margin-top:7px; padding:12px 14px;
+  border:1px solid var(--rule2); background:var(--white); color:var(--ink);
+  font:inherit; font-size:16px; line-height:1.5; border-radius:0}
+.fbform textarea{min-height:124px; resize:vertical}
+.fbform input:focus-visible,.fbform textarea:focus-visible{outline:2px solid var(--accent); outline-offset:1px; border-color:var(--ink)}
+.fbform button{justify-self:start; margin-top:2px}
+.fbnote{margin:0; font-size:13.5px; color:var(--grey)}
+.fbaddr{border-inline-start:1px solid var(--rule); padding-inline-start:32px}
+.fbaddr .fmail{font-size:19px; font-weight:700; border-bottom:1px solid var(--accent);
+  padding-bottom:3px; display:inline-block; margin-top:12px}
+@media (max-width:900px){
+  .fbwrap{grid-template-columns:1fr; gap:28px}
+  .fbaddr{border-inline-start:0; border-top:1px solid var(--rule); padding-inline-start:0; padding-top:18px}
+}

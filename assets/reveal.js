@@ -32,7 +32,7 @@
     var d = parseInt(el.getAttribute('data-rv') || '0', 10) || 0;
     el.style.transitionDelay = d + 'ms';
     el.classList.add('in');
-    setTimeout(function () { settle(el); }, d + 780);
+    setTimeout(function () { settle(el); }, d + 460);
   }
 
   var io = new IntersectionObserver(function (entries) {

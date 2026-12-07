@@ -19,7 +19,7 @@
 <style>
 /* phones: brand on its own row, the three links under it, both in the same bar */
 @media (max-width:600px){
-  .nav{flex-wrap:wrap; height:auto; padding:14px 0 12px; row-gap:12px; column-gap:0}
+  .nav{flex-wrap:wrap; height:auto; padding-block:14px 12px; row-gap:12px; column-gap:0}
   .brand{flex:0 0 100%}
   .brand .nm{white-space:nowrap}
   nav.links{flex:0 0 100%; gap:20px; font-size:14px}
@@ -27,6 +27,30 @@
 #work,#services,#contact{scroll-margin-top:96px}
 @media (max-width:600px){#work,#services,#contact{scroll-margin-top:120px}}
 </style>
+<!-- share -->
+<link rel="canonical" href="https://khayt-studio.github.io/en/">
+<link rel="alternate" hreflang="ar" href="https://khayt-studio.github.io/">
+<link rel="alternate" hreflang="en" href="https://khayt-studio.github.io/en/">
+<link rel="alternate" hreflang="x-default" href="https://khayt-studio.github.io/">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../favicon-180.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Khayt Studio · خيط ستوديو">
+<meta property="og:title" content="Khayt Studio · Identity, print and short video, Arabic and English">
+<meta property="og:description" content="Khayt Studio is a small design and editing studio working in Arabic and English: visual identities, print-ready artwork, post packs and short edits. Fixed scope, fixed price.">
+<meta property="og:url" content="https://khayt-studio.github.io/en/">
+<meta property="og:image" content="https://khayt-studio.github.io/assets/share-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Khayt Studio: one thread runs through all of it.">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_EG">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Khayt Studio · Identity, print and short video, Arabic and English">
+<meta name="twitter:description" content="Khayt Studio is a small design and editing studio working in Arabic and English: visual identities, print-ready artwork, post packs and short edits. Fixed scope, fixed price.">
+<meta name="twitter:image" content="https://khayt-studio.github.io/assets/share-card.png">
+<!-- /share -->
 </head>
 <body class="en">
 <header class="site">
@@ -42,6 +66,7 @@
       <a href="#services">Services</a>
       <a href="mailto:gaafar48434@gmail.com">Contact</a>
       <a class="lang" href="../index.html" hreflang="ar" lang="ar" data-lang="ar">ع</a>
+      <button class="snd" type="button" aria-pressed="false" aria-label="Sound" title="Sound"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.4L12 6v12L7.4 14.5H4z"/><path class="waves" d="M15.4 9.2a4 4 0 0 1 0 5.6"/><path class="waves" d="M18 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button>
     </nav>
   </div>
 </header>
@@ -116,6 +141,25 @@
 </section>
 </main>
 
+<section class="wrap" id="feedback">
+  <div class="shead rv" data-rv="0"><h2>Tell us what you think</h2><div class="n">04</div></div>
+  <div class="fbwrap">
+    <form class="fbform rv" data-rv="0" action="mailto:gaafar48434@gmail.com" method="post"
+          enctype="text/plain" data-mail="gaafar48434@gmail.com" data-subject="Site feedback"
+          data-l-name="Name" data-l-msg="What you think" data-l-link="Link to your work">
+      <label>Name<input type="text" name="name" autocomplete="name" required></label>
+      <label>What you think<textarea name="thoughts" required></textarea></label>
+      <label>Link to your work (optional)<input type="url" name="link" inputmode="url" placeholder="https://"></label>
+      <button class="btn solid" type="submit">Send</button>
+      <p class="fbnote" hidden>Your mail app is open with the message ready to send.</p>
+    </form>
+    <div class="fbaddr rv" data-rv="65">
+      <div class="kicker">Or write to us directly</div>
+      <a class="fmail" href="mailto:gaafar48434@gmail.com">gaafar48434@gmail.com</a>
+    </div>
+  </div>
+</section>
+
 <footer class="site" id="contact">
   <div class="wrap fgrid">
     <div>
@@ -129,5 +173,7 @@
 </footer>
 <script src="../assets/lang.js"></script>
 <script src="../assets/reveal.js"></script>
+<script src="../assets/sound.js" defer></script>
+<script src="../assets/form.js" defer></script>
 </body>
 </html>

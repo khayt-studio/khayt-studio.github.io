@@ -41,3 +41,9 @@ html[dir="rtl"] body, body.rtl{
 
 /* the side callout's second line is Arabic, not a Latin caption */
 .rtl .hero .side .ar2{ font-family:"Noto Sans Arabic","Noto Kufi Arabic",sans-serif; direction:rtl; text-align:right; font-size:15px; line-height:1.85; color:var(--grey); margin-top:2px }
+
+/* feedback: Arabic label size, Latin address stays LTR */
+.rtl .fbform label{ font-size:14px }
+.rtl .fbaddr .kicker{ font-size:13px }
+.rtl .fbaddr .fmail{ font-family:"Carlito",sans-serif; direction:ltr; text-align:left; letter-spacing:0 }
+.rtl .fbnote{ line-height:1.85 }
