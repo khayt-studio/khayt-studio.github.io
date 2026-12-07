@@ -1,0 +1,101 @@
+/* ============================================================
+   motion.css — hover, focus, scroll reveal and the top bar state
+   Inert at rest: nothing here changes layout, and every element
+   returns to its plain rendering once its animation has finished.
+   One easing everywhere: cubic-bezier(.22,.61,.36,1). Max 700ms.
+   ============================================================ */
+
+/* ---------- smooth scrolling for in-page anchors ---------- */
+html{scroll-behavior:smooth}
+
+/* ---------- top bar: clear at the top, cream + hairline + blur after 40px ---------- */
+.js header.site,.js .topbar{
+  background-color:transparent; border-bottom-color:transparent;
+  transition:background-color .2s cubic-bezier(.22,.61,.36,1),
+             border-bottom-color .2s cubic-bezier(.22,.61,.36,1)}
+.js header.site.scrolled,.js .topbar.scrolled{
+  background-color:rgba(244,240,232,.94); border-bottom-color:#D9D3C7;
+  backdrop-filter:blur(6px)}
+
+/* ---------- nav links: underline grows in ---------- */
+nav.links a,.topbar nav a{position:relative}
+nav.links a::after,.topbar nav a::after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:currentColor;
+  transform:scaleX(0);transform-origin:right center;
+  transition:transform .16s cubic-bezier(.22,.61,.36,1)}
+nav.links a:hover::after,nav.links a:focus-visible::after,
+.topbar nav a:hover::after,.topbar nav a:focus-visible::after{transform:scaleX(1)}
+nav.links a:hover,.topbar nav a:hover{border-color:transparent}
+nav.links a:focus-visible,.topbar nav a:focus-visible{outline:2px solid #D9542B;outline-offset:3px}
+
+/* ---------- footer email: underline grows in ---------- */
+.fmeta a,.fmail{position:relative;transition:border-color .16s cubic-bezier(.22,.61,.36,1)}
+.fmeta a::after,.fmail::after{
+  content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:#0F1417;
+  transform:scaleX(0);transform-origin:right center;
+  transition:transform .16s cubic-bezier(.22,.61,.36,1)}
+.fmeta a:hover,.fmail:hover{border-color:transparent}
+.fmeta a:hover::after,.fmeta a:focus-visible::after,
+.fmail:hover::after,.fmail:focus-visible::after{transform:scaleX(1)}
+.fmeta a:focus-visible,.fmail:focus-visible{outline:2px solid #D9542B;outline-offset:3px}
+
+/* ---------- buttons: small darkening ---------- */
+.btn{transition:background-color .16s cubic-bezier(.22,.61,.36,1),
+                 border-color .16s cubic-bezier(.22,.61,.36,1),
+                 color .16s cubic-bezier(.22,.61,.36,1)}
+body.rtl .btn.solid:hover,body:not(.rtl) .btn:hover{background:#000;border-color:#000;color:#F4F0E8}
+body.rtl .btn:not(.solid):hover{background:rgba(15,20,23,.07);border-color:#0F1417;color:#0F1417}
+.btn:focus-visible{outline:2px solid #D9542B;outline-offset:3px}
+
+/* ---------- cards: 2px lift, image settles from 1.04, hover to 1.02 ---------- */
+.cards .card{transition:translate .16s cubic-bezier(.22,.61,.36,1)}
+.card .thumb img{transition:transform .16s cubic-bezier(.22,.61,.36,1)}
+.card:hover,.card:focus-visible{translate:0 -2px}
+.card:hover .thumb img,.card:focus-visible .thumb img{transform:scale(1.02)}
+.card:focus-visible{outline:2px solid #D9542B;outline-offset:3px}
+
+/* ---------- service cells: a light wash on hover ---------- */
+.svc{transition:background-color .2s cubic-bezier(.22,.61,.36,1)}
+.svc:hover{background-color:#EDE8DE}
+
+/* ---------- section headings: mask rise, rule draws in ---------- */
+.js .shead{position:relative;border-top-color:transparent}
+.js .shead::before{
+  content:"";position:absolute;left:0;right:0;top:-1px;height:1px;background:#0F1417;
+  transform-origin:right center;transition:transform .7s cubic-bezier(.22,.61,.36,1)}
+.js .shead.rv:not(.in)::before{transform:scaleX(0)}
+.js .shead.rv.in::before{transform:scaleX(1)}
+.js .shead h2,.js .proj h1{
+  transition:clip-path .62s cubic-bezier(.22,.61,.36,1),
+             transform .62s cubic-bezier(.22,.61,.36,1)}
+.js .shead.rv:not(.in) h2,.js .proj h1.rv:not(.in){
+  clip-path:inset(100% 0 0 0);transform:translateY(14px)}
+.js .shead.rv.in h2,.js .proj h1.rv.in{clip-path:inset(0);transform:none}
+
+/* ---------- scroll reveal ---------- */
+.js .rv{opacity:0;transform:translateY(16px);
+  transition:opacity .52s cubic-bezier(.22,.61,.36,1),
+             transform .52s cubic-bezier(.22,.61,.36,1),
+             translate .16s cubic-bezier(.22,.61,.36,1)}
+.js .rv.in{opacity:1;transform:none}
+.js .rv.shead{opacity:1;transform:none;transition:none}
+.js .proj h1.rv{opacity:1;transform:none}
+
+/* cards rise 12px and their image settles from 1.04 to exactly 1 */
+.js .rv.card{transform:translateY(12px);
+  transition:opacity .62s cubic-bezier(.22,.61,.36,1),
+             transform .62s cubic-bezier(.22,.61,.36,1)}
+.js .rv.card.in{transform:none}
+.js .rv .thumb img{transform:scale(1.04);
+  transition:transform .7s cubic-bezier(.22,.61,.36,1)}
+.js .rv.in .thumb img{transform:scale(1)}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto!important}
+  .js .rv{opacity:1!important;transform:none!important;transition:none!important}
+  .js .shead.rv:not(.in) h2,.js .proj h1.rv:not(.in){clip-path:none!important;transform:none!important}
+  .js .shead.rv:not(.in)::before{transform:none!important}
+  .js .rv .thumb img{transform:none!important}
+  .card,.card .thumb img,.btn,.fmeta a,.fmail,.svc,
+  nav.links a::after,.topbar nav a::after,.js .shead h2,.js .proj h1{transition:none!important}
+}

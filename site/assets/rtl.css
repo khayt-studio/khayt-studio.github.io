@@ -1,0 +1,40 @@
+/* Arabic edition. Arabic first; Latin is the secondary face. */
+html[dir="rtl"] body, body.rtl{
+  font-family:"Noto Sans Arabic","Carlito",sans-serif;
+  direction:rtl; text-align:right; line-height:1.85;
+}
+.rtl h1{ font-size:clamp(34px,4.4vw,62px); line-height:1.4; letter-spacing:0; max-width:19ch }
+.rtl .h1-hero{ font-size:clamp(30px,3.5vw,52px); max-width:none; line-height:1.5 }
+.rtl h2{ line-height:1.45; letter-spacing:0 }
+.rtl h3{ line-height:1.5; letter-spacing:0 }
+.rtl .kicker{ letter-spacing:0; text-transform:none; font-size:13px; color:var(--grey) }
+.rtl .lede, .rtl p{ line-height:1.9 }
+.rtl .brand .nm{ letter-spacing:0 }
+.rtl .brand .nm span{ font-family:"Carlito",sans-serif; font-size:14px }
+.rtl nav.links{ direction:rtl }
+.rtl nav.links a{ border-bottom:1px solid transparent }
+.rtl a.lang{ font-family:"Carlito",sans-serif; font-size:13px; color:var(--grey); border:1px solid var(--rule2); padding:3px 9px; letter-spacing:.06em }
+.rtl a.lang:hover{ border-color:var(--ink); color:var(--ink) }
+.rtl .hero .side{ border-left:0; border-right:1px solid var(--rule); padding-left:0; padding-right:32px }
+.rtl .hero .side .ar{ font-size:30px; line-height:1.7; margin-bottom:12px }
+.rtl .lat{ font-family:"Carlito",sans-serif; direction:ltr; text-align:right; font-size:14px }
+.rtl .svcblock dl{ grid-template-columns:130px 1fr }
+.rtl .svcblock dt{ letter-spacing:0; text-transform:none; font-size:13px }
+.rtl .workitem ul, .rtl .dont ul, .rtl .briefbox ol{ padding-left:0; padding-right:20px }
+.rtl .workitem ul li, .rtl .dont ul li{ line-height:1.85 }
+.rtl .workitem .client{ letter-spacing:0; text-transform:none; font-size:13px }
+.rtl .card .tag{ letter-spacing:0; text-transform:none; font-size:12px }
+.rtl .card h3{ font-size:19px }
+.rtl .step .n{ letter-spacing:0; font-size:13px }
+.rtl .shead .n{ letter-spacing:0; font-size:13px }
+.rtl .factlist .k{ letter-spacing:0; text-transform:none; font-size:13px }
+.rtl .footnote, .rtl .note{ line-height:1.9 }
+.rtl .bigmail{ direction:ltr; display:inline-block; font-family:"Carlito",sans-serif; letter-spacing:0 }
+.rtl .fmeta{ font-size:14px }
+.rtl .disc{ line-height:1.9 }
+.rtl .btn{ letter-spacing:0 }
+.rtl .card .meta span{ letter-spacing:0; font-size:13px }
+@media (max-width:900px){
+  .rtl .h1-hero{ max-width:8.5em }
+  .rtl .hero .side{ border-right:0; border-top:1px solid var(--rule); padding-right:0; padding-top:20px }
+}
