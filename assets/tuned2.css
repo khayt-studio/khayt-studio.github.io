@@ -45,3 +45,6 @@ html[dir="rtl"] .proj .lede,html[dir="rtl"] .proj .disc{max-width:42ch}
 /* v27 Latin display leading: 1.12 for h1, 1.18 for h2 */
 .en h1,.en .h1-hero,.en .hero h1,.en .proj h1,.en main h1{line-height:1.12}
 .en h2,.en .shead h2,.en .ctablk h2,.en main h2{line-height:1.18}
+/* v27b: the English case pages carry lang=en on html, not a body class */
+html[lang="en"] main h1,html[lang="en"] .proj h1,html[lang="en"] .wrap > h1{line-height:1.12}
+html[lang="en"] h2,html[lang="en"] .shead h2,html[lang="en"] .ctablk h2{line-height:1.18}
