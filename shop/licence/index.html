@@ -43,6 +43,10 @@
 .backrow{font-size:12.5px;color:#6F7A80;margin:0 0 16px;display:flex;gap:10px;align-items:center}
 .backrow a{color:#12100E;text-decoration:none;border-bottom:1px solid #D9D3C7;padding-bottom:1px}
 .backrow a:hover{border-color:#12100E}
+
+  .printbtn{font:inherit;font-size:13px;font-weight:700;padding:10px 16px;border:1px solid #0F1417;background:#0F1417;color:#F4F0E8;cursor:pointer;letter-spacing:.02em}
+  .printbtn:hover{background:#D9542B;border-color:#D9542B}
+  @media print{.printbtn,.backrow{display:none!important}}
 </style>
 </head>
 <body>
@@ -63,7 +67,8 @@
     <div class="doc">الترخيص والشروط<br>Licence &amp; terms</div>
   </div>
 
-  <h1>الترخيص والشروط</h1>
+    <p style="margin:0 0 20px"><button type="button" class="printbtn" onclick="window.print()">اطبع أو احفظ PDF · Print or save as PDF</button></p>
+<h1>الترخيص والشروط</h1>
   <p class="lede">كل حزمة في المتجر بتشتريها بترخيص واضح مكتوب هنا. مفيش شرط مستخبي، ومفيش رسم بعد الاتفاق.</p>
 
   <div class="cols">
