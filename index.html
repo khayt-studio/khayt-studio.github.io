@@ -236,6 +236,13 @@ header.site .nav{height:auto; padding-block:14px}
 <!-- /identity-ld -->
 <link rel="stylesheet" href="assets/tuned.css?v=4d48fbf1">
 <link rel="stylesheet" href="assets/tuned2.css?v=73ebe1bb">
+<style>
+/* five services: the full identity takes two columns on wide screens */
+@media (min-width:901px){
+  #services .packs{grid-template-columns:repeat(3,1fr)}
+  #services .pack.lead{grid-column:span 2}
+}
+</style>
 </head>
 <body class="rtl">
 <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
@@ -322,116 +329,55 @@ header.site .nav{height:auto; padding-block:14px}
 </section>
 
 <section class="wrap" id="services">
-  <div class="shead rv" data-rv="0"><h2>الأسعار</h2></div>
-  <div class="packs">
-    <article class="pack rv" data-rv="0">
-      <div class="pk-top"><span class="num">01</span><h3>هوية بصرية كاملة</h3><span class="pk-price"><span class="cur">$</span>150</span></div>
-      <p class="pk-lede">شعار، وألوان وخط، ولوحة الهوية، وبطاقة عمل، و3 قوالب منشورات.</p>
+  <div class="shead rv" data-rv="0"><h2>الخدمات والأسعار</h2></div>
+  <p class="lede rv" data-rv="0">خمس خدمات، ولكل واحدة سعر مكتوب بالجنيه المصري. تبعت الموجز على واتساب، وأرد عليك بالسعر والمدة مكتوبين قبل ما أبدأ.</p>
+  <div class="packs rv" data-rv="65">
+    <article class="pack">
+      <div class="pk-top"><span class="num">01</span><h3>شعار</h3><span class="pk-price">1,500<span class="per">جنيه</span></span></div>
+      <p class="pk-lede">علامة واحدة مرسومة من الأول، بثلاث صيغ: أفقي، ومكدس، والعلامة لوحدها.</p>
       <ul class="pk-list">
-        <li>الشعار بثلاث صيغ: أفقي، ومكدس، والشعار لوحده</li>
-        <li>الألوان بأكوادها، ونسبة التباين بين كل لونين</li>
-        <li>خطين بمقاساتهم وأوزانهم، عربي ولاتيني</li>
-        <li>لوحة هوية A3، وبطاقة عمل جاهزة للمطبعة</li>
-        <li>3 قوالب منشورات 1080×1350 بنفس النظام</li>
+        <li>ملفات مصدر، وSVG وPNG وPDF</li>
+        <li>نسخة للخلفية الفاتحة، ونسخة للداكنة</li>
       </ul>
-      <dl class="pk-meta">
-        <div><dt>المدة</dt><dd>عشرة أيام عمل</dd></div>
-        <div><dt>التعديلات</dt><dd>جولتان</dd></div>
-        <div><dt>تناسب</dt><dd>حد فاتح مشروع، أو عنده هوية وعايز يرتبها</dd></div>
-      </dl>
-      <a class="btn pk-cta" href="mailto:gaafar48434@gmail.com?subject=%D8%B9%D8%B1%D8%B6%20%D9%87%D9%88%D9%8A%D8%A9">اطلب عرضًا</a>
     </article>
-    <article class="pack rv" data-rv="65">
-      <div class="pk-top"><span class="num">02</span><h3>حزمة مطبوعات</h3><span class="pk-price"><span class="cur">$</span>110</span></div>
-      <p class="pk-lede">ست قطع مطبوعة، جاهزة تروح للمطبعة من غير تعديل.</p>
+    <article class="pack lead">
+      <div class="pk-top"><span class="num">02</span><h3>هوية بصرية كاملة</h3><span class="pk-price">4,000<span class="per">جنيه</span></span></div>
+      <p class="pk-lede">الهوية كلها في حزمة واحدة: العلامة، والألوان، والخط، وبطاقة العمل، والمنيو أو قائمة الأسعار، واللافتة.</p>
       <ul class="pk-list">
-        <li>قائمة طعام أو قائمة أسعار، A4 أو A5</li>
-        <li>بطاقة عمل 85×55</li>
-        <li>ملصق دايرة 50 مم، وملصق A3</li>
-        <li>وش شنطة ورق، ووش علبة</li>
-        <li>نفس القطع PNG للشاشة</li>
+        <li>العلامة بثلاث صيغ، وملفاتها</li>
+        <li>ألوان بأكوادها، وخطان عربي ولاتيني</li>
+        <li>بطاقة عمل جاهزة للمطبعة</li>
+        <li>منيو أو قائمة أسعار</li>
+        <li>تصميم اللافتة</li>
       </ul>
-      <dl class="pk-meta">
-        <div><dt>المدة</dt><dd>سبعة أيام عمل</dd></div>
-        <div><dt>التعديلات</dt><dd>جولتان</dd></div>
-        <div><dt>تناسب</dt><dd>حد عنده هوية ومحتاج مطبوعاته</dd></div>
-      </dl>
-      <a class="btn pk-cta" href="mailto:gaafar48434@gmail.com?subject=%D8%B9%D8%B1%D8%B6%20%D9%85%D8%B7%D8%A8%D9%88%D8%B9%D8%A7%D8%AA">اطلب عرضًا</a>
     </article>
-    <article class="pack rv" data-rv="130">
-      <div class="pk-top"><span class="num">03</span><h3>تنظيف جدول</h3><span class="pk-price"><span class="cur">$</span>35<span class="per">للجدول</span></span></div>
-      <p class="pk-lede">جدول واحد، ومرة واحدة، والأرقام ترجع تطابق المصدر.</p>
+    <article class="pack">
+      <div class="pk-top"><span class="num">03</span><h3>باكج السوشيال الشهري</h3><span class="pk-price">2,500<span class="per">جنيه في الشهر</span></span></div>
+      <p class="pk-lede">12 بوست و4 ريلات في الشهر، على نفس النظام البصري.</p>
       <ul class="pk-list">
-        <li>التكرار بيتشال، والأعمدة بتتوحد</li>
-        <li>التواريخ والأرقام بصيغة واحدة</li>
-        <li>الصفوف اللي محتاجة قرار بتتعلم في عمود جديد، ومش بتتشال</li>
-        <li>الإجمالي بيتطابق على المصدر</li>
-        <li>ملف xlsx نضيف، وورقة فيها دخل إيه وخرج إيه</li>
+        <li>12 تصميم بوست في الشهر</li>
+        <li>4 ريلات مونتاج في الشهر</li>
+        <li>البوستات على نفس الهوية اللي عندك</li>
       </ul>
-      <dl class="pk-meta">
-        <div><dt>المدة</dt><dd>ثلاثة أيام عمل</dd></div>
-        <div><dt>التعديلات</dt><dd>تمريرة واحدة</dd></div>
-        <div><dt>تناسب</dt><dd>حد عنده جدول بيكرر نفسه</dd></div>
-      </dl>
-      <a class="btn pk-cta" href="mailto:gaafar48434@gmail.com?subject=%D8%B9%D8%B1%D8%B6%20%D8%AA%D9%86%D8%B8%D9%8A%D9%81%20%D8%AC%D8%AF%D8%A7%D9%88%D9%84">اطلب عرضًا</a>
     </article>
-    <article class="pack lead rv" data-rv="195">
-      <div class="pk-top"><span class="num">04</span><h3>موقع صفحة واحدة</h3><span class="pk-price"><span class="cur">$</span>390</span></div>
-      <p class="pk-lede">صفحة واحدة بتشرح شغلك: بنصمّمها، وبنبنيها، وبنسلّمها لك منشورة على النت.</p>
+    <article class="pack">
+      <div class="pk-top"><span class="num">04</span><h3>مونتاج ريل</h3><span class="pk-price">500–800<span class="per">جنيه</span></span></div>
+      <p class="pk-lede">ريل واحد: قص، وانتقالات، ونص على الشاشة.</p>
       <ul class="pk-list">
-        <li>التصميم من الأول: ترتيب الأقسام، والخطوط، والألوان اللي عندك</li>
-        <li>بناء HTML وCSS من غير قوالب، وبتشتغل على الموبايل والكمبيوتر</li>
-        <li>نصوص عربي وإنجليزي، ووصف للصفحة يظهر في البحث</li>
-        <li>صور مضغوطة، ووصف لكل صورة، وخريطة موقع</li>
-        <li>النشر على استضافة مجانية؛ والدومين وتجديده باسمك، ومش داخلين في السعر</li>
-        <li>التسليم: الملفات المصدر، والحساب باسمك، وفيديو قصير إزاي تعدّل النص بنفسك</li>
+        <li>السعر حسب طول الريل وتفاصيله</li>
+        <li>تسليم عمودي 9:16</li>
       </ul>
-      <dl class="pk-meta">
-        <div><dt>المدة</dt><dd>أسبوعان عمل</dd></div>
-        <div><dt>التعديلات</dt><dd>جولتان</dd></div>
-        <div><dt>تناسب</dt><dd>حد عنده شغل ومحتاج صفحة تشرحه، أو عنده هوية ومحتاج موقع</dd></div>
-      </dl>
-      <a class="btn pk-cta" href="https://wa.me/201062946286?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D8%A3%D9%83%D8%AA%D8%B1%20%D8%B9%D9%86%20%D9%85%D9%88%D9%82%D8%B9%20%D8%B5%D9%81%D8%AD%D8%A9%20%D9%88%D8%A7%D8%AD%D8%AF%D8%A9">اطلب عرضًا</a>
+    </article>
+    <article class="pack">
+      <div class="pk-top"><span class="num">05</span><h3>تصميم بوست واحد</h3><span class="pk-price">150<span class="per">جنيه</span></span></div>
+      <p class="pk-lede">بوست واحد 1080×1350، على نظامك البصري.</p>
+      <ul class="pk-list">
+        <li>ملف جاهز للنشر</li>
+      </ul>
     </article>
   </div>
-
-  <p class="cmp-hint" hidden>الجدول أوسع من الشاشة، اسحبه تشوف الحزم الأربع.</p>
-  <div class="cmpwrap" role="region" aria-labelledby="cmp-cap" tabindex="0">
-    <table class="cmp">
-      <caption id="cmp-cap">الحزم الأربع جنبًا إلى جنب</caption>
-      <thead>
-        <tr><th scope="col"><span aria-hidden="true">—</span><span class="sr">الحزمة</span></th>
-        <th scope="col">هوية بصرية كاملة</th><th scope="col">حزمة مطبوعات</th><th scope="col">تنظيف جدول</th><th scope="col">موقع صفحة واحدة</th></tr>
-      </thead>
-      <tbody>
-        <tr><th scope="row">السعر</th><td><bdi>$150</bdi></td><td><bdi>$110</bdi></td><td><bdi>$35</bdi> للجدول</td><td><bdi>$390</bdi></td></tr>
-        <tr><th scope="row">المدة</th><td>عشرة أيام عمل</td><td>سبعة أيام عمل</td><td>ثلاثة أيام عمل</td><td>أسبوعان عمل</td></tr>
-        <tr><th scope="row">التعديلات</th><td>جولتان</td><td>جولتان</td><td>تمريرة واحدة</td><td>جولتان</td></tr>
-        <tr><th scope="row">تستلم</th><td>ملفات مصدر، وSVG وPDF وPNG</td><td>ستة PDF جاهزة للطبع، وPNG للشاشة</td><td>ملف xlsx نظيف، وورقة فيها ما دخل وما خرج</td><td>صفحة منشورة، والملفات المصدر، والحساب باسمك</td></tr>
-        <tr><th scope="row">تناسب</th><td>مشروعًا يفتح قريبًا</td><td>من عنده هوية ويحتاج مطبوعاته</td><td>جدولًا لا يثق في أرقامه</td><td>من عنده شغل ومحتاج صفحة تشرحه</td></tr>
-      </tbody>
-    </table>
-  </div>
-
-  <p style="margin-top:18px"><a class="btn" href="shop/quote/">احسب السعر · Calculate the price</a></p>
-
-  <form class="est" hidden aria-labelledby="est-h">
-    <h3 id="est-h">احسب الإجمالي</h3>
-    <p class="est-note">اختر ما تحتاجه. الإجمالي جمعٌ للأسعار المعروضة، وأي شيء خارج النطاق يُسعَّر كتابةً قبل أن يبدأ.</p>
-    <div class="est-rows">
-      <label><input type="checkbox" name="p" value="150" checked>هوية بصرية كاملة <span><bdi>$150</bdi></span></label>
-      <label><input type="checkbox" name="p" value="110">حزمة مطبوعات <span><bdi>$110</bdi></span></label>
-      <label><input type="checkbox" name="p" value="35">تنظيف جدول <span><bdi>$35</bdi></span></label>
-      <label><input type="checkbox" name="p" value="390">موقع صفحة واحدة <span><bdi>$390</bdi></span></label>
-    </div>
-    <div class="est-sheets"><label for="est-sheets" id="est-sheets-l">عدد الجداول</label>
-      <input id="est-sheets" type="number" min="1" max="5" step="1" value="1" inputmode="numeric">
-      <span class="hint">حتى 500 صف للجدول الواحد</span></div>
-    <p class="est-out">الإجمالي: <b data-total>$0</b></p>
-    <a class="btn solid est-send" href="mailto:gaafar48434@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D9%85%D9%86%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9">أرسل هذا الطلب</a>
-  <div class="est-facts"><p>الأسعار بالدولار. الطبع والتوصيل مش داخلين في السعر.</p><p>الدفع بالجنيه المصري متاح على سعر اليوم.</p></div>
-  </form>
-  <p class="pk-more">وبعمل كمان حزم منشورات، ومونتاج قصير.</p>
+  <p class="pk-note">الأسعار بالجنيه المصري، والطبع والتوصيل مش داخلين في السعر. أي شغل خارج اللي مكتوب هنا بيتسعّر كتابةً قبل ما يبدأ.</p>
+  <p class="cta" style="display:flex; gap:14px; flex-wrap:wrap; margin-top:22px"><a class="btn solid" href="https://wa.me/201062946286">اطلب على واتساب · <span dir="ltr">+20 106 294 6286</span></a><a class="btn" href="mailto:gaafar48434@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%B3%D8%B9%D8%B1">أو بالبريد</a></p>
 </section>
 
 <section class="wrap">
@@ -481,7 +427,7 @@ header.site .nav{height:auto; padding-block:14px}
 <section class="wrap" id="faq">
   <div class="shead rv" data-rv="0"><h2>أسئلة قبل أن تكتب</h2></div>
   <div class="faq">
-    <details class="rv" data-rv="0"><summary>بياخد وقت قد إيه؟</summary><p>الهوية 10 أيام عمل، والمطبوعات 7، والجدول 3. المدة بتبدأ من يوم ما توصلني المواد، وبتتكتب في العرض.</p></details>
+    <details class="rv" data-rv="0"><summary>بياخد وقت قد إيه؟</summary><p>المدة بتتكتب في العرض مع السعر، وبتتحسب من يوم ما توصلني المواد.</p></details>
     <details class="rv" data-rv="65"><summary>أبعت إيه الأول؟</summary><p>اسم النشاط بالعربي وباللاتيني، وبيعمل إيه، والمدينة، ومرجع أو اتنين بتحبهم، وامتى محتاجه.</p></details>
     <details class="rv" data-rv="130"><summary>بتشتغل بالإنجليزي؟</summary><p>أيوه. الموقع بالعربي والإنجليزي، والملفات بتتسلم بالاتنين لو طلبت.</p></details>
     <details class="rv" data-rv="195"><summary>كام تعديل؟</summary><p>جولتين: واحدة على الاتجاه، وواحدة على التفاصيل. بعدهم أي شغل جديد بيبقى بموجزه.</p></details>
@@ -505,7 +451,7 @@ header.site .nav{height:auto; padding-block:14px}
         <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#0F1417"/><rect x="15" y="17" width="21" height="5" rx="2.5" fill="#F4F0E8"/><rect x="24" y="29.5" width="25" height="5" rx="2.5" fill="#D9542B"/><rect x="15" y="42" width="17" height="5" rx="2.5" fill="#F4F0E8"/></svg>
         <div><div style="font-weight:700">خيط ستوديو</div><div class="lat" style="font-size:13px;color:#7C878E">Khayt Studio</div></div>
       </div>
-      <div class="fmeta idf" style="margin-top:16px"><div class="fname">أحمد نجم</div><div class="fline"><a class="tel" href="tel:+201062946286" dir="ltr">+20 106 294 6286</a></div><div class="fline"><a class="wa" href="https://wa.me/201062946286">واتساب</a> · <a href="mailto:gaafar48434@gmail.com">gaafar48434@gmail.com</a></div><div class="fline"><a href="shop/quote/">التسعير</a> · <a href="shop/licence/">الترخيص</a> · <a href="shop/brief/">البريف</a></div><div class="fline">عربي وإنجليزي · من 10:00 إلى 18:00، توقيت القاهرة</div></div>
+      <div class="fmeta idf" style="margin-top:16px"><div class="fname">أحمد نجم</div><div class="fline"><a class="tel" href="tel:+201062946286" dir="ltr">+20 106 294 6286</a></div><div class="fline"><a class="wa" href="https://wa.me/201062946286">واتساب</a> · <a href="mailto:gaafar48434@gmail.com">gaafar48434@gmail.com</a></div><div class="fline"><a href="#services">التسعير</a> · <a href="shop/licence/">الترخيص</a> · <a href="shop/brief/">البريف</a></div><div class="fline">عربي وإنجليزي · من 10:00 إلى 18:00، توقيت القاهرة</div></div>
     </div>
   </div>
 </footer>
