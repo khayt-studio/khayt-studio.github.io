@@ -1,31 +1,29 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>بريف المشروع · خيط ستوديو — Project brief · Khayt Studio</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;600;700&family=Reem+Kufi:wght@400;600;700&display=swap" rel="stylesheet">
+<title>Project brief · Khayt Studio</title>
 <style>
+
   :root{--ink:#0F1417;--paper:#F4F0E8;--thread:#D9542B;--steel:#6F7A80;--rule:#DCD4C6;--card:#FBF7EF}
   *{box-sizing:border-box;margin:0;padding:0}
-  body{background:var(--paper);color:var(--ink);font-family:"IBM Plex Sans Arabic","Noto Sans Arabic",system-ui,sans-serif;line-height:1.8;font-size:16px}
+  body{background:var(--paper);color:var(--ink);font-family:"Carlito","DejaVu Sans",system-ui,sans-serif;line-height:1.8;font-size:16px}
   .wrap{max-width:860px;margin:0 auto;padding:52px 24px 90px}
   .top{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--ink);padding-bottom:16px;margin-bottom:34px}
-  .brand{font-family:"Reem Kufi",serif;font-weight:700;font-size:20px;line-height:1}
+  .brand{font-family:Georgia,"DejaVu Serif",serif;font-weight:700;font-size:20px;line-height:1}
   .brand small{display:block;font-size:10px;letter-spacing:.22em;color:var(--steel);margin-top:4px;font-weight:400}
-  h1{font-family:"Reem Kufi",serif;font-size:32px;line-height:1.3;margin-bottom:6px}
+  h1{font-family:Georgia,"DejaVu Serif",serif;font-size:32px;line-height:1.3;margin-bottom:6px}
   .lede{color:#3A4247;margin-bottom:30px;max-width:640px}
   fieldset{border:0;border-top:1px solid var(--rule);padding:22px 0 6px;margin-top:6px}
-  legend{font-family:"Reem Kufi",serif;font-size:15px;padding-left:10px;padding-right:10px;color:var(--thread)}
+  legend{font-family:Georgia,"DejaVu Serif",serif;font-size:15px;padding-left:10px;padding-right:10px;color:var(--thread)}
   label.f{display:block;margin-bottom:16px}
   .lb{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:5px}
   .lb b{font-weight:600;font-size:15px}
-  .lb span{font-size:11.5px;letter-spacing:.06em;color:var(--steel);direction:ltr}
+  .lb span{font-size:11.5px;letter-spacing:.06em;color:var(--steel);direction:rtl}
   input[type=text],input[type=email],input[type=tel],input[type=date],textarea,select{
     width:100%;background:#fff;border:1px solid var(--rule);border-radius:2px;padding:11px 12px;
-    font:inherit;font-size:15px;color:var(--ink);direction:rtl}
+    font:inherit;font-size:15px;color:var(--ink);direction:ltr}
   input.en{direction:ltr;text-align:left}
   textarea{min-height:96px;resize:vertical}
   .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
@@ -34,7 +32,7 @@
   .chip{position:relative}
   .chip input{position:absolute;opacity:0;inset:0;cursor:pointer}
   .chip span{display:block;border:1px solid var(--rule);background:#fff;padding:8px 13px;font-size:14px;border-radius:2px;cursor:pointer;line-height:1.5}
-  .chip span i{display:block;font-style:normal;font-size:11px;color:var(--steel);direction:ltr}
+  .chip span i{display:block;font-style:normal;font-size:11px;color:var(--steel);direction:rtl}
   .chip input:checked + span{border-color:var(--ink);background:var(--ink);color:var(--paper)}
   .chip input:checked + span i{color:#B9B3A6}
   .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
@@ -50,89 +48,88 @@
 .backrow{font-size:12.5px;color:#6F7A80;margin:0 0 16px;display:flex;gap:10px;align-items:center}
 .backrow a{color:#12100E;text-decoration:none;border-bottom:1px solid #D9D3C7;padding-bottom:1px}
 .backrow a:hover{border-color:#12100E}
+
 </style>
 </head>
 <body>
 <div class="wrap">
-  <div class="backrow"><a href="../">المتجر · Shop</a><span>·</span><a href="../../">الرئيسية · Home</a></div>
+  <div class="backrow"><a href="/en/shop/">Shop</a><span>·</span><a href="/en/">Home</a><span>·</span><a href="/shop/brief/" dir="rtl" lang="ar">العربية</a></div>
 
   <div class="top">
-    <div class="brand">خيط ستوديو<small>KHAYT STUDIO</small></div>
-    <div style="font-size:12px;letter-spacing:.16em;color:var(--steel)">بريف · BRIEF</div>
+    <div class="brand">Khayt Studio<small dir="rtl" lang="ar">خيط ستوديو</small></div>
+    <div style="font-size:12px;letter-spacing:.16em;color:var(--steel)">BRIEF</div>
   </div>
 
-  <h1>بريف المشروع</h1>
-  <p class="lede">املا الصفحة دي في ٣ دقايق، وبتبعتلنا على واتساب بضغطة. كل حقل مكتوب بالعربي والإنجليزي، فاملاها باللي يريحك.</p>
+  <h1>Project brief</h1>
+  <p class="lede">Fill this in three minutes and send it to us on WhatsApp in one click. Every field has the Arabic beside it, so use whichever reads easier.</p>
 
   <form id="brief">
     <fieldset>
-      <legend>مين إنت · Who you are</legend>
+      <legend>Who you are</legend>
       <div class="grid">
-        <label class="f"><span class="lb"><b>الاسم</b><span>Name</span></span>
-          <input type="text" id="name" placeholder="اسمك أو اسم النشاط"></label>
-        <label class="f"><span class="lb"><b>النشاط</b><span>Business</span></span>
-          <input type="text" id="biz" placeholder="مقهى، عيادة، متجر…"></label>
-        <label class="f"><span class="lb"><b>المدينة</b><span>City</span></span>
-          <input type="text" id="city" placeholder="بورسعيد"></label>
-        <label class="f"><span class="lb"><b>وسيلة التواصل</b><span>How to reach you</span></span>
-          <input type="text" id="contact" placeholder="رقم واتساب أو بريد"></label>
+        <label class="f"><span class="lb"><b>Name</b><span>الاسم</span></span>
+          <input type="text" id="name" placeholder="Your name, or the business name"></label>
+        <label class="f"><span class="lb"><b>Business</b><span>النشاط</span></span>
+          <input type="text" id="biz" placeholder="Café, clinic, shop…"></label>
+        <label class="f"><span class="lb"><b>City</b><span>المدينة</span></span>
+          <input type="text" id="city" placeholder="Port Said"></label>
+        <label class="f"><span class="lb"><b>How to reach you</b><span>وسيلة التواصل</span></span>
+          <input type="text" id="contact" placeholder="WhatsApp number or email"></label>
       </div>
     </fieldset>
 
     <fieldset>
-      <legend>محتاج إيه · What you need</legend>
+      <legend>What you need</legend>
       <div class="chips" id="need">
-        <label class="chip"><input type="checkbox" value="هوية بصرية / identity"><span>هوية بصرية<i>identity</i></span></label>
-        <label class="chip"><input type="checkbox" value="منشورات سوشيال / social posts"><span>منشورات سوشيال<i>social posts</i></span></label>
-        <label class="chip"><input type="checkbox" value="مطبوعات / print"><span>مطبوعات<i>print</i></span></label>
-        <label class="chip"><input type="checkbox" value="مونتاج فيديو / video editing"><span>مونتاج فيديو<i>video editing</i></span></label>
-        <label class="chip"><input type="checkbox" value="موقع صفحة واحدة / one-page site"><span>موقع صفحة واحدة<i>one-page site</i></span></label>
-        <label class="chip"><input type="checkbox" value="غير ذلك / something else"><span>غير ذلك<i>something else</i></span></label>
+        <label class="chip"><input type="checkbox" value="identity / هوية بصرية"><span>identity<i>هوية بصرية</i></span></label>
+        <label class="chip"><input type="checkbox" value="social posts / منشورات سوشيال"><span>social posts<i>منشورات سوشيال</i></span></label>
+        <label class="chip"><input type="checkbox" value="print / مطبوعات"><span>print<i>مطبوعات</i></span></label>
+        <label class="chip"><input type="checkbox" value="video editing / مونتاج فيديو"><span>video editing<i>مونتاج فيديو</i></span></label>
+        <label class="chip"><input type="checkbox" value="one-page site / موقع صفحة واحدة"><span>one-page site<i>موقع صفحة واحدة</i></span></label>
+        <label class="chip"><input type="checkbox" value="something else / غير ذلك"><span>something else<i>غير ذلك</i></span></label>
       </div>
-      <label class="f" style="margin-top:18px"><span class="lb"><b>وصف قصير</b><span>Short description</span></span>
-        <textarea id="desc" placeholder="اكتب في ٣ سطور: الشغل إيه، ولمين، وإيه اللي مش عاجبك في اللي موجود دلوقتي."></textarea></label>
+      <label class="f" style="margin-top:18px"><span class="lb"><b>Short description</b><span>وصف قصير</span></span>
+        <textarea id="desc" placeholder="Three lines: what the work is, who it is for, and what you do not like about what you have now."></textarea></label>
     </fieldset>
 
     <fieldset>
-      <legend>الوقت والفلوس · Time and money</legend>
+      <legend>Time and money</legend>
       <div class="grid">
-        <label class="f"><span class="lb"><b>الموعد النهائي</b><span>Deadline</span></span>
+        <label class="f"><span class="lb"><b>Deadline</b><span>الموعد النهائي</span></span>
           <input type="date" id="due"></label>
-        <label class="f"><span class="lb"><b>الميزانية</b><span>Budget range</span></span>
+        <label class="f"><span class="lb"><b>Budget range</b><span>الميزانية</span></span>
           <select id="budget">
-            <option value="">اختار / choose</option>
-            <option value="أقل من ٢٠٠٠ جنيه / under 2,000 EGP">أقل من ٢٠٠٠ جنيه · under 2,000</option>
-            <option value="٢٠٠٠–٥٠٠٠ جنيه / 2,000–5,000 EGP">٢٠٠٠–٥٠٠٠ جنيه · 2,000–5,000</option>
-            <option value="٥٠٠٠–١٠٠٠٠ جنيه / 5,000–10,000 EGP">٥٠٠٠–١٠٠٠٠ جنيه · 5,000–10,000</option>
-            <option value="أكثر من ١٠٠٠٠ جنيه / over 10,000 EGP">أكثر من ١٠٠٠٠ · over 10,000</option>
-            <option value="مش متأكد / not sure yet">مش متأكد · not sure yet</option>
+            <option value="">Choose</option>
+            <option value="under 2,000 EGP / أقل من ٢٠٠٠ جنيه">Under 2,000 EGP</option>
+            <option value="2,000–5,000 EGP / ٢٠٠٠–٥٠٠٠ جنيه">2,000–5,000 EGP</option>
+            <option value="5,000–10,000 EGP / ٥٠٠٠–١٠٠٠٠ جنيه">5,000–10,000 EGP</option>
+            <option value="over 10,000 EGP / أكثر من ١٠٠٠٠ جنيه">Over 10,000 EGP</option>
+            <option value="not sure yet / مش متأكد">Not sure yet</option>
           </select></label>
       </div>
-      <div class="lb" style="margin-top:6px"><b>موجود عندك إيه بالفعل</b><span>What you already have</span></div>
+      <div class="lb" style="margin-top:6px"><b>What you already have</b><span>موجود عندك إيه</span></div>
       <div class="chips" id="have">
-        <label class="chip"><input type="checkbox" value="شعار / logo"><span>شعار<i>logo</i></span></label>
-        <label class="chip"><input type="checkbox" value="صور / photos"><span>صور<i>photos</i></span></label>
-        <label class="chip"><input type="checkbox" value="نص مكتوب / copy"><span>نص مكتوب<i>copy</i></span></label>
-        <label class="chip"><input type="checkbox" value="ألوان / colours"><span>ألوان<i>colours</i></span></label>
-        <label class="chip"><input type="checkbox" value="مفيش حاجة / nothing yet"><span>مفيش حاجة<i>nothing yet</i></span></label>
+        <label class="chip"><input type="checkbox" value="logo / شعار"><span>logo<i>شعار</i></span></label>
+        <label class="chip"><input type="checkbox" value="photos / صور"><span>photos<i>صور</i></span></label>
+        <label class="chip"><input type="checkbox" value="copy / نص مكتوب"><span>copy<i>نص مكتوب</i></span></label>
+        <label class="chip"><input type="checkbox" value="colours / ألوان"><span>colours<i>ألوان</i></span></label>
+        <label class="chip"><input type="checkbox" value="nothing yet / مفيش حاجة"><span>nothing yet<i>مفيش حاجة</i></span></label>
       </div>
     </fieldset>
 
     <div class="actions">
-      <button type="button" class="primary" id="prev">اعرض الرسالة · Preview</button>
-      <button type="button" class="wa" id="send">ابعت على واتساب · Send on WhatsApp</button>
-      <a class="btn" id="mail" href="#">ابعت بالإيميل · Email instead</a>
+      <button type="button" class="primary" id="prev">Preview</button>
+      <button type="button" class="wa" id="send">Send on WhatsApp</button>
+      <a class="btn" id="mail" href="#">Email instead</a>
     </div>
-    <p class="note">مفيش حاجة بتتبعت لحد ما تضغط «ابعت». الرسالة بتتفتح في واتساب أو في بريدك، وإنت اللي بتضغط إرسال.</p>
+    <p class="note">Nothing is sent until you press send. The message opens in WhatsApp or your mail app, and you press send there.</p>
     <div class="preview" id="out"></div>
   </form>
-
   <div class="foot">
-    <div>خيط ستوديو · Khayt Studio</div>
+    <div>Khayt Studio · <span dir="rtl" lang="ar">خيط ستوديو</span></div>
     <div>gaafar48434@gmail.com · +20 106 294 6286</div>
   </div>
 </div>
-
 <script>
 var WA = "201062946286";
 function picked(id){
@@ -141,21 +138,21 @@ function picked(id){
 function build(){
   var v = function(id){ var e=document.getElementById(id); return e.value.trim(); };
   var lines = [];
-  lines.push("بريف مشروع · Project brief");
+  lines.push("Project brief · Khayt Studio");
   lines.push("-----------------------------");
-  if(v("name"))    lines.push("الاسم / Name: " + v("name"));
-  if(v("biz"))     lines.push("النشاط / Business: " + v("biz"));
-  if(v("city"))    lines.push("المدينة / City: " + v("city"));
-  if(v("contact")) lines.push("التواصل / Contact: " + v("contact"));
+  if(v("name"))    lines.push("Name: " + v("name"));
+  if(v("biz"))     lines.push("Business: " + v("biz"));
+  if(v("city"))    lines.push("City: " + v("city"));
+  if(v("contact")) lines.push("Contact: " + v("contact"));
   var need = picked("need");
-  if(need.length)  lines.push("محتاج / Needs: " + need.join(" · "));
-  if(v("desc"))    lines.push("التفاصيل / Details: " + v("desc"));
-  if(v("due"))     lines.push("الموعد النهائي / Deadline: " + v("due"));
-  if(v("budget"))  lines.push("الميزانية / Budget: " + v("budget"));
+  if(need.length)  lines.push("Needs: " + need.join(" · "));
+  if(v("desc"))    lines.push("Details: " + v("desc"));
+  if(v("due"))     lines.push("Deadline: " + v("due"));
+  if(v("budget"))  lines.push("Budget: " + v("budget"));
   var have = picked("have");
-  if(have.length)  lines.push("موجود بالفعل / Already have: " + have.join(" · "));
+  if(have.length)  lines.push("Already have: " + have.join(" · "));
   lines.push("-----------------------------");
-  lines.push("خيط ستوديو · Khayt Studio");
+  lines.push("Khayt Studio · خيط ستوديو");
   return lines.join("\n");
 }
 function update(){
@@ -163,7 +160,7 @@ function update(){
   document.getElementById("out").textContent = body;
   document.getElementById("out").className = "preview on";
   document.getElementById("mail").href = "mailto:gaafar48434@gmail.com?subject=" +
-      encodeURIComponent("Project brief / بريف مشروع") + "&body=" + encodeURIComponent(body);
+      encodeURIComponent("Project brief") + "&body=" + encodeURIComponent(body);
   return body;
 }
 document.getElementById("prev").addEventListener("click", update);
