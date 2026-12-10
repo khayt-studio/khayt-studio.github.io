@@ -1,184 +1,142 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
-<meta name="author" content="Ahmed Negm">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>بُنّ · هوية محمصة قهوة · خيط ستوديو</title>
-<meta name="description" content="بُنّ: هوية بصرية لمحمصة قهوة متخيَّلة في بورسعيد. علامة داخل قوس، ولوحة هوية، وواجهة وقائمة وكوب ومنشورات، برسم يد واحد.">
-<link rel="stylesheet" href="../assets/home.css?v=hauto1">
-<link rel="stylesheet" href="../assets/ui.css?v=56d2beca">
-<link rel="stylesheet" href="../assets/motion.css?v=00ab8f9f">
+<meta name="author" content="Ahmed Negm">
+<title>Bunn · Khayt Studio</title>
+<meta name="description" content="Bunn: an identity for the studio's own coffee roastery concept in Port Said. Mark in an arch, identity board, storefront, menu, cup and posts.">
+<link rel="canonical" href="https://khayt-studio.github.io/work/bunn.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../favicon-180.png">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Khayt Studio · خيط ستوديو">
+<meta property="og:title" content="Bunn · Khayt Studio">
+<meta property="og:description" content="Bunn: an identity for the studio's own coffee roastery concept in Port Said. Mark in an arch, identity board, storefront, menu, cup and posts.">
+<meta property="og:url" content="https://khayt-studio.github.io/work/bunn.html">
+<meta property="og:image" content="https://khayt-studio.github.io/assets/share-card.png">
+<meta name="theme-color" content="#F4EFE4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css?v=1">
 <script>
 (function(d){
   if(!('IntersectionObserver' in window))return;
   if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
   d.classList.add('js');
-  setTimeout(function(){if(!window.__rv)d.classList.remove('js')},1200);
+  setTimeout(function(){if(!window.__rv){d.classList.remove('js')}},1500);
 })(document.documentElement);
 </script>
-<link rel="stylesheet" href="../assets/print.css?v=ad1e3efe" media="print">
-<style>
-/* identity */
-.byline{margin-top:16px; font-size:15px; color:#4A555C; letter-spacing:0}
-.byline b{color:#0F1417; font-weight:700}
-.idf .fname{font-weight:700; font-size:15.5px; color:#0F1417; margin-bottom:2px}
-.idf .fline{margin-top:4px}
-.idf a{border-bottom:1px solid var(--rule2, #C9C3B6); text-decoration:none}
-.idf .tel{font-variant-numeric:tabular-nums}
-.idf .wa{font-weight:700}
-.fcontact{margin-top:6px; font-size:13px; color:#7C878E; display:flex; flex-wrap:wrap;
-  align-items:center; gap:6px 12px}
-.fcontact a{border-bottom:1px solid #C9C3B6; text-decoration:none}
-.fcontact .nm{font-weight:700; color:#0F1417}
-</style>
-<style>
-/* v2 */
-.heroimg{width:100%; height:auto; display:block; border-radius:8px; border:1px solid #D9D3C7}
-.hero .side .ar{font-size:15px; color:#6E7A80; margin:10px 0 0; line-height:1.6}
-.curline{margin:18px 0 0; font-size:14.5px; color:#5A666C}
-.ctablk{padding:56px 0 8px}
-.ctablk .cta{display:flex; gap:14px; margin-top:22px; flex-wrap:wrap}
-.facts{display:grid; grid-template-columns:repeat(3,1fr); gap:26px; margin:34px 0 10px;
-  border-top:1px solid #D9D3C7; padding-top:22px}
-.facts b{display:block; font-size:12px; letter-spacing:.12em; text-transform:uppercase;
-  color:#7C878E; font-weight:700; margin-bottom:8px}
-.ar .facts b, .facts.ar b{letter-spacing:0; text-transform:none; font-size:13px}
-.facts p{font-size:15.5px; line-height:1.7; margin:0}
-@media (max-width:760px){.facts{grid-template-columns:1fr; gap:18px}}
-</style>
-<style>
-/* v4 */
-body{background-image:url(../assets/grain.png); background-repeat:repeat; background-size:140px 140px;
-  background-blend-mode:multiply}
-header.site{background:#EFE9DD; border-bottom:1px solid #DCD5C7}
-header.site .nav{height:auto; padding-block:14px}
-#services .shead h2{font-size:26px}
-#work .shead h2{font-size:46px; letter-spacing:-.015em}
-#work .cards{grid-template-columns:1.45fr 1fr 1fr}
-.ctablk h2{font-size:clamp(34px,5vw,56px); line-height:1.05; letter-spacing:-.02em}
-.ctablk .lede{font-size:20px; max-width:46ch; margin-top:16px}
-.card .thumb img{transition:transform 180ms ease-out}
-.card:hover .thumb img{transform:scale(1.012)}
-.case figure.pb.wide:first-of-type{margin-inline:-5vw}
-@media (max-width:900px){#work .cards{grid-template-columns:1fr}}
-@media (prefers-reduced-motion:reduce){.card .thumb img{transition:none} .card:hover .thumb img{transform:none}}
-</style>
-<!-- share -->
-<link rel="canonical" href="https://khayt-studio.github.io/work/bunn.html">
-<link rel="alternate" hreflang="ar" href="https://khayt-studio.github.io/work/bunn.html">
-<link rel="alternate" hreflang="en" href="https://khayt-studio.github.io/en/work/bunn.html">
-<link rel="alternate" hreflang="x-default" href="https://khayt-studio.github.io/work/bunn.html">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="../favicon-180.png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Khayt Studio · خيط ستوديو">
-<meta property="og:title" content="بُنّ · هوية محمصة قهوة · خيط ستوديو">
-<meta property="og:description" content="بُنّ: هوية بصرية لمحمصة قهوة متخيَّلة في بورسعيد. علامة داخل قوس، ولوحة هوية، وواجهة وقائمة وكوب ومنشورات، برسم يد واحد. · أحمد نجم، خيط ستوديو">
-<meta property="og:url" content="https://khayt-studio.github.io/work/bunn.html">
-<meta property="og:image" content="https://khayt-studio.github.io/assets/share-card.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Ahmed Negm, Khayt Studio: one thread runs through all of it.">
-<meta property="og:locale" content="ar_EG">
-<meta property="og:locale:alternate" content="en_US">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="بُنّ · هوية محمصة قهوة · خيط ستوديو">
-<meta name="twitter:description" content="بُنّ: هوية بصرية لمحمصة قهوة متخيَّلة في بورسعيد. علامة داخل قوس، ولوحة هوية، وواجهة وقائمة وكوب ومنشورات، برسم يد واحد. · أحمد نجم، خيط ستوديو">
-<meta name="twitter:image" content="https://khayt-studio.github.io/assets/share-card.png">
-<!-- /share -->
-<link rel="stylesheet" href="../assets/tuned.css?v=4d48fbf1">
-<link rel="stylesheet" href="../assets/tuned2.css?v=73ebe1bb">
 </head>
-<body>
-<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
-
-<header class="topbar">
-  <a class="brand" href="../index.html">
-    <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0F1417"/><rect x="15" y="17" width="21" height="5" rx="2.5" fill="#F4F0E8"/><rect x="24" y="29.5" width="25" height="5" rx="2.5" fill="#D9542B"/><rect x="15" y="42" width="17" height="5" rx="2.5" fill="#F4F0E8"/></svg>
-    <span class="word">خيط ستوديو</span>
-    <span class="lat">Khayt Studio</span>
-  </a>
-  <nav>
-    <a href="../index.html#work">أعمالنا</a>
-    <a href="../shop/index.html">المتجر</a>
-    <a href="#contact">تواصل</a>
-  </nav>
-  <a class="lang" href="../en/work/bunn.html" hreflang="en" lang="en" data-lang="en">EN</a>
-      <button class="snd" type="button" aria-pressed="false" aria-label="الصوت" title="الصوت"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.4L12 6v12L7.4 14.5H4z"/><path class="waves" d="M15.4 9.2a4 4 0 0 1 0 5.6"/><path class="waves" d="M18 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button>
+<body class="en">
+<div class="grain" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html" aria-label="Khayt Studio, home">
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#17150F"/><rect x="15" y="17" width="21" height="5" rx="2.5" fill="#F4EFE4"/><rect x="24" y="29.5" width="25" height="5" rx="2.5" fill="#C2492A"/><rect x="15" y="42" width="17" height="5" rx="2.5" fill="#F4EFE4"/></svg>
+      <span class="word">Khayt Studio</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="../index.html#work">Work</a>
+      <a href="../index.html#studio">Studio</a>
+      <a href="../index.html#services">Services</a>
+      <a href="../index.html#contact">Contact</a>
+      <a class="lang" href="../ar/index.html" hreflang="ar" lang="ar">عربي</a>
+    </nav>
+  </div>
 </header>
-
-
-<main class="proj bunn">
-  <p class="pback rv" data-rv="0"><a href="../work.html">كل الأعمال</a></p>
-  <h1 class="rv" data-rv="65">بُنّ</h1>
-  <p class="lede rv" data-rv="130">هوية لمقهى في بورسعيد. الرسم كله بيد واحدة، ونفس الحبر في كل قطعة.</p>
-  <p class="disc rv" data-rv="195">صنعه الاستوديو لنفسه، لعرض ما يستطيع تسليمه.</p>
-
-  <div class="facts rv" data-rv="0"><div><b>المشكلة</b><p>مقهى يفتح في بورسعيد، وكل قطعة تُرسم من جديد: العلامة، والقائمة، والواجهة، والمنشورات.</p></div><div><b>القرار</b><p>علامة واحدة داخل قوس، وخمسة ألوان بأكوادها، وخطان، وكل قطعة ترسم باليد نفسها.</p></div><div><b>النطاق</b><p>العلامة، ولوحة الهوية، والواجهة، والقائمة، والكوب، ومنشوران — 7 قطع.</p></div></div>
-
-
-  <figure class="pb mid rv" data-rv="0">
-    <img src="../assets/work/bunn/mark-arch.jpg" alt="علامة بُنّ بخط عربي داخل قوس، على أرضية خضراء مليانة حبات قهوة، وتحتها سطر «فنجان واحد. مضبوط من أول رشفة.»" width="1080" height="1080" loading="lazy" decoding="async">
-    <figcaption><b>العلامة</b><span>قوس على أرضية من حبات القهوة.</span></figcaption>
-  </figure>
-
-  <figure class="pb wide rv" data-rv="0">
-    <img src="../assets/work/bunn/identity.jpg" alt="لوحة هوية بُنّ كاملة: العلامة داخل قوس على خلفية خضراء، ثم خمسة ألوان بأكوادها، ثم نسب التباين بينها، ثم الخطين، ثم النقشة." loading="lazy" width="1600" height="1280" decoding="async">
-    <figcaption><b>لوحة الهوية</b><span>خمسة ألوان بأكوادها، وستة أزواج تباين، وخطان.</span></figcaption>
-  </figure>
-
-  <figure class="pb mid rv" data-rv="0">
-    <img src="../assets/work/bunn/storefront.jpg" alt="رسم يد لواجهة المحمصة: شمس، ومظلة مخططة، وباب، ولوحة «بُنّ» أعلى الواجهة، وبجانبها لوحة المواعيد: السبت–الخميس ٨ص–١٢م، والجمعة ٢م–١٢م." loading="lazy" width="1080" height="1080" decoding="async">
-    <figcaption><b>الواجهة</b><span>المواعيد: السبت–الخميس 8ص–12م، والجمعة 2م–12م.</span></figcaption>
-  </figure>
-
-  <figure class="pb mid rv" data-rv="0">
-    <img src="../assets/work/bunn/menu.jpg" alt="قائمة بُنّ المرسومة باليد: عمودان للساخن والساقع، وعمود للحاجة الحلوة، وأسعار مكتوبة بين نقاط، وأسفلها بدائل اللبن والمواعيد." loading="lazy" width="1131" height="1600" decoding="async">
-    <figcaption><b>القائمة</b><span>ساخن، وساقع، وحلو، والأسعار مكتوبة على القائمة.</span></figcaption>
-  </figure>
-
-  <div class="prow">
-    <figure class="rv" data-rv="0">
-      <img src="../assets/work/bunn/cup-arch.jpg" alt="الكوب داخل القوس نفسه، والبخار طالع من فتحته، وتحته شريط واحد" loading="lazy" width="1080" height="1080" decoding="async">
-      <figcaption><b>الكوب</b></figcaption>
-    </figure>
-    <figure class="rv" data-rv="65">
-      <img src="../assets/work/bunn/promo-1plus1.jpg" alt="منشور ١+١: كوبان، واحد في قوس أخضر وواحد في قوس برتقالي، على أرضية داكنة بحبات القهوة، وعنوانه «اطلب قهوة والتانية علينا»" loading="lazy" width="1080" height="1080" decoding="async">
-      <figcaption><b>منشور 1+1</b><span>كل يوم تلات، سخن وساقع.</span></figcaption>
-    </figure>
-  </div>
-
-  <figure class="pb mid rv" data-rv="0">
-    <img src="../assets/work/bunn/iced-latte.jpg" alt="رسم يد لكوب آيس لاتيه بغطاء وقشة، على أرضية خوخية بحبات قهوة، وعنوانه «آيس لاتيه» وسطر تحته، وبجانبه سعره" loading="lazy" width="1080" height="1080" decoding="async">
-    <figcaption><b>آيس لاتيه</b></figcaption>
-  </figure>
-
-  <div class="pclose rv" data-rv="0">
-    <p class="pt">عايز حاجة زي دي؟</p>
-    <p class="cta"><a class="btn" href="mailto:gaafar48434@gmail.com?subject=%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2">أرسل الموجز</a></p>
-  </div>
-</main>
-
-
-<footer>
-  <div class="in">
-    <div class="brand">
-      <svg width="22" height="22" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0F1417"/><rect x="15" y="17" width="21" height="5" rx="2.5" fill="#F4F0E8"/><rect x="24" y="29.5" width="25" height="5" rx="2.5" fill="#D9542B"/><rect x="15" y="42" width="17" height="5" rx="2.5" fill="#F4F0E8"/></svg>
-      <span class="word">خيط ستوديو</span>
-      <span class="lat">Khayt Studio</span>
+<main id="main">
+<section class="case-head">
+  <div class="wrap">
+    <p class="pback" data-rv><a href="../index.html#work">← All work</a></p>
+    <p class="eyebrow" data-rv style="margin-top:22px">Case · own concept, not a client</p>
+    <h1 data-rv style="--d:60">Bunn <span lang="ar" dir="rtl" style="font-family:var(--ar);font-weight:400">(بُنّ)</span></h1>
+    <p class="lede" data-rv style="--d:120">An identity for a coffee roastery in Port Said. One mark inside an arch, five colours, two typefaces, and every piece drawn in the same ink.</p>
+    <div class="case-facts" data-rv style="--d:180">
+      <div><b>The problem</b><p>A café opening in Port Said, with every piece drawn from scratch: the mark, the menu, the storefront, the posts.</p></div>
+      <div><b>The decision</b><p>One mark inside an arch, five colours with their codes, two typefaces, and one hand on every piece.</p></div>
+      <div><b>The scope</b><p>Mark, identity board, storefront, menu, cup and two posts: 7 pieces.</p></div>
     </div>
-    <a class="fmail" href="mailto:gaafar48434@gmail.com">gaafar48434@gmail.com</a><span class="fcontact"><span class="nm">أحمد نجم</span><a class="tel" href="tel:+201062946286" dir="ltr">+20 106 294 6286</a><a href="https://wa.me/201062946286">واتساب</a></span>
-    <span class="fhours">القاهرة · 10:00 إلى 18:00، توقيت القاهرة</span>
-    <span class="fcopy">© 2026 خيط ستوديو</span>
+  </div>
+</section>
+<section class="case-body">
+  <div class="wrap narrow">
+  <figure data-rv>
+    <div class="frame"><img src="../assets/work/bunn/mark-arch.jpg" alt="The Bunn mark in Arabic type inside an arch, on a green ground of coffee beans" width="1080" height="1080" loading="lazy" decoding="async"></div>
+    <figcaption><b>The mark</b><span>An arch on a floor of coffee beans.</span></figcaption>
+  </figure>
+  <figure data-rv>
+    <div class="frame"><img src="../assets/work/bunn/identity.jpg" alt="The full Bunn identity board: the mark in an arch, five colours with their codes, contrast ratios and two typefaces" width="1600" height="1280" loading="lazy" decoding="async"></div>
+    <figcaption><b>Identity board</b><span>Five colours with their codes, six contrast pairs, two typefaces.</span></figcaption>
+  </figure>
+  <figure data-rv>
+    <div class="frame"><img src="../assets/work/bunn/storefront.jpg" alt="A hand drawing of the roastery storefront: striped awning, the sign above the front, and the hours board" width="1080" height="1080" loading="lazy" decoding="async"></div>
+    <figcaption><b>Storefront</b><span>Saturday to Thursday 8am–12am, Friday 2pm–12am.</span></figcaption>
+  </figure>
+  <figure data-rv>
+    <div class="frame"><img src="../assets/work/bunn/menu.jpg" alt="The hand-drawn Bunn menu: hot and iced columns, one for something sweet, prices between dots" width="1131" height="1600" loading="lazy" decoding="async"></div>
+    <figcaption><b>Menu</b><span>Hot, iced and sweet, with the prices on the menu.</span></figcaption>
+  </figure>
+  <div class="pair">
+  <figure data-rv>
+    <div class="frame"><img src="../assets/work/bunn/cup-arch.jpg" alt="The cup inside the same arch, steam rising from its opening" width="1080" height="1080" loading="lazy" decoding="async"></div>
+    <figcaption><b>The cup</b></figcaption>
+  </figure>
+  <figure data-rv>
+    <div class="frame"><img src="../assets/work/bunn/promo-1plus1.jpg" alt="The 1+1 post: two cups in arches on a dark ground of coffee beans" width="1080" height="1080" loading="lazy" decoding="async"></div>
+    <figcaption><b>1+1 post</b><span>Every Tuesday, hot and iced.</span></figcaption>
+  </figure>
+  </div>
+  <figure data-rv>
+    <div class="frame"><img src="../assets/work/bunn/iced-latte.jpg" alt="A hand drawing of an iced latte on a peach ground of coffee beans, with its price" width="1080" height="1080" loading="lazy" decoding="async"></div>
+    <figcaption><b>Iced latte</b></figcaption>
+  </figure>
+    <div class="cta" data-rv style="margin-top:14px">
+      <a class="btn solid" href="../index.html#contact">Send the brief <span class="arw" aria-hidden="true">→</span></a>
+      <a class="btn" href="https://wa.me/201062946286">WhatsApp</a>
+    </div>
+    <p class="pk-note" style="margin-top:26px">This project was made by Khayt Studio for itself, to show what the studio can deliver. It is not a client project, and no client is named on this site.</p>
+  </div>
+</section>
+</main>
+<footer class="site">
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <div class="f-mark">
+          <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#F4EFE4"/><rect x="15" y="17" width="21" height="5" rx="2.5" fill="#17150F"/><rect x="24" y="29.5" width="25" height="5" rx="2.5" fill="#C2492A"/><rect x="15" y="42" width="17" height="5" rx="2.5" fill="#17150F"/></svg>
+          <span class="word">Khayt Studio</span>
+        </div>
+        <p class="f-note">A small design studio in Cairo, working in Arabic and English, on one system per business.</p>
+      </div>
+      <div class="f-links">
+        <a href="../index.html#work">Work</a>
+        <a href="../index.html#services">Services and prices</a>
+        <a href="../index.html#process">How it runs</a>
+        <a href="../index.html#contact">Contact</a>
+        <a href="../ar/index.html" hreflang="ar" lang="ar">العربية</a>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 Khayt Studio — Ahmed Negm · All rights reserved</span>
+      <span>Cairo · 10:00 – 18:00 · Arabic and English</span>
+    </div>
   </div>
 </footer>
-
-<script src="../assets/lang.js?v=2bcfdc88"></script>
-<script src="../assets/reveal.js?v=7f9e3c64"></script>
-<script src="../assets/sound.js?v=7d6d7bcc" defer></script>
-<script src="../assets/form.js?v=ed314485" defer></script>
-<script src="../assets/tools.js?v=b66c0254" defer></script>
+<script>
+(function(){
+  var d=document.documentElement;
+  if('IntersectionObserver' in window && d.classList.contains('js')){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{rootMargin:'0px 0px -6% 0px',threshold:.06});
+    var els=document.querySelectorAll('[data-rv]');for(var i=0;i<els.length;i++){io.observe(els[i]);}
+    window.__rv=1;
+  }
+  var h=document.querySelector('header.site');
+  if(h){var onS=function(){h.classList.toggle('stuck',window.scrollY>6);};onS();window.addEventListener('scroll',onS,{passive:true});}
+})();
+</script>
 </body>
 </html>
