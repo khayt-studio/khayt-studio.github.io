@@ -20,7 +20,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/site.css?v=1">
+<link rel="stylesheet" href="../assets/site.css?v=2">
 <script>
 (function(d){
   if(!('IntersectionObserver' in window))return;
@@ -55,6 +55,7 @@
     <p class="eyebrow" data-rv style="margin-top:22px">Case · own concept, not a client</p>
     <h1 data-rv style="--d:60">Sheet Rescue</h1>
     <p class="lede" data-rv style="--d:120">A data sample: one sheet, one cleaning pass.</p>
+    <dl class="case-meta"><div><dt>Role</dt><dd>Data cleaning and a written rule set</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Deliverables</dt><dd>One sheet, one pass</dd></div><div><dt>Language</dt><dd>Arabic and English</dd></div></dl>
     <div class="case-facts" data-rv style="--d:180">
       <div><b>The problem</b><p>A table of 208 rows, duplicated numbers, and totals that no longer matched the source.</p></div>
       <div><b>The decision</b><p>One pass: duplicates removed, columns unified, and every row that needs a decision flagged, not deleted.</p></div>
@@ -62,12 +63,30 @@
     </div>
   </div>
 </section>
+<figure class="case-hero"><div class="wrap"><div class="frame"><img src="../assets/work/sheet-rescue/sheet.jpg" alt="The sheet after the pass, with rows that need a decision flagged in a new column" width="1120" height="1400" loading="lazy" decoding="async"></div>
+    <figcaption><b>The sheet</b><span>One row per line, and the new column marks what needs a decision.</span></figcaption></div></figure>
+
 <section class="case-body">
   <div class="wrap narrow">
-  <figure data-rv>
-    <div class="frame"><img src="../assets/work/sheet-rescue/sheet.jpg" alt="The sheet after the pass, with rows that need a decision flagged in a new column" width="1120" height="1400" loading="lazy" decoding="async"></div>
-    <figcaption><b>The sheet</b><span>One row per line, and the new column marks what needs a decision.</span></figcaption>
-  </figure>
+  </div>
+</section>
+
+<section class="case-sec">
+  <div class="wrap">
+    <p class="eyebrow">Process</p>
+    <ol class="steps"><li><b>Count before touching</b><p>208 rows and their duplicates were counted first, so the file could be checked against the source afterwards.</p></li><li><b>One rule per column</b><p>Each column got one rule for what a valid value looks like, and every row was tested against it.</p></li><li><b>Flag, do not delete</b><p>Six rows could not be settled from the data, so they were marked in a new column for a person to decide.</p></li></ol>
+  </div>
+</section>
+<section class="case-sec">
+  <div class="wrap">
+    <p class="eyebrow">The system</p>
+    <ul class="sys"><li><b>200 rows out</b><span>208 in, 8 duplicates removed, 194 clean and 6 flagged.</span></li><li><b>Nothing guessed</b><span>No value was invented to fill a gap; the row waits for a person instead.</span></li><li><b>The rule is written down</b><span>The pass is written as rules, so the next sheet can be cleaned the same way.</span></li></ul>
+    <dl class="specs"><div><dt>In</dt><dd>208 rows</dd></div><div><dt>Duplicates removed</dt><dd>8</dd></div><div><dt>Out</dt><dd>200 rows · 194 clean · 6 flagged</dd></div></dl>
+  </div>
+</section>
+<nav class="case-next"><div class="wrap cnrow"><span>Next case</span><a href="bandit.html">Bandit <span class="arw" aria-hidden="true">→</span></a></div></nav>
+<section class="case-sec" style="border-top:0">
+  <div class="wrap narrow">
     <div class="cta" data-rv style="margin-top:14px">
       <a class="btn solid" href="../index.html#contact">Send the brief <span class="arw" aria-hidden="true">→</span></a>
       <a class="btn" href="https://wa.me/201062946286">WhatsApp</a>
