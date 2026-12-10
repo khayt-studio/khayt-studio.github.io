@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="author" content="Ahmed Negm">
+<meta name="author" content="Khayt Studio">
 <title>BANDIT · ساندويتشات بالليل · خيط ستوديو</title>
 <meta name="description" content="BANDIT: مشروع الاستوديو الخاص لمحل ساندويتشات بالليل. علامة مقطوعة بحدة، وراكون بجاكيت أحمر، ونظام شرايط، وتغليف، وأكواب، وواجهة محل.">
-<meta name="theme-color" content="#14121A">
+<meta name="theme-color" content="#0C1116">
 <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=JetBrains+Mono:wght@400;500&family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../../assets/site.css?v=1">
+<link rel="stylesheet" href="../../assets/site.css?v=2">
 <script>
 (function(d){
   if(!('IntersectionObserver' in window))return;
@@ -20,6 +20,31 @@
   setTimeout(function(){if(!window.__rv){d.classList.remove('js')}},1500);
 })(document.documentElement);
 </script>
+<style>
+.bandit-page .bd-mark{margin-top:clamp(10px,2vw,30px)}
+.bandit-page .case-meta{border-top-color:rgba(242,234,217,.22)}
+.bandit-page .case-meta dt{color:rgba(242,234,217,.55)}
+.bandit-page .case-meta dd{color:#F2E0E2}
+.bandit-page .case-sec{border-top-color:rgba(242,234,217,.14)}
+.bandit-page .case-sec>.wrap>.eyebrow{color:#FFB627}
+.bandit-page .steps li{border-top-color:rgba(242,234,217,.2)}
+.bandit-page .steps li::before{color:#FFB627;background:#0C1116}
+.bandit-page .steps b{color:#F2E0E2}
+.bandit-page .steps p,.bandit-page .sys span{color:rgba(242,234,217,.78)}
+.bandit-page .sys b{color:#F2E0E2;font-family:"Anton",var(--sans);text-transform:uppercase;font-weight:400;letter-spacing:.01em}
+[dir="rtl"] .bandit-page .sys b{font-family:var(--ar);text-transform:none;font-weight:600}
+.bandit-page .specs{border-top-color:rgba(242,234,217,.2)}
+.bandit-page .specs>div{border-bottom-color:rgba(242,234,217,.14)}
+.bandit-page .specs dt{color:rgba(242,234,217,.55)}
+.bandit-page .specs dd{color:#F2E0E2}
+.bandit-page .case-next{border-top-color:rgba(242,234,217,.2)}
+.bandit-page .cnrow>span{color:rgba(242,234,217,.55)}
+.bandit-page .cnrow a{color:#F2E0E2}
+.bandit-page .cnrow a:hover{color:#FFB627}
+.bandit-page .nw{direction:ltr;unicode-bidi:isolate;display:inline-block}
+.bandit-page .specs>div.wide{display:block}
+.bandit-page .specs>div.wide dt{margin-bottom:7px}
+</style>
 </head>
 <body class="bandit-page ar">
 <div class="grain" aria-hidden="true"></div>
@@ -27,7 +52,7 @@
 <header class="site">
   <div class="wrap bar">
     <a class="brand" href="../index.html" aria-label="Khayt Studio">
-      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#F2EAD9"/><rect x="15" y="17" width="21" height="5" rx="2.5" fill="#14121A"/><rect x="24" y="29.5" width="25" height="5" rx="2.5" fill="#E0402A"/><rect x="15" y="42" width="17" height="5" rx="2.5" fill="#14121A"/></svg>
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#F2E0E2"/><rect x="15" y="17" width="21" height="5" rx="2.5" fill="#0C1116"/><rect x="24" y="29.5" width="25" height="5" rx="2.5" fill="#D93A2B"/><rect x="15" y="42" width="17" height="5" rx="2.5" fill="#0C1116"/></svg>
       <span class="word">Khayt Studio</span>
     </a>
     <nav class="nav" aria-label="Sections">
@@ -46,6 +71,7 @@
     <h1 class="bd-mark" data-rv style="--d:60">BANDIT</h1>
     <p class="bd-sub" data-rv style="--d:120">بالليل · ساندويتشات · 22:00–05:00</p>
     <p class="bd-line" data-rv style="--d:180">البلد بتقفل الساعة تسعة. إحنا بنفتح عشرة.</p>
+    <dl class="case-meta"><div><dt>الدور</dt><dd>هوية وإدارة فنية وسوشيال</dd></div><div><dt>السنة</dt><dd>٢٠٢٦</dd></div><div><dt>التسليمات</dt><dd>لوحة و٩ سلايدات</dd></div><div><dt>اللغة</dt><dd>إنجليزي</dd></div></dl>
   </div>
 </section>
 <div class="bd-stripes" aria-hidden="true"></div>
@@ -58,7 +84,7 @@
       </div>
       <div class="bd-block" data-rv style="--d:60">
         <h3>01 — What it is</h3>
-        <ul class="bd-list"><li><b style="color:#FFC41E;font-weight:500">الموجز</b> محل ساندويتشات بالليل، فرع واحد، ومنيو واحد، ومن غير ميزانية تسويق.</li><li><b style="color:#FFC41E;font-weight:500">المسلَّم</b> هوية، ووردمارك ومونوجرام، وألوان، وخط، ونظام الشرايط، وتغليف، وأكواب، ولافتات، وواجهة المحل.</li><li><b style="color:#FFC41E;font-weight:500">الحالة</b> فكرة من صناعة الاستوديو. مش مشروع عميل، ومفيش عميل مذكور.</li></ul>
+        <ul class="bd-list"><li><b style="color:#FFB627;font-weight:500">الموجز</b> محل ساندويتشات بالليل، فرع واحد، ومنيو واحد، ومن غير ميزانية تسويق.</li><li><b style="color:#FFB627;font-weight:500">المسلَّم</b> هوية، ووردمارك ومونوجرام، وألوان، وخط، ونظام الشرايط، وتغليف، وأكواب، ولافتات، وواجهة المحل.</li><li><b style="color:#FFB627;font-weight:500">الحالة</b> فكرة من صناعة الاستوديو. مش مشروع عميل، ومفيش عميل مذكور.</li></ul>
       </div>
     </div>
   </div>
@@ -79,13 +105,28 @@
     <div class="bd-slides"><figure class="bd-slide" data-rv><div class="ph"><img src="../../assets/22-slide1.webp" alt="BANDIT slide 01: القواعد" width="1080" height="1350" loading="lazy"></div><figcaption class="cap"><span class="bd-num">01</span><h3>القواعد</h3><p>اللي المحل بيعمله كل ليلة، بالترتيب اللي يهم. الساعات الأول، لأن الساعات هي الفكرة.</p></figcaption></figure><figure class="bd-slide" data-rv><div class="ph"><img src="../../assets/34-slide2.webp" alt="BANDIT slide 02: بنفتح لما البلد تقفل" width="1080" height="1350" loading="lazy"></div><figcaption class="cap"><span class="bd-num">02</span><h3>بنفتح لما البلد تقفل</h3><p>من 22:00 لـ 05:00 دي الهوية، مش تفصيلة. الباب هو الحاجة الوحيدة اللي بتفتح الساعة عشرة.</p></figcaption></figure><figure class="bd-slide" data-rv><div class="ph"><img src="../../assets/24-slide3.webp" alt="BANDIT slide 03: القناع هو العلامة" width="1080" height="1350" loading="lazy"></div><figcaption class="cap"><span class="bd-num">03</span><h3>القناع هو العلامة</h3><p>الماسكوت شخصية، مش قفل على اللوجو: من غير وش، ومن غير برواز، ومن غير وردمارك. تلات مقاسات: 14 و48 و110 بكسل.</p></figcaption></figure><figure class="bd-slide" data-rv><div class="ph"><img src="../../assets/38-slide4.webp" alt="BANDIT slide 04: خمسة ألوان. ومفيش سادس." width="1080" height="1350" loading="lazy"></div><figcaption class="cap"><span class="bd-num">04</span><h3>خمسة ألوان. ومفيش سادس.</h3><p>منتصف الليل، ورمادي الراكون، وأصفر النور، وأحمر الصوص، وعضم. الرمادي بتاع الحيوان، فالشخصية عمرها ما محتاجة لون ليها.</p></figcaption></figure><figure class="bd-slide" data-rv><div class="ph"><img src="../../assets/11-slide5.webp" alt="BANDIT slide 05: الحلقات عمرها ما بتتقسم بالتساوي" width="1080" height="1350" loading="lazy"></div><figcaption class="cap"><span class="bd-num">05</span><h3>الحلقات عمرها ما بتتقسم بالتساوي</h3><p>إيقاع متفاوت، لأنه ديل مش شريط. خمس حلقات، بخمس عروض، وعمرها ما بتبقى نمط.</p></figcaption></figure><figure class="bd-slide" data-rv><div class="ph"><img src="../../assets/46-slide6.webp" alt="BANDIT slide 06: كل سعر في عمود واحد" width="1080" height="1350" loading="lazy"></div><figcaption class="cap"><span class="bd-num">06</span><h3>كل سعر في عمود واحد</h3><p>مونو، على اليمين، ومن غير استثناء. المنيو متظبط زي فاتورة، لأنه بيتقري الساعة اتنين بالليل.</p></figcaption></figure><figure class="bd-slide" data-rv><div class="ph"><img src="../../assets/37-slide7.webp" alt="BANDIT slide 07: الخط بيزعّق. واللون لأ." width="1080" height="1350" loading="lazy"></div><figcaption class="cap"><span class="bd-num">07</span><h3>الخط بيزعّق. واللون لأ.</h3><p>أصفر واحد، وأحمر واحد، والباقي ساكت. لو الخط عالي، اللون لازم يخفّض صوته.</p></figcaption></figure><figure class="bd-slide" data-rv><div class="ph"><img src="../../assets/48-slide8.webp" alt="BANDIT slide 08: البلد بتقفل الساعة تسعة. إحنا بنفتح عشرة." width="1080" height="1350" loading="lazy"></div><figcaption class="cap"><span class="bd-num">08</span><h3>البلد بتقفل الساعة تسعة. إحنا بنفتح عشرة.</h3><p>الجملة اللي شايلة الفكرة كلها، متحطة كعلامة لوحدها: من غير ماسكوت، ومن غير برواز.</p></figcaption></figure><figure class="bd-slide" data-rv><div class="ph"><img src="../../assets/45-slide9.webp" alt="BANDIT slide 09: النظام كله على لوحة واحدة" width="1080" height="1350" loading="lazy"></div><figcaption class="cap"><span class="bd-num">09</span><h3>النظام كله على لوحة واحدة</h3><p>وردمارك، وقناع، وألوان، وخط، وحلقات، ومنيو، وماسكوت، وتغليف، وواجهة، ماشيين من غير ما يفقدوا طبعهم.</p></figcaption></figure></div>
   </div>
 </section>
+
+<section class="case-sec">
+  <div class="wrap">
+    <p class="eyebrow">إزاي اتعمل</p>
+    <ol class="steps"><li><b>نكتة واحدة متمسكة</b><p>الهوية ماشية على فكرة واحدة: محل بيفتح لما البلد تقفل، وشخصية بتعيش على اللي الليل بيسيبه.</p></li><li><b>خمس ألوان، وكل واحد له شغلانة</b><p>ميدنايت، وراكون، وستريتلايت، وهوت صوص، وبون، كل لون بكوده وشغلانة ثابتة، فمفيش سلايد بيخترع لون.</p></li><li><b>الديل، مش الشريط</b><p>الشريط المتكرر مرسوم كحلقات ديل الراكون، مسافاتها مش متساوية بالقصد، وماشي على كل سطح.</p></li></ol>
+  </div>
+</section>
+<section class="case-sec">
+  <div class="wrap">
+    <p class="eyebrow">السيستم</p>
+    <ul class="sys"><li><b>شخصية شايلة الكلام</b><span>الراكون هو الصوت: كل جملة على المنيو حاجة هو يقولها.</span></li><li><b>خطين</b><span>Anton للصوت العالي، وJetBrains Mono للتفاصيل، وما بيتبدلوش.</span></li><li><b>ميعاد واحد في كل حاجة</b><span><span class="nw">22:00–05:00</span> مطبوع على كل سطح، فالمواعيد هي اللي شايلة الهوية.</span></li></ul>
+    <dl class="specs"><div class="wide"><dt>الألوان</dt><dd>ميدنايت <span class="nw">#0C1116</span> · راكون <span class="nw">#86898C</span> · سترِيتلايت <span class="nw">#FFB627</span> · هوت صوص <span class="nw">#D93A2B</span> · بون <span class="nw">#F2E0E2</span></dd></div><div><dt>الخط</dt><dd>Anton · JetBrains Mono</dd></div><div><dt>المواعيد</dt><dd><span class="nw">22:00–05:00</span></dd></div><div><dt>التسليم</dt><dd>لوحة هوية واحدة · ٩ سلايدات</dd></div></dl>
+  </div>
+</section>
+<nav class="case-next"><div class="wrap cnrow"><span>المشروع اللي بعده</span><a href="bunn.html">بُنّ <span class="arw" aria-hidden="true">←</span></a></div></nav>
 <section class="sec" style="border-top:1px solid rgba(242,234,217,.14)">
   <div class="wrap">
     <p class="bd-quote" data-rv>«البلد بتقفل الساعة تسعة. إحنا بنفتح عشرة.»</p>
-    <p class="bd-sub" style="color:#F2EAD9;opacity:.7;margin-top:22px;max-width:60ch;text-transform:none;letter-spacing:0;font-family:var(--sans);font-size:16px;line-height:1.6">فكرة واحدة، ماشية في الخط واللون والتغليف واللافتة والواجهة من غير ما تفقد طبعها. دي طريقة الاستوديو كلها، وBANDIT أعلى نسخة منها.</p>
+    <p class="bd-sub" style="color:#F2E0E2;opacity:.7;margin-top:22px;max-width:60ch;text-transform:none;letter-spacing:0;font-family:var(--sans);font-size:16px;line-height:1.6">فكرة واحدة، ماشية في الخط واللون والتغليف واللافتة والواجهة من غير ما تفقد طبعها. دي طريقة الاستوديو كلها، وBANDIT أعلى نسخة منها.</p>
     <div class="cta" data-rv>
-      <a class="btn" style="background:#FFC41E;border-color:#FFC41E;color:#14121A" href="../index.html#contact">ابعت الموجز <span class="arw" aria-hidden="true">←</span></a>
-      <a class="btn" style="border-color:#F2EAD9;color:#F2EAD9" href="https://wa.me/201062946286">واتساب</a>
+      <a class="btn" style="background:#FFB627;border-color:#FFB627;color:#0C1116" href="../index.html#contact">ابعت الموجز <span class="arw" aria-hidden="true">←</span></a>
+      <a class="btn" style="border-color:#F2E0E2;color:#F2E0E2" href="https://wa.me/201062946286">واتساب</a>
     </div>
     <p style="margin-top:34px;font-size:14px;line-height:1.6;color:rgba(242,234,217,.5);max-width:70ch">المشروع ده عمله خيط ستوديو لنفسه، عشان يوضّح يقدر يسلّم إيه. مش مشروع عميل، ومفيش عميل مذكور على الموقع.</p>
   </div>
@@ -96,10 +137,10 @@
     <div class="f-top">
       <div>
         <div class="f-mark">
-          <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#F2EAD9"/><rect x="15" y="17" width="21" height="5" rx="2.5" fill="#14121A"/><rect x="24" y="29.5" width="25" height="5" rx="2.5" fill="#E0402A"/><rect x="15" y="42" width="17" height="5" rx="2.5" fill="#14121A"/></svg>
+          <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#F2E0E2"/><rect x="15" y="17" width="21" height="5" rx="2.5" fill="#0C1116"/><rect x="24" y="29.5" width="25" height="5" rx="2.5" fill="#D93A2B"/><rect x="15" y="42" width="17" height="5" rx="2.5" fill="#0C1116"/></svg>
           <span class="word">Khayt Studio</span>
         </div>
-        <p class="f-note">استوديو تصميم صغير في القاهرة، بيشتغل بالعربي والإنجليزي، على نظام واحد لكل نشاط.</p>
+        <p class="f-note">استوديو تصميم صغير في بورسعيد، بيشتغل بالعربي والإنجليزي، على نظام واحد لكل نشاط.</p>
       </div>
       <div class="f-links">
         <a href="../index.html#work">الأعمال</a>
@@ -110,8 +151,8 @@
       </div>
     </div>
     <div class="f-bottom">
-      <span>© 2026 خيط ستوديو — أحمد نجم · جميع الحقوق محفوظة</span>
-      <span>Cairo · 10:00 – 18:00</span>
+      <span>© 2026 خيط ستوديو · جميع الحقوق محفوظة</span>
+      <span>Port Said · 10:00 – 18:00</span>
     </div>
   </div>
 </footer>
