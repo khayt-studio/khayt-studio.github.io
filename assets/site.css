@@ -629,3 +629,12 @@ footer.site{background:var(--ink);color:var(--paper);padding-block:clamp(48px,6v
 .rt-contact{margin-top:clamp(36px,5vw,64px);border-top:1px solid var(--rule-2);padding-top:22px;display:flex;flex-wrap:wrap;gap:18px;align-items:baseline}
 .rt-contact a{border-bottom:1px solid var(--rule-2);padding-bottom:1px}
 @media (max-width:760px){.rt-grid{grid-template-columns:1fr}}
+
+/* ---------- price comparison inside the system card ---------- */
+.parts{margin-top:18px;padding-top:14px;border-top:1px solid var(--rule-inv)}
+.parts-h{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ochre);margin-bottom:8px}
+.ar .parts-h{font-family:var(--ar);font-size:12px;letter-spacing:0;text-transform:none}
+.parts-sum{font-family:var(--mono);font-size:12.5px;letter-spacing:.02em;color:rgba(251,247,237,.92);margin-bottom:8px}
+.ar .parts-sum{font-family:var(--ar);font-size:13.5px}
+.parts-sum b{font-weight:500;color:#FBF7ED}
+.parts-body{font-size:14px;line-height:1.65;color:rgba(251,247,237,.78)}
