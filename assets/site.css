@@ -604,3 +604,28 @@ footer.site{background:var(--ink);color:var(--paper);padding-block:clamp(48px,6v
   .bd-slide:nth-child(3n) .ph,.bd-slide:nth-child(3n) .cap{grid-column:1/2;grid-row:auto}
   .bd-slide .cap{padding-bottom:0}
 }
+
+/* ---------- rights / copyright ---------- */
+.rt-hero{padding-block:clamp(44px,6vw,92px) clamp(24px,3vw,40px)}
+.rt-h1{font-family:var(--serif);font-weight:400;font-size:clamp(40px,7vw,84px);line-height:.98;letter-spacing:-.02em;margin-top:12px}
+.ar .rt-h1{font-family:var(--ar);font-weight:600;font-size:clamp(32px,6vw,64px);line-height:1.25;letter-spacing:0}
+.rt-lede{font-size:clamp(17px,1.7vw,20px);line-height:1.6;color:var(--ink-2);max-width:56ch;margin-top:20px}
+.rt-meta{font-family:var(--mono);font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:22px}
+.ar .rt-meta{font-family:var(--ar);letter-spacing:0;font-size:13px;text-transform:none}
+.rt-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(28px,4vw,64px)}
+.rt-block{border-top:1px solid var(--rule);padding-top:18px}
+.rt-num{font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--rust);display:block;margin-bottom:8px}
+.rt-block h2{font-family:var(--serif);font-weight:400;font-size:clamp(21px,2.2vw,27px);line-height:1.2;margin-bottom:10px}
+.ar .rt-block h2{font-family:var(--ar);font-weight:600;line-height:1.4}
+.rt-block p{font-size:15.5px;line-height:1.7;color:var(--ink-2)}
+.rt-block p + p{margin-top:10px}
+.rt-list{margin-top:10px;display:grid;gap:8px}
+.rt-list li{position:relative;padding-inline-start:20px;font-size:15.5px;line-height:1.6;color:var(--ink-2)}
+.rt-list li::before{content:"";position:absolute;inset-inline-start:0;top:.62em;width:10px;height:1px;background:var(--rust)}
+.rt-yes li::before{background:#2F6B4F}
+.rt-no li::before{background:var(--rust)}
+.rt-callout{border-inline-start:3px solid var(--rust);background:var(--bone);padding:16px 20px;margin-top:16px}
+.rt-callout p{font-size:15px;line-height:1.7;color:var(--ink-2)}
+.rt-contact{margin-top:clamp(36px,5vw,64px);border-top:1px solid var(--rule-2);padding-top:22px;display:flex;flex-wrap:wrap;gap:18px;align-items:baseline}
+.rt-contact a{border-bottom:1px solid var(--rule-2);padding-bottom:1px}
+@media (max-width:760px){.rt-grid{grid-template-columns:1fr}}
