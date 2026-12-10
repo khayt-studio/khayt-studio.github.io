@@ -1,54 +1,77 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
-<meta name="description" content="الصفحة غير موجودة. ارجع للصفحة الرئيسية أو للمتجر.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>الصفحة غير موجودة · خيط ستوديو</title>
-<meta name="robots" content="noindex">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
-<link rel="apple-touch-icon" href="favicon-180.png">
-<link rel="stylesheet" href="assets/style.css?v=7b883cd3">
-<link rel="stylesheet" href="assets/rtl.css?v=c9d47b79">
-<link rel="stylesheet" href="assets/motion.css?v=00ab8f9f">
-<link rel="stylesheet" href="assets/print.css?v=ad1e3efe" media="print">
-<link rel="stylesheet" href="assets/tuned.css?v=4d48fbf1">
-<link rel="stylesheet" href="assets/tuned2.css?v=73ebe1bb">
+<meta name="robots" content="noindex,follow">
+<title>Page not found · Khayt Studio</title>
+<meta name="theme-color" content="#F4EFE4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=1">
+<script>
+(function(){
+  var p = location.pathname.replace(/index\.html$/, '');
+  var map = {
+    '/en/': '/',
+    '/en/work.html': '/#work',
+    '/en/work/bunn.html': '/work/bunn.html',
+    '/en/work/khamira.html': '/work/khamira.html',
+    '/en/work/fenjan.html': '/work/fenjan.html',
+    '/en/work/northgate.html': '/work/northgate.html',
+    '/en/work/sheet-rescue.html': '/work/sheet-rescue.html',
+    '/en/shop/': '/#services',
+    '/en/shop/brief/': '/#contact',
+    '/en/shop/licence/': '/#process',
+    '/en/shop/quote/': '/#services',
+    '/en/rights/': '/#contact',
+    '/en/lead.html': '/',
+    '/lead.html': '/ar/',
+    '/rights/': '/ar/#contact'
+  };
+  var target = map[p] || map[p + '/'] || null;
+  if (target && target !== p) { location.replace(target); }
+})();
+</script>
 </head>
-<body class="rtl">
-<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<body class="en">
+<div class="grain" aria-hidden="true"></div>
 <header class="site">
-  <div class="wrap nav">
-    <a class="brand" href="./">
-      <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#0F1417"/><rect x="15" y="17" width="21" height="5" rx="2.5" fill="#F4F0E8"/><rect x="24" y="29.5" width="25" height="5" rx="2.5" fill="#D9542B"/><rect x="15" y="42" width="17" height="5" rx="2.5" fill="#F4F0E8"/></svg>
-      <span><span class="nm">خيط ستوديو <span lang="en" dir="ltr">· Khayt Studio</span></span></span>
+  <div class="wrap bar">
+    <a class="brand" href="/" aria-label="Khayt Studio, home">
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#17150F"/><rect x="15" y="17" width="21" height="5" rx="2.5" fill="#F4EFE4"/><rect x="24" y="29.5" width="25" height="5" rx="2.5" fill="#C2492A"/><rect x="15" y="42" width="17" height="5" rx="2.5" fill="#F4EFE4"/></svg>
+      <span class="word">Khayt Studio</span>
     </a>
-    <nav class="links" aria-label="التنقل">
-      <a href="./">الرئيسية</a>
-      <a href="work.html">الأعمال</a>
-      <a class="lang" href="en/" hreflang="en" lang="en">EN</a>
+    <nav class="nav" aria-label="Sections">
+      <a href="/#work">Work</a>
+      <a href="/#services">Services</a>
+      <a href="/#contact">Contact</a>
+      <a class="lang" href="/ar/" hreflang="ar" lang="ar">عربي</a>
     </nav>
   </div>
 </header>
 <main id="main">
-  <section class="wrap" style="padding:92px 0 56px">
-    <div class="kicker">404</div>
-    <h1 class="h1-hero" style="margin-top:14px">هذه الصفحة غير موجودة.</h1>
-    <p class="lede" style="margin-top:20px">ربما تغيّر الرابط أو حُذفت الصفحة. من الرئيسية تصل إلى كل شيء: الأعمال، والخدمات، والموجز.</p>
-    <div class="cta" style="display:flex; gap:14px; margin-top:30px; flex-wrap:wrap">
-      <a class="btn solid" href="./">العودة إلى الرئيسية</a>
-      <a class="btn" href="work.html">الأعمال</a>
-      <a class="btn" href="en/" hreflang="en" lang="en">English</a>
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">404 — not here</p>
+      <h1 style="max-width:16ch">This page went <em>missing</em>.</h1>
+      <p class="lede">The link is old, or the address has a typo. The studio is still where it was.</p>
+      <div class="cta">
+        <a class="btn solid" href="/">Home <span class="arw" aria-hidden="true">&rarr;</span></a>
+        <a class="btn" href="/#work">See the work</a>
+        <a class="btn" href="/#contact">Send a brief</a>
+      </div>
     </div>
   </section>
-<div class="wrap" dir="ltr" lang="en" style="padding-bottom:56px"><p style="font-size:15px;color:#5A666C;line-height:1.6;max-width:52ch">This page does not exist. The link may be old, or a letter in it is wrong. <a href="/en/">English home</a> · <a href="/" lang="ar" dir="rtl">الصفحة الرئيسية</a></p></div>
 </main>
 <footer class="site">
   <div class="wrap">
-    <div class="fmeta"><a href="mailto:gaafar48434@gmail.com">gaafar48434@gmail.com</a><br>عربي وإنجليزي · من 10:00 إلى 18:00، توقيت القاهرة</div>
+    <div class="f-bottom">
+      <span>&copy; 2026 Khayt Studio &mdash; Ahmed Negm</span>
+      <span>Cairo &middot; 10:00 &ndash; 18:00</span>
+    </div>
   </div>
 </footer>
-<script src="assets/tools.js?v=b66c0254" defer></script>
 </body>
 </html>
