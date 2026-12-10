@@ -96,4 +96,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://khayt-studio.github.io/en/work/sheet-rescue.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://khayt-studio.github.io/work/sheet-rescue.html"/>
   </url>
+  <url>
+    <loc>https://khayt-studio.github.io/rights/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khayt-studio.github.io/rights/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khayt-studio.github.io/en/rights/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khayt-studio.github.io/rights/"/>
+  </url>
+  <url>
+    <loc>https://khayt-studio.github.io/en/rights/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://khayt-studio.github.io/rights/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://khayt-studio.github.io/en/rights/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://khayt-studio.github.io/rights/"/>
+  </url>
 </urlset>
