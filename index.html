@@ -1,465 +1,460 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
-<meta name="author" content="Ahmed Negm">
 <meta charset="utf-8">
-<meta name="copyright" content="© 2026 Khayt Studio · خيط ستوديو — Ahmed Negm. All rights reserved.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>خيط ستوديو · هوية وطباعة ومونتاج، عربي وإنجليزي</title>
-<meta name="description" content="خيط ستوديو استوديو صغير للتصميم والمونتاج يعمل بالعربية والإنجليزية: هويات بصرية، ومطبوعات جاهزة للمطبعة، وحِزم منشورات، ومونتاج قصير. نطاق ثابت وسعر ثابت.">
-<link rel="stylesheet" href="assets/style.css?v=7b883cd3">
-<link rel="stylesheet" href="assets/rtl.css?v=c9d47b79">
-<link rel="stylesheet" href="assets/ui.css?v=56d2beca">
-<link rel="stylesheet" href="assets/motion.css?v=00ab8f9f">
-<script>
-(function(d){
-  if(!('IntersectionObserver' in window))return;
-  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
-  d.classList.add('js');
-  setTimeout(function(){if(!window.__rv)d.classList.remove('js')},1200);
-})(document.documentElement);
-</script>
-<style>
-/* phones: brand on its own row, the three links under it, both in the same bar */
-@media (max-width:600px){
-  .nav{flex-wrap:wrap; height:auto; padding-block:14px 12px; row-gap:12px; column-gap:0}
-  .brand{flex:0 0 100%}
-  .brand .nm{white-space:nowrap}
-  nav.links{flex:0 0 100%; gap:20px; font-size:14px}
-}
-#work,#services,#contact{scroll-margin-top:64px}
-@media (max-width:600px){#work,#services,#contact{scroll-margin-top:108px}}
-</style>
-<link rel="stylesheet" href="assets/print.css?v=ad1e3efe" media="print">
-<style>
-/* identity */
-.byline{margin-top:16px; font-size:15px; color:#4A555C; letter-spacing:0}
-.byline b{color:#0F1417; font-weight:700}
-.idf .fname{font-weight:700; font-size:15.5px; color:#0F1417; margin-bottom:2px}
-.idf .fline{margin-top:4px}
-.idf a{border-bottom:1px solid var(--rule2, #C9C3B6); text-decoration:none}
-.idf .tel{font-variant-numeric:tabular-nums}
-.idf .wa{font-weight:700}
-.fcontact{margin-top:6px; font-size:13px; color:#7C878E; display:flex; flex-wrap:wrap;
-  align-items:center; gap:6px 12px}
-.fcontact a{border-bottom:1px solid #C9C3B6; text-decoration:none}
-.fcontact .nm{font-weight:700; color:#0F1417}
-</style>
-<style>
-/* v2 */
-.heroimg{width:100%; height:auto; display:block; border-radius:8px; border:1px solid #D9D3C7}
-.hero .side .ar, .rtl .hero .side .ar{font-size:15px; color:#6E7A80; margin:10px 0 0; line-height:1.6}
-.curline{margin:18px 0 0; font-size:14.5px; color:#5A666C}
-.ctablk{padding:56px 0 8px}
-.ctablk .cta{display:flex; gap:14px; margin-top:22px; flex-wrap:wrap}
-.facts{display:grid; grid-template-columns:repeat(3,1fr); gap:26px; margin:34px 0 10px;
-  border-top:1px solid #D9D3C7; padding-top:22px}
-.facts b{display:block; font-size:12px; letter-spacing:.12em; text-transform:uppercase;
-  color:#7C878E; font-weight:700; margin-bottom:8px}
-.ar .facts b, .facts.ar b{letter-spacing:0; text-transform:none; font-size:13px}
-.facts p{font-size:15.5px; line-height:1.7; margin:0}
-@media (max-width:760px){.facts{grid-template-columns:1fr; gap:18px}}
-</style>
-<style>
-/* v3 */
-#services{max-width:760px; margin-inline-start:0; margin-inline-end:auto}
-#work{max-width:none; background:#0F1417; color:#F4F0E8; padding-block:70px; margin-top:8px}
-#work .shead h2{color:#F4F0E8}
-#work .card .body, #work .card{color:#0F1417}
-#work .wrap-in{max-width:1120px; margin-inline:auto; padding-inline:24px}
-.how{display:grid; grid-template-columns:1.25fr .75fr; gap:56px; align-items:start; margin-top:8px}
-.how-t h3{font-size:22px; margin-bottom:14px}
-.how-t p{font-size:17px; line-height:1.75; margin-bottom:12px}
-.spec{margin:0; border-top:1px solid #D9D3C7}
-.spec div{display:flex; justify-content:space-between; gap:14px; padding:9px 0; border-bottom:1px solid #D9D3C7; font-size:14.5px}
-.spec dt{color:#7C878E}
-.spec dd{margin:0; font-weight:700; text-align:end}
-@media (max-width:760px){.how{grid-template-columns:1fr; gap:26px} #work{padding-block:48px}}
-</style>
-<style>
-/* v4 */
-body{background-image:url(assets/grain.png); background-repeat:repeat; background-size:140px 140px;
-  background-blend-mode:multiply}
-header.site{background:#EFE9DD; border-bottom:1px solid #DCD5C7}
-header.site .nav{height:auto; padding-block:14px}
-#services .shead h2{font-size:26px}
-#work .shead h2{font-size:46px; letter-spacing:-.015em}
-#work .cards{grid-template-columns:1.45fr 1fr 1fr}
-.ctablk h2{font-size:clamp(34px,5vw,56px); line-height:1.05; letter-spacing:-.02em}
-.ctablk .lede{font-size:20px; max-width:46ch; margin-top:16px}
-.card .thumb img{transition:transform 180ms ease-out}
-.card:hover .thumb img{transform:scale(1.012)}
-.case figure.pb.wide:first-of-type{margin-inline:-5vw}
-@media (max-width:900px){#work .cards{grid-template-columns:1fr}}
-@media (prefers-reduced-motion:reduce){.card .thumb img{transition:none} .card:hover .thumb img{transform:none}}
-</style>
-<style>
-/* v5 */
-@media (max-width:900px){body{background-blend-mode:soft-light}}
-</style>
-<style>
-/* v6 */
-#services{max-width:none; margin-inline:0}
-#work .cards{grid-template-columns:repeat(3,1fr)}
-#work .cards .card.lead{grid-column:span 2}
-@media (max-width:900px){
-  #work .cards{grid-template-columns:1fr}
-  #work .cards .card.lead{grid-column:auto}
-}
-</style>
-<style>
-/* v7 */
-.wrap.hero{padding-inline:32px}
-#work .cards{grid-template-columns:repeat(3,minmax(0,1fr))}
-#work .cards .card.lead{grid-column:span 2}
-#work .cards .card{min-width:0}
-#work .cards .card .body, #work .cards .card .thumb{min-width:0}
-@media (max-width:900px){
-  .wrap.hero{padding-inline:20px}
-  #work .cards{grid-template-columns:minmax(0,1fr)}
-  #work .cards .card.lead{grid-column:auto}
-}
-</style>
-<style>
-/* v8 */
-@media (max-width:600px){
-  #work .cards .card, #work .cards .card.lead{flex-direction:column}
-  #work .cards .card .thumb, #work .cards .card.lead .thumb{flex:0 0 auto; width:100%;
-    aspect-ratio:4/5; border-inline-end:0; border-bottom:1px solid var(--rule)}
-  #work .cards .card .body, #work .cards .card.lead .body{padding:16px 18px 20px}
-}
-</style>
-<style>
-/* v9 */
-@media (min-width:901px){
-  .est{max-width:none; display:grid; align-items:start;
-    grid-template-columns:1.45fr 1fr; column-gap:56px;
-    grid-template-areas:"head total" "note total" "rows send" "sheets send"}
-  .est h3{grid-area:head}
-  .est-note{grid-area:note; max-width:none; margin-bottom:14px}
-  .est-rows{grid-area:rows; max-width:none}
-  .est-sheets{grid-area:sheets}
-  .est-out{grid-area:total; align-self:start; margin:0 0 4px; font-size:19px}
-  .est-out b{font-size:26px}
-  .est-send{grid-area:send; align-self:start; justify-self:start; margin-top:10px}
-}
-</style>
-<style>
-/* v9b */
-@media (min-width:901px){
-  .rtl .est{grid-template-areas:"total head" "total note" "send rows" "send sheets"}
-}
-</style>
-<style>
-/* v10 */
-.est-rows{justify-items:start; max-width:none}
-.est-rows label{gap:10px}
-.est-rows label span{margin-inline-start:10px}
-@media (min-width:901px){
-  .est{column-gap:40px}
-  .est-out{justify-self:end; text-align:start}
-  .est-send{justify-self:end}
-}
-</style>
-<style>
-/* v11 */
-@media (min-width:901px){
-  .est{grid-template-columns:max-content max-content; justify-content:start; column-gap:64px}
-  .est-out{justify-self:start}
-  .est-send{justify-self:start}
-}
-</style>
-<style>
-/* v12 */
-@media (min-width:901px){
-  .est{grid-template-columns:1fr 1fr; column-gap:48px; justify-content:stretch;
-    grid-template-areas:"head total" "note total" "rows send" "sheets send" ". facts"}
-  .est-facts{grid-area:facts; align-self:start; margin-top:18px; display:grid; gap:10px; font-size:15px; color:#2A3439}
-  .est-facts p{margin:0; line-height:1.6}
-  .rtl .est{grid-template-areas:"total head" "total note" "send rows" "send sheets" "facts ."}
-  .est-out{justify-self:start}
-  .est-send{justify-self:start}
-}
-@media (max-width:900px){
-  .est-facts{display:grid; gap:10px; margin-top:16px; font-size:15px; color:#2A3439}
-  .est-facts p{margin:0; line-height:1.6}
-}
-</style>
-<style>
-/* v13 */
-@media (min-width:901px){
-  .est{grid-template-areas:"head total" "note total" "rows facts" "sheets send"}
-  .rtl .est{grid-template-areas:"total head" "total note" "facts rows" "send sheets"}
-  .est-facts{margin-top:4px; margin-bottom:14px}
-}
-</style>
-<style>
-/* v14 */
-@media (min-width:901px){
-  .est{grid-template-areas:none; grid-template-columns:1fr 1fr; column-gap:48px; row-gap:0}
-  .est > h3{grid-area:auto; grid-column:1; grid-row:1}
-  .est > .est-note{grid-area:auto; grid-column:1; grid-row:2}
-  .est > .est-rows{grid-area:auto; grid-column:1; grid-row:3}
-  .est > .est-sheets{grid-area:auto; grid-column:1; grid-row:4}
-  .est > .est-out{grid-area:auto; grid-column:2; grid-row:1; align-self:start}
-  .est > .est-facts{grid-area:auto; grid-column:2; grid-row:2 / span 2; align-self:start}
-  .est > .est-send{grid-area:auto; grid-column:2; grid-row:4; align-self:start; justify-self:start}
-  .rtl .est > h3, .rtl .est > .est-note, .rtl .est > .est-rows, .rtl .est > .est-sheets{grid-column:2}
-  .rtl .est > .est-out, .rtl .est > .est-facts, .rtl .est > .est-send{grid-column:1}
-}
-</style>
-<!-- share -->
+<meta name="author" content="Ahmed Negm">
+<meta name="copyright" content="© 2026 Khayt Studio · خيط ستوديو — Ahmed Negm. All rights reserved.">
+<title>Khayt Studio · Identity, print and short film, Arabic and English</title>
+<meta name="description" content="Khayt Studio is a design studio in Cairo working in Arabic and English: visual identities, print that follows them, post packs and short film, on one system. Fixed scope, written price.">
 <link rel="canonical" href="https://khayt-studio.github.io/">
-<link rel="alternate" hreflang="ar" href="https://khayt-studio.github.io/">
-<link rel="alternate" hreflang="en" href="https://khayt-studio.github.io/en/">
+<link rel="alternate" hreflang="en" href="https://khayt-studio.github.io/">
+<link rel="alternate" hreflang="ar" href="https://khayt-studio.github.io/ar/">
 <link rel="alternate" hreflang="x-default" href="https://khayt-studio.github.io/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="favicon-180.png">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Khayt Studio · خيط ستوديو">
-<meta property="og:title" content="خيط ستوديو · هوية وطباعة ومونتاج، عربي وإنجليزي">
-<meta property="og:description" content="خيط ستوديو استوديو صغير للتصميم والمونتاج يعمل بالعربية والإنجليزية: هويات بصرية، ومطبوعات جاهزة للمطبعة، وحِزم منشورات، ومونتاج قصير. نطاق ثابت وسعر ثابت. · أحمد نجم، خيط ستوديو">
+<meta property="og:title" content="Khayt Studio · Identity, print and short film">
+<meta property="og:description" content="A design studio in Cairo working in Arabic and English: identities, the print that follows them, posts and short film, on one system. Fixed scope, written price.">
 <meta property="og:url" content="https://khayt-studio.github.io/">
 <meta property="og:image" content="https://khayt-studio.github.io/assets/share-card.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Ahmed Negm, Khayt Studio: one thread runs through all of it.">
-<meta property="og:locale" content="ar_EG">
-<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="ar_EG">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="خيط ستوديو · هوية وطباعة ومونتاج، عربي وإنجليزي">
-<meta name="twitter:description" content="خيط ستوديو استوديو صغير للتصميم والمونتاج يعمل بالعربية والإنجليزية: هويات بصرية، ومطبوعات جاهزة للمطبعة، وحِزم منشورات، ومونتاج قصير. نطاق ثابت وسعر ثابت. · أحمد نجم، خيط ستوديو">
+<meta name="twitter:title" content="Khayt Studio · Identity, print and short film">
+<meta name="twitter:description" content="A design studio in Cairo working in Arabic and English. Fixed scope, written price.">
 <meta name="twitter:image" content="https://khayt-studio.github.io/assets/share-card.png">
-<!-- /share -->
-<!-- identity-ld -->
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Person", "@id": "https://khayt-studio.github.io/#ahmed", "name": "Ahmed Negm", "alternateName": "أحمد نجم", "url": "https://khayt-studio.github.io/", "telephone": "+201062946286", "jobTitle": "مصمم ومونتير", "knowsLanguage": ["ar", "en"], "worksFor": {"@id": "https://khayt-studio.github.io/#studio"}}, {"@type": "Organization", "@id": "https://khayt-studio.github.io/#studio", "name": "Khayt Studio", "alternateName": "خيط ستوديو", "url": "https://khayt-studio.github.io/", "logo": "https://khayt-studio.github.io/favicon-180.png", "founder": {"@id": "https://khayt-studio.github.io/#ahmed"}, "employee": {"@id": "https://khayt-studio.github.io/#ahmed"}, "telephone": "+201062946286", "contactPoint": {"@type": "ContactPoint", "telephone": "+201062946286", "contactType": "sales", "email": "gaafar48434@gmail.com", "availableLanguage": ["ar", "en"], "areaServed": "Worldwide"}}]}</script>
-<!-- /identity-ld -->
-<link rel="stylesheet" href="assets/tuned.css?v=4d48fbf1">
-<link rel="stylesheet" href="assets/tuned2.css?v=73ebe1bb">
-<style>
-/* five services: the full identity takes two columns on wide screens */
-@media (min-width:901px){
-  #services .packs{grid-template-columns:repeat(3,1fr)}
-  #services .pack.lead{grid-column:span 2}
-}
-</style>
+<meta name="theme-color" content="#F4EFE4">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Anton&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css?v=1">
+<script>
+(function(d){
+  if(!('IntersectionObserver' in window))return;
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  d.classList.add('js');
+  setTimeout(function(){if(!window.__rv){d.classList.remove('js')}},1500);
+})(document.documentElement);
+</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://khayt-studio.github.io/#ahmed","name":"Ahmed Negm","alternateName":"أحمد نجم","url":"https://khayt-studio.github.io/","telephone":"+201062946286","jobTitle":"Designer and video editor","knowsLanguage":["ar","en"],"worksFor":{"@id":"https://khayt-studio.github.io/#studio"}},{"@type":"Organization","@id":"https://khayt-studio.github.io/#studio","name":"Khayt Studio","alternateName":"خيط ستوديو","url":"https://khayt-studio.github.io/","logo":"https://khayt-studio.github.io/favicon-180.png","founder":{"@id":"https://khayt-studio.github.io/#ahmed"},"employee":{"@id":"https://khayt-studio.github.io/#ahmed"},"telephone":"+201062946286","contactPoint":{"@type":"ContactPoint","telephone":"+201062946286","email":"gaafar48434@gmail.com","contactType":"sales","availableLanguage":["ar","en"],"areaServed":"Worldwide"}}]}</script>
 </head>
-<body class="rtl">
-<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+<body class="en">
+<div class="grain" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+
 <header class="site">
-  <div class="wrap nav">
-    <a class="brand" href="index.html">
-      <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#0F1417"/><rect x="15" y="17" width="21" height="5" rx="2.5" fill="#F4F0E8"/><rect x="24" y="29.5" width="25" height="5" rx="2.5" fill="#D9542B"/><rect x="15" y="42" width="17" height="5" rx="2.5" fill="#F4F0E8"/></svg>
-      <span>
-        <span class="nm">خيط ستوديو <span lang="en" dir="ltr">· Khayt Studio</span></span>
-      </span>
+  <div class="wrap bar">
+    <a class="brand" href="index.html" aria-label="Khayt Studio, home">
+      <svg class="mark" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#17150F"/><rect x="15" y="17" width="21" height="5" rx="2.5" fill="#F4EFE4"/><rect x="24" y="29.5" width="25" height="5" rx="2.5" fill="#C2492A"/><rect x="15" y="42" width="17" height="5" rx="2.5" fill="#F4EFE4"/></svg>
+      <span class="word">Khayt Studio</span>
     </a>
-    <nav class="links" aria-label="التنقل">
-      <a href="#work">أعمالنا</a>
-      <a href="shop/index.html">المتجر</a>
-      <a href="#services">الخدمات</a>
-      <a href="#contact">تواصل</a>
-      <a class="lang" href="en/index.html" hreflang="en" lang="en" data-lang="en">EN</a>
-      <button class="snd" type="button" aria-pressed="false" aria-label="الصوت" title="الصوت"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9.5h3.4L12 6v12L7.4 14.5H4z"/><path class="waves" d="M15.4 9.2a4 4 0 0 1 0 5.6"/><path class="waves" d="M18 6.6a7.6 7.6 0 0 1 0 10.8"/></svg></button>
+    <nav class="nav" aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#studio">Studio</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+      <a class="lang" href="ar/index.html" hreflang="ar" lang="ar">عربي</a>
     </nav>
   </div>
 </header>
 
 <main id="main">
-<div class="wrap hero">
-  <div class="rv" data-rv="0">
-    <div class="kicker">بصمم هويات ومطبوعات، عربي وإنجليزي</div>
-    <h1 class="h1-hero">بصمم الهوية كلها، مش شعار وخلاص.</h1>
-    <p class="lede">شعار، وألوان وخط، وبطاقة عمل، ومطبوعات جاهزة تروح للمطبعة من غير تعديل. تبعتلي الموجز على واتساب، وأرد عليك بسعر ومدة مكتوبين قبل ما أبدأ.</p>
-    <p class="byline"><b>أحمد نجم</b> · خيط ستوديو</p>
-    <div class="cta">
-      <a class="btn solid" href="#work">شاهد الأعمال</a>
-      <a class="btn" href="https://wa.me/201062946286">كلّمنا على واتساب</a>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow" data-rv>Khayt Studio · Cairo · working worldwide</p>
+      <h1 data-rv style="--d:60">One thread,<br>all the way <em>through<svg class="scribble" viewBox="0 0 200 12" preserveAspectRatio="none" aria-hidden="true"><path d="M2 8C46 2 92 10 198 4" vector-effect="non-scaling-stroke"/></svg></em>.</h1>
+      <p class="lede" data-rv style="--d:140">Identity, print and short film, drawn on one system. Arabic and English, so a business looks like the same thing everywhere it appears.</p>
+      <p class="byline" data-rv style="--d:180">Ahmed Negm · designer and editor</p>
+      <div class="cta" data-rv style="--d:220">
+        <a class="btn solid" href="#work">See the work <span class="arw" aria-hidden="true">→</span></a>
+        <a class="btn" href="https://wa.me/201062946286">WhatsApp the brief</a>
+      </div>
+      <p class="avail" data-rv style="--d:260"><span class="dot" aria-hidden="true"></span>One project at a time. There is room for one more now.</p>
     </div>
-    <p class="avail"><span class="dot" aria-hidden="true"></span>بشتغل على مشروع واحد في المرة. فيه مكان دلوقتي.</p>
+    <div class="hero-art" data-rv style="--d:120">
+      <figure>
+        <div class="frame">
+          <img src="assets/cases/khamira-bag-hero.jpg" alt="A printed kraft bag for Khamira bakery in Port Said, turned so the face and the side both show" width="895" height="925" fetchpriority="high" decoding="async">
+          <figcaption>Khamira · printed kraft bag, Port Said</figcaption>
+        </div>
+        <svg class="stamp" viewBox="0 0 104 104" aria-hidden="true">
+          <defs><path id="cir" d="M52,52 m-38,0 a38,38 0 1,1 76,0 a38,38 0 1,1 -76,0"/></defs>
+          <circle cx="52" cy="52" r="51" fill="#DFA63C"/>
+          <circle cx="52" cy="52" r="24" fill="none" stroke="#17150F" stroke-width="1"/>
+          <text><textPath href="#cir" startOffset="0">ONE PROJECT AT A TIME · KHAYT STUDIO · </textPath></text>
+        </svg>
+      </figure>
+    </div>
   </div>
-  <div class="side rv" data-rv="65">
-    <img class="heroimg" src="assets/cases/khamira-bag-hero.jpg" alt="شنطة كرافت مطبوعة بشعار خَميرة لمخبز في بورسعيد، مجمّعة بحيث يبان وشها وجنبها" width="895" height="925" loading="eager" fetchpriority="high" decoding="async">
-    <div class="ar">خَميرة · شنطة كرافت مطبوعة لمخبز في بورسعيد.</div>
+</section>
+
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Identity</span><span>Print</span><span>Short film</span><span>Arabic &amp; English</span><span>Packaging</span><span>Signage</span>
+    <span>Identity</span><span>Print</span><span>Short film</span><span>Arabic &amp; English</span><span>Packaging</span><span>Signage</span>
   </div>
 </div>
 
-<div class="wrap"><hr class="rule"></div>
-
-<section class="wrap" id="work">
-  <div class="shead rv" data-rv="0"><h2>شغل من الاستوديو</h2></div>
-  <div class="cards compact">
-    <a class="card lead rv" href="work/bunn.html" data-rv="0">
-      <div class="thumb"><img src="assets/cases/bunn-lead.jpg" alt="لوحة هوية بُنّ: العلامة داخل قوس على خلفية خضراء بحبات القهوة، وبجانبها لوحة الألوان والنقشة" width="1200" height="750" loading="eager" decoding="async" fetchpriority="high"></div>
-      <div class="body"><div class="tag">مشروع داخلي للاستوديو</div><h3>هوية بُنّ</h3><p>هوية كاملة لمقهى في بورسعيد: علامة، ولوحة هوية، وواجهة، وقائمة، وكوب، ومنشورات.</p><div class="meta"><span>هوية بصرية</span><span>7 قطع</span></div></div>
-    </a>
-    <a class="card rv" href="work/khamira.html" data-rv="65">
-      <div class="thumb"><img src="assets/work/khamira/price-list-card.jpg" alt="ورقة مواصفات مطبوعة: قائمة أسعار A5 بمقاس 148×210 مم، بعلامات القص وزيادة 3 مم على كل ناحية" width="800" height="1000" loading="lazy" decoding="async"></div>
-      <div class="body"><div class="tag">مشروع داخلي للاستوديو</div><h3>هوية خميرة</h3><p>هوية كاملة لمخبز في بورسعيد: علامة، ولوحة ألوان وخط، وورقة استخدام، ولافتتان، وحقيبة، وعلبة، وملصق، وبطاقة، وقائمة أسعار.</p><div class="meta"><span>هوية بصرية</span><span>10 قطع</span></div></div>
-    </a>
-    <a class="card rv" href="work/fenjan.html" data-rv="130">
-      <div class="thumb"><img src="assets/cases/card-01.jpg" alt="ملصق فنجان A3: «بن محمّص · كل ثلاثة أيام» بخط عربي كبير، والشعار على شريط داكن أسفل الورقة" width="1080" height="1350" loading="lazy" decoding="async"></div>
-      <div class="body"><div class="tag">مشروع داخلي للاستوديو</div><h3>حزمة فنجان للمطبوعات</h3><p>حزمة مطبوعات لمحمصة: ملصق A3، وقائمة أسعار، وبطاقة، وملصق 50 مم، وعلبة، وورقة طباعة.</p><div class="meta"><span>مطبوعات</span><span>6 قطع</span></div></div>
-    </a>
-    <a class="card rv" href="work/northgate.html" data-rv="195">
-      <div class="thumb"><img src="assets/cases/card-03.jpg" alt="بطاقة مطوية نورثغيت للعلاج الطبيعي" width="1080" height="1350" loading="lazy" decoding="async"></div>
-      <div class="body"><div class="tag">مشروع داخلي للاستوديو</div><h3>مطوية نورثغيت</h3><p>مطوية من صفحتين لعيادة علاج طبيعي، عربي وإنجليزي على شبكة واحدة.</p><div class="meta"><span>ثنائي اللغة</span><span>تحريري</span></div></div>
-    </a>
-    <a class="card rv" href="work/sheet-rescue.html" data-rv="260">
-      <div class="thumb"><img src="assets/cases/card-04.jpg" alt="بطاقة خدمة تنظيف الجداول" width="1080" height="1350" loading="lazy" decoding="async"></div>
-      <div class="body"><div class="tag">مشروع داخلي للاستوديو</div><h3>تنظيف الجداول</h3><p>نموذج تنظيف سجلات: 208 صفًا دخلت، و8 تكرارات أُزيلت، و6 صفوف عُلِّمت للمراجعة، و194 صفًا خرجت نظيفة.</p><div class="meta"><span>بيانات</span><span>جداول</span></div></div>
-    </a>
-  </div>
-  <p class="note">كل ما في هذا الموقع صنعه الاستوديو لنفسه لعرض ما يستطيع تسليمه: علامة كاملة، ومطبوعات جاهزة للطبع، ونظام واحد خلف كل شيء.</p>
-  <p style="margin-top:20px"><a href="work.html" style="border-bottom:1px solid var(--accent);padding-bottom:2px">كل الأعمال</a></p>
-</section>
-<section class="wrap" id="feedback">
-  <div class="shead rv" data-rv="0"><h2>قل لنا رأيك</h2></div>
-  <div class="fbwrap">
-    <form class="fbform rv" data-rv="0" data-wa="201062946286" data-mail="gaafar48434@gmail.com"
-          data-subject="رأي في الموقع" data-l-name="الاسم" data-l-msg="ما رأيك" data-l-link="رابط لعملك">
-      <label>الاسم<input type="text" name="name" autocomplete="name" required></label>
-      <label>ما رأيك<textarea name="thoughts" required></textarea></label>
-      <label>رابط لعملك (اختياري)<input type="url" name="link" inputmode="url" placeholder="https://"></label>
-      <p class="cta"><button class="btn solid" type="submit">أرسل على واتساب</button><a class="btn" data-email href="mailto:gaafar48434@gmail.com?subject=%D8%B1%D8%A3%D9%8A%20%D9%81%D9%8A%20%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9">أو بالبريد</a></p>
-      <p class="fbnote" hidden>واتساب فتح والرسالة جاهزة — عدّلها لو حبيت، وبعدين ابعت.</p>
-      <noscript><p class="fbnote">لو الزر ما اشتغل: ابعتها على واتساب <a href="https://wa.me/201062946286">+20 106 294 6286</a> أو بالبريد <a href="mailto:gaafar48434@gmail.com">gaafar48434@gmail.com</a>.</p></noscript>
-    </form>
-  </div>
-</section>
-
-<section class="wrap" id="services">
-  <div class="shead rv" data-rv="0"><h2>الخدمات والأسعار</h2></div>
-  <p class="lede rv" data-rv="0">خمس خدمات، ولكل واحدة سعر مكتوب بالدولار. تبعت الموجز على واتساب، وأرد عليك بالسعر والمدة مكتوبين قبل ما أبدأ.</p>
-  <div class="packs rv" data-rv="65">
-    <article class="pack">
-      <div class="pk-top"><span class="num">01</span><h3>شعار</h3><span class="pk-price"><span class="cur">$</span>28</span></div>
-      <p class="pk-lede">علامة واحدة مرسومة من الأول، بثلاث صيغ: أفقي، ومكدس، والعلامة لوحدها.</p>
-      <ul class="pk-list">
-        <li>ملفات مصدر، وSVG وPNG وPDF</li>
-        <li>نسخة للخلفية الفاتحة، ونسخة للداكنة</li>
-      </ul>
-    </article>
-    <article class="pack lead">
-      <div class="pk-top"><span class="num">02</span><h3>هوية بصرية كاملة</h3><span class="pk-price"><span class="cur">$</span>74</span></div>
-      <p class="pk-lede">الهوية كلها في حزمة واحدة: العلامة، والألوان، والخط، وبطاقة العمل، والمنيو أو قائمة الأسعار، واللافتة.</p>
-      <ul class="pk-list">
-        <li>العلامة بثلاث صيغ، وملفاتها</li>
-        <li>ألوان بأكوادها، وخطان عربي ولاتيني</li>
-        <li>بطاقة عمل جاهزة للمطبعة</li>
-        <li>منيو أو قائمة أسعار</li>
-        <li>تصميم اللافتة</li>
-      </ul>
-    </article>
-    <article class="pack">
-      <div class="pk-top"><span class="num">03</span><h3>باكج السوشيال الشهري</h3><span class="pk-price"><span class="cur">$</span>46<span class="per">في الشهر</span></span></div>
-      <p class="pk-lede">12 بوست و4 ريلات في الشهر، على نفس النظام البصري.</p>
-      <ul class="pk-list">
-        <li>12 تصميم بوست في الشهر</li>
-        <li>4 ريلات مونتاج في الشهر</li>
-        <li>البوستات على نفس الهوية اللي عندك</li>
-      </ul>
-    </article>
-    <article class="pack">
-      <div class="pk-top"><span class="num">04</span><h3>مونتاج ريل</h3><span class="pk-price"><span class="cur">$</span>9–15</span></div>
-      <p class="pk-lede">ريل واحد: قص، وانتقالات، ونص على الشاشة.</p>
-      <ul class="pk-list">
-        <li>السعر حسب طول الريل وتفاصيله</li>
-        <li>تسليم عمودي 9:16</li>
-      </ul>
-    </article>
-    <article class="pack">
-      <div class="pk-top"><span class="num">05</span><h3>تصميم بوست واحد</h3><span class="pk-price"><span class="cur">$</span>3</span></div>
-      <p class="pk-lede">بوست واحد 1080×1350، على نظامك البصري.</p>
-      <ul class="pk-list">
-        <li>ملف جاهز للنشر</li>
-      </ul>
-    </article>
-  </div>
-  <p class="pk-note">الأسعار بالدولار، والطبع والتوصيل مش داخلين في السعر. أي شغل خارج اللي مكتوب هنا بيتسعّر كتابةً قبل ما يبدأ.</p>
-  <p class="cta" style="display:flex; gap:14px; flex-wrap:wrap; margin-top:22px"><a class="btn solid" href="https://wa.me/201062946286">اطلب على واتساب · <span dir="ltr">+20 106 294 6286</span></a><a class="btn" href="mailto:gaafar48434@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%B3%D8%B9%D8%B1">أو بالبريد</a></p>
-</section>
-
-<section class="wrap">
-  <div class="shead rv" data-rv="0"><h2>إزاي بنشتغل</h2></div>
-  <div class="how">
-    <div class="how-t rv" data-rv="0">
-      <h3>الطريقة</h3>
-      <p>تبعتلي الموجز على واتساب: اسم النشاط، وبيعمل إيه، والمدينة، وامتى محتاجه.</p>
-      <p>أرد عليك بسعر ومدة مكتوبين. توافق، أبدأ.</p>
-      <p>جولتين تعديل، وبعدهم الملفات النهائية.</p>
+<section class="sec" id="studio">
+  <div class="wrap studio-grid">
+    <div class="sec-head">
+      <p class="eyebrow" data-rv>01 — The studio</p>
+      <h2 class="sec-title" data-rv style="--d:60">One designer, one system, one project at a time.</h2>
     </div>
-    <dl class="spec rv" data-rv="65">
-      <div><dt>بطاقة العمل</dt><dd>85×55 مم، ورق 250 جرام</dd></div>
-      <div><dt>الزيادة للمطبعة</dt><dd>3 مم من كل ناحية</dd></div>
-      <div><dt>الألوان</dt><dd>CMYK، وعلامات قص</dd></div>
-      <div><dt>الصور</dt><dd>300 dpi على المقاس النهائي</dd></div>
-      <div><dt>لوحة الهوية</dt><dd>A3</dd></div>
+    <div class="studio-copy">
+      <p data-rv>Khayt Studio builds identities that hold together: the mark, the colours and the type, the print that follows them, the posts, the short film. Every job starts with the mark and ends with the files that go to a printer or a phone screen, drawn in the same hand.</p>
+      <p data-rv style="--d:60">The name means thread. That is the whole method: one line running through the sign, the bag, the menu, the feed and the film, so a customer meets the same business every time.</p>
+      <dl class="hours" data-rv style="--d:120">
+        <div class="now"><dt>Cairo</dt><dd>10:00 – 18:00</dd></div>
+        <div><dt>Dubai (winter)</dt><dd>11:00 – 19:00</dd></div>
+        <div><dt>Berlin</dt><dd>09:00 – 17:00</dd></div>
+        <div><dt>London</dt><dd>08:00 – 16:00</dd></div>
+        <div><dt>New York</dt><dd>03:00 – 11:00</dd></div>
+      </dl>
+      <ul class="notes">
+        <li data-rv>Calls with London and New York are booked in their morning, which is the studio's afternoon.</li>
+        <li data-rv style="--d:60">One project at a time, with the price and the timeline written down before anything starts.</li>
+        <li data-rv style="--d:120">Files are delivered in Arabic and English, on the same grid, from the same system.</li>
+        <li data-rv style="--d:180">Clients outside Egypt are welcome. Everything is written, and files arrive online.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="sec dark" id="work">
+  <div class="wrap">
+    <div class="sec-head row">
+      <div>
+        <p class="eyebrow" data-rv>02 — Work</p>
+        <h2 class="sec-title" data-rv style="--d:60">Six pieces, all made by the studio.</h2>
+      </div>
+      <p class="sec-lede" data-rv style="--d:100;max-width:34ch">No borrowed work and no client logos. Everything here was made by the studio for itself, to show what it can deliver.</p>
+    </div>
+    <div class="work-grid">
+      <a class="card bandit wide" href="work/bandit.html" data-rv>
+        <div class="thumb"><div class="bandit-thumb"><span class="bt-word">BANDIT</span><span class="bt-meta">Late night · 22:00–05:00</span></div></div>
+        <div class="body">
+          <div class="tag">Own concept · identity and film</div>
+          <h3>BANDIT</h3>
+          <p>A late-night sandwich shop that opens when the city closes. A mark cut hard, a raccoon in a red jacket, a stripe system, packaging, cups and a shop front.</p>
+          <div class="meta"><span>Identity</span><span>Brand system</span><span>Nine slides</span></div>
+        </div>
+      </a>
+      <a class="card" href="work/bunn.html" data-rv style="--d:60">
+        <div class="thumb"><img src="assets/cases/bunn-lead.jpg" alt="The Bunn identity board: the mark inside an arch on a green ground of coffee beans, with the colour board beside it" width="1200" height="750" loading="lazy" decoding="async"></div>
+        <div class="body">
+          <div class="tag">Own concept · identity</div>
+          <h3>Bunn</h3>
+          <p>A coffee roastery in Port Said. One mark in an arch, five colours, two typefaces, and every piece drawn in the same ink.</p>
+          <div class="meta"><span>Identity</span><span>7 pieces</span></div>
+        </div>
+      </a>
+      <a class="card half" href="work/khamira.html" data-rv style="--d:120">
+        <div class="thumb"><img src="assets/cases/khamira-bag-hero.jpg" alt="A printed kraft bag for Khamira bakery" width="895" height="925" loading="lazy" decoding="async"></div>
+        <div class="body">
+          <div class="tag">Own concept · identity</div>
+          <h3>Khamira</h3>
+          <p>A bakery in Port Said: mark, colour and type board, usage sheet, two signs, bag, box, sticker, card and price list.</p>
+          <div class="meta"><span>Identity</span><span>10 pieces</span></div>
+        </div>
+      </a>
+      <a class="card half" href="work/fenjan.html" data-rv style="--d:180">
+        <div class="thumb"><img src="assets/cases/card-01.jpg" alt="Fenjan A3 poster: «Roasted every three days» in large Arabic type" width="1080" height="1350" loading="lazy" decoding="async"></div>
+        <div class="body">
+          <div class="tag">Own concept · print</div>
+          <h3>Fenjan</h3>
+          <p>A print pack for a roastery: A3 poster, price list, card, 50 mm sticker, gift box and a print-ready sheet.</p>
+          <div class="meta"><span>Print</span><span>6 pieces</span></div>
+        </div>
+      </a>
+      <a class="card half" href="work/northgate.html" data-rv style="--d:120">
+        <div class="thumb"><img src="assets/cases/card-03.jpg" alt="The Northgate physiotherapy leaflet" width="1080" height="1350" loading="lazy" decoding="async"></div>
+        <div class="body">
+          <div class="tag">Own concept · bilingual</div>
+          <h3>Northgate</h3>
+          <p>A two-page leaflet for a physiotherapy clinic, Arabic and English set on one grid so neither reads as the translation.</p>
+          <div class="meta"><span>Bilingual</span><span>Editorial</span></div>
+        </div>
+      </a>
+      <a class="card half" href="work/sheet-rescue.html" data-rv style="--d:180">
+        <div class="thumb"><img src="assets/cases/card-04.jpg" alt="The Sheet Rescue service card" width="1080" height="1350" loading="lazy" decoding="async"></div>
+        <div class="body">
+          <div class="tag">Own concept · data</div>
+          <h3>Sheet Rescue</h3>
+          <p>A record-cleaning sample: 208 rows in, 8 duplicates removed, 6 flagged for review, 194 out clean.</p>
+          <div class="meta"><span>Sheets</span><span>Data</span></div>
+        </div>
+      </a>
+    </div>
+    <div class="work-note">
+      <p data-rv>Every piece on this site was made by the studio for itself. When a client's work goes up, it goes up with the client's permission, and not before.</p>
+      <a class="link-line" href="#contact" data-rv style="--d:60">Ask for the full set →</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="services">
+  <div class="wrap">
+    <div class="sec-head row">
+      <div>
+        <p class="eyebrow" data-rv>03 — Services and prices</p>
+        <h2 class="sec-title" data-rv style="--d:60">Fixed scope, fixed price, in writing.</h2>
+      </div>
+      <p class="sec-lede" data-rv style="--d:100">Send the brief on WhatsApp and the price and the timeline come back written, before anything starts.</p>
+    </div>
+    <div class="packs">
+      <article class="pack feature" data-rv>
+        <div>
+          <div class="top"><span class="num">00</span><span class="price"><span class="cur">$</span>480</span></div>
+          <h3 style="margin-top:10px">Studio system</h3>
+          <p class="lede" style="margin-top:12px">The whole studio on one brief: the identity, the print that goes with it, a month of posts and four reels, built as one system and delivered as one set of files.</p>
+        </div>
+        <ul>
+          <li>One identity: mark, colours, type, business card, and an identity board</li>
+          <li>The print that follows it: menu or price list, poster, bag or box, sticker</li>
+          <li>A month of posts and four reels, on the same system, in Arabic and English</li>
+          <li>A written price and timeline before anything starts, and two rounds of edits</li>
+          <li>One project at a time, and the files are yours when the invoice is paid</li>
+        </ul>
+      </article>
+      <article class="pack" data-rv style="--d:60">
+        <div class="top"><span class="num">01</span><span class="price"><span class="cur">$</span>28</span></div>
+        <h3>Logo</h3>
+        <p class="lede">One mark drawn from scratch in three forms: horizontal, stacked, and the mark alone.</p>
+        <ul><li>Source files, plus SVG, PNG and PDF</li><li>A version for light grounds and one for dark</li></ul>
+      </article>
+      <article class="pack" data-rv style="--d:120">
+        <div class="top"><span class="num">02</span><span class="price"><span class="cur">$</span>74</span></div>
+        <h3>Full visual identity</h3>
+        <p class="lede">The mark, the colours, the type, the business card, the menu or price list, and the sign.</p>
+        <ul><li>The mark in three forms, with its files</li><li>Colours with their codes, two typefaces, Arabic and Latin</li><li>A print-ready business card</li><li>A menu or a price list</li><li>Sign design</li></ul>
+      </article>
+      <article class="pack" data-rv style="--d:60">
+        <div class="top"><span class="num">03</span><span class="price"><span class="cur">$</span>46<span class="per">per month</span></span></div>
+        <h3>Monthly social package</h3>
+        <p class="lede">Twelve posts and four reels a month, on the system you already have.</p>
+        <ul><li>Twelve post designs a month</li><li>Four edited reels a month</li><li>Built on your identity, not on a template</li></ul>
+      </article>
+      <article class="pack" data-rv style="--d:120">
+        <div class="top"><span class="num">04</span><span class="price"><span class="cur">$</span>9–15</span></div>
+        <h3>Reel edit</h3>
+        <p class="lede">One reel: the cut, the transitions, the text on screen.</p>
+        <ul><li>The price follows the length and the detail</li><li>Delivered vertical, 9:16</li></ul>
+      </article>
+      <article class="pack" data-rv style="--d:180">
+        <div class="top"><span class="num">05</span><span class="price"><span class="cur">$</span>3</span></div>
+        <h3>Single post</h3>
+        <p class="lede">One post at 1080×1350, drawn on your system.</p>
+        <ul><li>A file ready to publish</li></ul>
+      </article>
+    </div>
+    <p class="pk-note" data-rv>Prices are in US dollars. Printing and delivery are not included. Anything outside what is listed is quoted in writing before it starts.</p>
+    <div class="cta" data-rv>
+      <a class="btn wa" href="https://wa.me/201062946286">Ask on WhatsApp · +20 106 294 6286</a>
+      <a class="btn" href="mailto:gaafar48434@gmail.com?subject=Price%20request">Or email the brief</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="process">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" data-rv>04 — How it runs</p>
+      <h2 class="sec-title" data-rv style="--d:60">Three steps, and a date you can hold me to.</h2>
+    </div>
+    <div class="steps">
+      <div class="step" data-rv>
+        <span class="n">01</span>
+        <h3>The brief</h3>
+        <p>You send the name in Arabic and Latin, what the business does, the city, two references you like and one you do not, and the date you actually need it.</p>
+      </div>
+      <div class="step" data-rv style="--d:60">
+        <span class="n">02</span>
+        <h3>The quote</h3>
+        <p>You get a written price and timeline. It changes only if you change the scope. You agree, the work starts, and one project holds the studio at a time.</p>
+      </div>
+      <div class="step" data-rv style="--d:120">
+        <span class="n">03</span>
+        <h3>Two rounds, then the files</h3>
+        <p>One round on the direction, one on the detail. Then the source files, the print-ready PDFs and the fonts licensed in your name.</p>
+      </div>
+    </div>
+    <dl class="spec" data-rv>
+      <div><dt>Business card</dt><dd>85×55 mm · 250 gsm</dd></div>
+      <div><dt>Bleed</dt><dd>3 mm every side</dd></div>
+      <div><dt>Colour</dt><dd>CMYK, crop marks</dd></div>
+      <div><dt>Images</dt><dd>300 dpi at final size</dd></div>
+      <div><dt>Identity board</dt><dd>A3</dd></div>
+      <div><dt>Languages</dt><dd>Arabic and English</dd></div>
     </dl>
-  </div>
-  <p class="note">أي شغل خارج النطاق المتفق عليه يُسعَّر كتابةً قبل أن يبدأ.</p>
-
-  <div class="need rv" data-rv="65">
-    <div>
-      <h3>ما نحتاجه منك</h3>
-      <ul>
-        <li>اسم النشاط، بالعربي وباللاتيني كما تريده على اللافتة</li>
-        <li>ما يفعله النشاط، وفي أي مدينة</li>
-        <li>مرجعان أو ثلاثة تحبها، وواحد لا تحبه</li>
-        <li>المواد التي عندك: صور، أو نص، أو شعار قديم</li>
-        <li>الموعد الذي تحتاجه فعلًا</li>
-      </ul>
+    <div class="two">
+      <div data-rv>
+        <h3>What I need from you</h3>
+        <ul>
+          <li>The name, in Arabic and Latin, as you want it on the sign</li>
+          <li>What the business does, and in which city</li>
+          <li>Two or three references you like, and one you do not</li>
+          <li>Whatever you already have: photos, copy, an old mark</li>
+          <li>The date you actually need it by</li>
+        </ul>
+      </div>
+      <div data-rv style="--d:60">
+        <h3>The files are yours</h3>
+        <ul>
+          <li>Editable source files, not a flattened image</li>
+          <li>Print-ready PDF: CMYK, 3 mm bleed, crop marks</li>
+          <li>Fonts licensed in your name</li>
+          <li>Ownership passes to you when the invoice is paid</li>
+        </ul>
+      </div>
     </div>
-    <div>
-      <h3>الملفات ملكك</h3>
-      <ul>
-        <li>ملفات مصدر قابلة للتعديل، لا صورة مسطَّحة</li>
-        <li>PDF جاهز للطبع: CMYK، وحدود قطع 3 مم، وعلامات قص</li>
-        <li>الخطوط مرخَّصة باسمك</li>
-        <li>الملكية تنتقل إليك عند اكتمال الدفع</li>
-      </ul>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="wrap narrow">
+    <div class="sec-head">
+      <p class="eyebrow" data-rv>05 — Questions</p>
+      <h2 class="sec-title" data-rv style="--d:60">Before you write.</h2>
+    </div>
+    <div class="faq">
+      <details data-rv><summary>How long does it take?</summary><p>The timeline is written into the quote with the price, and it starts the day the material reaches me. An identity usually runs one to two weeks; the studio system runs longer because the posts and the reels sit inside it.</p></details>
+      <details data-rv style="--d:40"><summary>What do I send first?</summary><p>The name in Arabic and Latin, what the business does, the city, one or two references you like, and the date you need it. Photos, copy and an old mark help, but they are not a reason to wait.</p></details>
+      <details data-rv style="--d:80"><summary>Do you work in English?</summary><p>Yes. The studio works in Arabic and English, and files are delivered in both when you ask. Arabic is set in a typeface chosen for it, not translated into a Latin layout.</p></details>
+      <details data-rv style="--d:120"><summary>How many rounds of edits?</summary><p>Two: one on the direction, one on the detail. Anything after that is new work with its own brief and its own price.</p></details>
+      <details data-rv style="--d:160"><summary>Who owns the files?</summary><p>You do, once the invoice is paid: source files, print-ready PDFs, and fonts licensed in your name.</p></details>
+      <details data-rv style="--d:200"><summary>Do you work outside Egypt?</summary><p>Yes, and most of the work is remote. Everything is written, files arrive online, and calls are booked in the hours listed above.</p></details>
+      <details data-rv style="--d:240"><summary>How is the price set?</summary><p>A fixed price, written in the quote. It changes only if you change the scope.</p></details>
+      <details data-rv style="--d:280"><summary>Is any of this client work?</summary><p>Not yet. Everything shown on this site is the studio's own work, made to show what it can deliver. No client is named, and no work is borrowed.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow" data-rv>06 — Contact</p>
+      <h2 class="sec-title" data-rv style="--d:60">Send the brief.</h2>
+      <p class="sec-lede" data-rv style="--d:100">WhatsApp is the quickest door. The form below opens your email app with the brief already written, and it goes to the studio's own inbox.</p>
+    </div>
+    <div class="contact-grid">
+      <form class="brief" data-rv>
+        <div class="row">
+          <label class="f"><span>Your name</span><input type="text" name="name" autocomplete="name" required></label>
+          <label class="f"><span>Email</span><input type="email" name="email" autocomplete="email" required></label>
+        </div>
+        <div class="row">
+          <label class="f"><span>Business and city</span><input type="text" name="business" placeholder="Khamira, Port Said"></label>
+          <label class="f"><span>Needed by</span><input type="text" name="timeline" placeholder="Mid January"></label>
+        </div>
+        <label class="f"><span>What you need</span>
+          <select name="service">
+            <option>Studio system — $480</option>
+            <option>Full visual identity — $74</option>
+            <option>Logo — $28</option>
+            <option>Monthly social package — $46</option>
+            <option>Reel edit — $9–15</option>
+            <option>Single post — $3</option>
+            <option>Something else</option>
+          </select>
+        </label>
+        <label class="f"><span>The brief</span><textarea name="message" placeholder="What the business does, who it speaks to, and anything you already have." required></textarea></label>
+        <button class="btn solid" type="submit">Open in email <span class="arw" aria-hidden="true">→</span></button>
+        <p class="form-note">Nothing is stored on this site. The button opens your own mail app with the message filled in, addressed to gaafar48434@gmail.com.</p>
+        <p class="form-out" id="formOut" hidden></p>
+        <noscript><p class="form-note">Without JavaScript: write to <a href="mailto:gaafar48434@gmail.com">gaafar48434@gmail.com</a> or send it on <a href="https://wa.me/201062946286">WhatsApp</a>.</p></noscript>
+      </form>
+      <div data-rv style="--d:80">
+        <div class="card-wa">
+          <h3>WhatsApp, and you get a price back.</h3>
+          <p>Send the name, what the business does, the city and the date. The reply is the price and the timeline, written.</p>
+          <a class="btn" href="https://wa.me/201062946286">Open WhatsApp <span class="arw" aria-hidden="true">→</span></a>
+        </div>
+        <dl class="contact-list">
+          <div><dt>Studio</dt><dd>Khayt Studio · خيط ستوديو</dd></div>
+          <div><dt>Designer</dt><dd>Ahmed Negm</dd></div>
+          <div><dt>Phone</dt><dd><a href="tel:+201062946286" dir="ltr">+20 106 294 6286</a></dd></div>
+          <div><dt>Email</dt><dd><a href="mailto:gaafar48434@gmail.com">gaafar48434@gmail.com</a></dd></div>
+          <div><dt>Hours</dt><dd>10:00 – 18:00 Cairo</dd></div>
+          <div><dt>Languages</dt><dd>Arabic · English</dd></div>
+        </dl>
+      </div>
     </div>
   </div>
 </section>
 
 </main>
 
-<section class="wrap" id="faq">
-  <div class="shead rv" data-rv="0"><h2>أسئلة قبل أن تكتب</h2></div>
-  <div class="faq">
-    <details class="rv" data-rv="0"><summary>بياخد وقت قد إيه؟</summary><p>المدة بتتكتب في العرض مع السعر، وبتتحسب من يوم ما توصلني المواد.</p></details>
-    <details class="rv" data-rv="65"><summary>أبعت إيه الأول؟</summary><p>اسم النشاط بالعربي وباللاتيني، وبيعمل إيه، والمدينة، ومرجع أو اتنين بتحبهم، وامتى محتاجه.</p></details>
-    <details class="rv" data-rv="130"><summary>بتشتغل بالإنجليزي؟</summary><p>أيوه. الموقع بالعربي والإنجليزي، والملفات بتتسلم بالاتنين لو طلبت.</p></details>
-    <details class="rv" data-rv="195"><summary>كام تعديل؟</summary><p>جولتين: واحدة على الاتجاه، وواحدة على التفاصيل. بعدهم أي شغل جديد بيبقى بموجزه.</p></details>
-    <details class="rv" data-rv="260"><summary>من يملك الملفات؟</summary><p>أنت، عند اكتمال الدفع: ملفات المصدر، وPDF جاهز للطبع، والخطوط مرخَّصة باسمك.</p></details>
-    <details class="rv" data-rv="325"><summary>بتشتغل برة مصر؟</summary><p>أيوه، عن بعد. كل حاجة بتتكتب، والملفات بتتبعت على الإنترنت.</p></details>
-    <details class="rv" data-rv="390"><summary>السعر بيتحدد إزاي؟</summary><p>سعر ثابت مكتوب في العرض. مش بيتغير غير لو النطاق اتغير بطلب منك.</p></details>
-  </div>
-</section>
-
-
-<section class="wrap ctablk" id="brief">
-  <div class="shead rv" data-rv="0"><h2>عايز تبدأ؟</h2></div>
-  <p class="lede rv" data-rv="65">ابعت على واتساب: اسم النشاط، وبيعمل إيه، والمدينة، وامتى محتاجه. هرد عليك بسعر ومدة مكتوبين.</p>
-  <p class="cta rv" data-rv="130"><a class="btn solid" href="https://wa.me/201062946286">أرسل الموجز على واتساب</a><a class="btn" href="mailto:gaafar48434@gmail.com?subject=%D8%A7%D9%84%D9%85%D9%88%D8%AC%D8%B2">أو بالبريد</a><a class="btn" href="shop/brief/">البريف المكتوب</a></p>
-</section>
-
-<footer class="site" id="contact">
-  <div class="wrap fgrid">
-    <div>
-      <div class="fbrand">
-        <svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="15" fill="#0F1417"/><rect x="15" y="17" width="21" height="5" rx="2.5" fill="#F4F0E8"/><rect x="24" y="29.5" width="25" height="5" rx="2.5" fill="#D9542B"/><rect x="15" y="42" width="17" height="5" rx="2.5" fill="#F4F0E8"/></svg>
-        <div><div style="font-weight:700">خيط ستوديو</div><div class="lat" style="font-size:13px;color:#7C878E">Khayt Studio</div></div>
+<footer class="site">
+  <div class="wrap">
+    <div class="f-top">
+      <div>
+        <div class="f-mark">
+          <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#F4EFE4"/><rect x="15" y="17" width="21" height="5" rx="2.5" fill="#17150F"/><rect x="24" y="29.5" width="25" height="5" rx="2.5" fill="#C2492A"/><rect x="15" y="42" width="17" height="5" rx="2.5" fill="#17150F"/></svg>
+          <span class="word">Khayt Studio</span>
+        </div>
+        <p class="f-note">A small design studio in Cairo, working in Arabic and English, on one system per business.</p>
       </div>
-      <div class="fmeta idf" style="margin-top:16px"><div class="fname">أحمد نجم</div><div class="fline"><a class="tel" href="tel:+201062946286" dir="ltr">+20 106 294 6286</a></div><div class="fline"><a class="wa" href="https://wa.me/201062946286">واتساب</a> · <a href="mailto:gaafar48434@gmail.com">gaafar48434@gmail.com</a></div><div class="fline"><a href="#services">التسعير</a> · <a href="shop/licence/">الترخيص</a> · <a href="shop/brief/">البريف</a></div><div class="fline">عربي وإنجليزي · من 10:00 إلى 18:00، توقيت القاهرة</div><div class="fline" style="margin-top:8px">© 2026 خيط ستوديو — جميع الحقوق محفوظة · <a href="rights/">حقوق الملكية</a></div></div>
+      <div class="f-links">
+        <a href="#work">Work</a>
+        <a href="#services">Services and prices</a>
+        <a href="#process">How it runs</a>
+        <a href="#contact">Contact</a>
+        <a href="ar/index.html" hreflang="ar" lang="ar">العربية</a>
+      </div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 Khayt Studio — Ahmed Negm · All rights reserved</span>
+      <span>Cairo · 10:00 – 18:00 · Arabic and English</span>
     </div>
   </div>
 </footer>
-<script src="assets/lang.js?v=2bcfdc88"></script>
-<script src="assets/reveal.js?v=7f9e3c64"></script>
-<script src="assets/sound.js?v=7d6d7bcc" defer></script>
-<script src="assets/form.js?v=29b4509b" defer></script>
-<script src="assets/tools.js?v=b66c0254" defer></script>
+
+<script>
+(function(){
+  var d=document.documentElement;
+  // reveal
+  if('IntersectionObserver' in window && d.classList.contains('js')){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
+      });
+    },{rootMargin:'0px 0px -6% 0px',threshold:.06});
+    var els=document.querySelectorAll('[data-rv]');
+    for(var i=0;i<els.length;i++){io.observe(els[i]);}
+    window.__rv=1;
+  }
+  // sticky header rule
+  var h=document.querySelector('header.site');
+  if(h){
+    var onS=function(){h.classList.toggle('stuck',window.scrollY>6);};
+    onS();window.addEventListener('scroll',onS,{passive:true});
+  }
+  // brief form -> mail
+  var f=document.querySelector('form.brief');
+  if(f){
+    f.addEventListener('submit',function(e){
+      e.preventDefault();
+      var g=function(n){var el=f.querySelector('[name="'+n+'"]');return el?el.value:'';};
+      var subj='Project brief — '+(g('name')||'')+(g('business')?' · '+g('business'):'');
+      var body=['Name: '+g('name'),'Email: '+g('email'),'Business and city: '+g('business'),'Service: '+g('service'),'Needed by: '+g('timeline'),'','Brief:',g('message'),'','Sent from khayt-studio.github.io'].join('\n');
+      var url='mailto:gaafar48434@gmail.com?subject='+encodeURIComponent(subj)+'&body='+encodeURIComponent(body);
+      var out=document.getElementById('formOut');
+      if(out){
+        out.hidden=false;
+        out.innerHTML='Opening your email app. If nothing opens, <a href="'+url+'">send it this way</a>, or use <a href="https://wa.me/201062946286">WhatsApp</a>.';
+      }
+      window.location.href=url;
+    });
+  }
+})();
+</script>
 </body>
 </html>
