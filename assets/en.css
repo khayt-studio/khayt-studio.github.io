@@ -64,3 +64,6 @@ html[lang="en"] body, body.en{
 .skip{left:10px;right:auto}
 .pk-price{margin-left:auto;margin-right:0}
 .est-rows label span{margin-left:auto;margin-right:0}
+
+/* the reel on the English page */
+.reel{display:block; width:100%; max-width:400px; height:auto; margin:22px 0 0; border-radius:10px; background:#0C1116; aspect-ratio:9/16}
