@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="author" content="Ahmed Negm">
 <title>Bunn · Khayt Studio</title>
-<meta name="description" content="Bunn: an identity for the studio's own coffee roastery concept in Port Said. Mark in an arch, identity board, storefront, menu, cup and posts.">
+<meta name="description" content="Bunn: an identity for the studio's own coffee roastery concept in Port Said. A mark in an arch, five colours and two typefaces, applied to real objects.">
 <link rel="canonical" href="https://khayt-studio.github.io/work/bunn.html">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Khayt Studio · خيط ستوديو">
 <meta property="og:title" content="Bunn · Khayt Studio">
-<meta property="og:description" content="Bunn: an identity for the studio's own coffee roastery concept in Port Said. Mark in an arch, identity board, storefront, menu, cup and posts.">
+<meta property="og:description" content="Bunn: an identity for the studio's own coffee roastery concept in Port Said. A mark in an arch, five colours and two typefaces, applied to real objects.">
 <meta property="og:url" content="https://khayt-studio.github.io/work/bunn.html">
 <meta property="og:image" content="https://khayt-studio.github.io/assets/share-card.png">
 <meta name="theme-color" content="#F4EFE4">
@@ -30,10 +30,73 @@
 })(document.documentElement);
 </script>
 <style>
-.bunn-page .bd-slide img{border-color:rgba(23,21,15,.16);background:#F4EFE4}
-.bunn-page .bd-num{color:#C2492A}
-.bunn-page .bd-slide h3{color:#17150F}
-.bunn-page .bd-slide .cap p{color:rgba(23,21,15,.74)}
+/* Bunn case skin - preview. Palette lifted from the identity board:
+   green #10524C, crema #F3ECDA, copper #D6703F, coffee ink #2B170C. */
+.bunn-page{
+  --bn-green:#0C2B26;--bn-green-2:#123833;--bn-crema:#F1E7CE;--bn-crema-2:#F6EEDB;
+  --bn-copper:#D6703F;--bn-amber:#EDBB7C;--bn-ink:#2B170C;
+  background:var(--bn-green);color:var(--bn-crema);
+}
+.bunn-page .grain{opacity:.3;mix-blend-mode:soft-light}
+/* header + footer */
+.bunn-page header.site{background:rgba(8,30,26,.92);border-bottom:1px solid rgba(241,231,206,.14)}
+.bunn-page .brand .word{color:var(--bn-crema-2)}
+.bunn-page .brand .mark{border-radius:14px;box-shadow:0 0 0 1px rgba(237,187,124,.4)}
+.bunn-page .brand .mark rect:first-child{fill:var(--bn-green-2)}
+.bunn-page nav.nav a{color:rgba(241,231,206,.7)}
+.bunn-page nav.nav a:hover{color:var(--bn-amber)}
+.bunn-page .lang{border-color:rgba(241,231,206,.3);color:var(--bn-crema)}
+.bunn-page .lang:hover{background:var(--bn-copper);border-color:var(--bn-copper);color:#FFF6E6}
+.bunn-page footer.site{background:#08211D;color:rgba(241,231,206,.62)}
+.bunn-page footer.site a{color:rgba(241,231,206,.82)}
+.bunn-page footer.site a:hover{color:var(--bn-amber)}
+/* case head */
+.bunn-page .case-head{position:relative;overflow:hidden}
+.bunn-page .case-head>.wrap{position:relative;z-index:1}
+.bunn-page .case-head::before{content:"";position:absolute;z-index:0;right:calc(var(--pad)*-0.25);top:clamp(6px,2.6vw,40px);
+  width:min(38vw,400px);height:min(50vw,520px);border:1px solid rgba(214,112,63,.4);border-bottom:0;
+  border-radius:50% 50% 0 0/34% 34% 0 0;pointer-events:none}
+@media (max-width:820px){.bunn-page .case-head::before{display:none}}
+.bunn-page .pback a{color:rgba(241,231,206,.55)}
+.bunn-page .pback a:hover{color:var(--bn-amber)}
+.bunn-page .eyebrow{color:var(--bn-amber)}
+.bunn-page .case-head h1{color:var(--bn-crema-2);letter-spacing:-.032em}
+.bunn-page .case-head h1 span[lang="ar"]{color:var(--bn-amber)}
+.bunn-page .case-head .lede{color:rgba(241,231,206,.8);max-width:56ch}
+.bunn-page .case-meta{border-top:1px solid rgba(241,231,206,.22)}
+.bunn-page .case-meta dt{color:rgba(237,187,124,.9)}
+.bunn-page .case-meta dd{color:var(--bn-crema)}
+.bunn-page .case-facts{background:var(--bn-green-2);border:1px solid rgba(241,231,206,.1);
+  padding:clamp(18px,2.4vw,30px);border-radius:2px}
+.bunn-page .case-facts b{color:var(--bn-amber)}
+.bunn-page .case-facts p{color:rgba(241,231,206,.78)}
+/* kraft quote band */
+.bunn-page .case-pull{background:#D9C49D;color:var(--bn-ink);border-top:1px solid rgba(43,23,12,.18);
+  border-bottom:1px solid rgba(43,23,12,.18)}
+.bunn-page .case-pull .pullq{color:var(--bn-ink);font-style:italic;letter-spacing:-.022em}
+.bunn-page .case-pull .pullq+.pullq{color:#7C4426}
+/* hero board */
+.bunn-page .case-hero .frame{background:var(--bn-crema-2);border:1px solid rgba(214,112,63,.45)}
+.bunn-page .case-hero figcaption{color:rgba(241,231,206,.62)}
+.bunn-page .case-hero figcaption b{color:var(--bn-crema)}
+/* slides */
+.bunn-page .case-sec{border-top:1px solid rgba(241,231,206,.14)}
+.bunn-page .bd-slide img{border:1px solid rgba(214,112,63,.38);background:var(--bn-crema-2)}
+.bunn-page .bd-num{color:var(--bn-copper);font-family:var(--mono);letter-spacing:.1em}
+.bunn-page .bd-slide h3{font-family:var(--serif);font-weight:400;text-transform:none;letter-spacing:-.02em;
+  color:var(--bn-crema-2);font-size:clamp(23px,2.7vw,38px);line-height:1.08}
+[dir="rtl"].bunn-page .bd-slide h3,[dir="rtl"] .bunn-page .bd-slide h3{font-family:var(--ar);font-weight:600;letter-spacing:0;line-height:1.3}
+.bunn-page .bd-slide .cap p{color:rgba(241,231,206,.74)}
+/* close */
+.bunn-page .case-next{border-top:1px solid rgba(241,231,206,.14)}
+.bunn-page .cnrow>span{color:rgba(237,187,124,.85)}
+.bunn-page .cnrow a{color:var(--bn-crema-2)}
+.bunn-page .cnrow a:hover{color:var(--bn-copper)}
+.bunn-page .btn{border-color:rgba(241,231,206,.45);color:var(--bn-crema)}
+.bunn-page .btn:hover{border-color:var(--bn-amber);color:var(--bn-amber)}
+.bunn-page .btn.solid{background:var(--bn-copper);border-color:var(--bn-copper);color:#2B170C}
+.bunn-page .btn.solid:hover{background:#E3824F;border-color:#E3824F;color:var(--bn-ink)}
+.bunn-page .pk-note{color:rgba(241,231,206,.58)}
 </style>
 </head>
 <body class="bunn-page en">
@@ -60,12 +123,12 @@
     <p class="pback" data-rv><a href="../index.html#work">← All work</a></p>
     <p class="eyebrow" data-rv style="margin-top:22px">Case · own concept, not a client</p>
     <h1 data-rv style="--d:60">Bunn <span lang="ar" dir="rtl" style="font-family:var(--ar);font-weight:400">(بُنّ)</span></h1>
-    <p class="lede" data-rv style="--d:120">An identity for a coffee roastery in Port Said. One mark inside an arch, five colours and two typefaces, on the menu, the storefront, the posts and the cup.</p>
+    <p class="lede" data-rv style="--d:120">An identity for a coffee roastery in Port Said. One mark inside an arch, five colours and two typefaces, applied to real objects.</p>
     <dl class="case-meta"><div><dt>Role</dt><dd>Identity and print</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Deliverables</dt><dd>One board, eight applied pieces</dd></div><div><dt>Language</dt><dd>Arabic and English</dd></div><div><dt>Status</dt><dd>Own concept, not a client</dd></div></dl>
     <div class="case-facts" data-rv style="--d:180">
       <div><b>The aim</b><p>A coffee roastery in Port Said, opening with nothing drawn yet: the mark, the menu, the storefront and the posts. The whole identity sits inside one arch.</p></div>
       <div><b>Who it is for</b><p>People who buy their coffee by the bag and ask where it was roasted, and the walk-in trade that wants a good cup at eight in the morning. Regulars, not passers-by.</p></div>
-      <div><b>What was delivered</b><p>The mark, the identity board, the storefront, the menu, the cup and two posts: 7 pieces.</p></div>
+      <div><b>What was delivered</b><p>The identity board, and the eight applications shown in the case.</p></div>
     </div>
   </div>
 </section>
