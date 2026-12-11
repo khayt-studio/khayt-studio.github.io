@@ -5,21 +5,23 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="author" content="Ahmed Negm">
 <title>Northgate · Khayt Studio</title>
-<meta name="description" content="Northgate: a bilingual two-page leaflet for the studio's own physiotherapy clinic concept, Arabic and English set on one grid.">
+<meta name="description" content="Northgate: a bilingual print pack for the studio's own physiotherapy clinic concept in Port Said. A patient guide, a prescription pad, an appointment card and a home programme on one system.">
 <link rel="canonical" href="https://khayt-studio.github.io/work/northgate.html">
+<link rel="alternate" hreflang="en" href="https://khayt-studio.github.io/work/northgate.html">
+<link rel="alternate" hreflang="ar" href="https://khayt-studio.github.io/ar/work/northgate.html">
 <link rel="icon" href="../favicon.svg" type="image/svg+xml">
 <link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="../favicon-180.png">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Khayt Studio · خيط ستوديو">
 <meta property="og:title" content="Northgate · Khayt Studio">
-<meta property="og:description" content="Northgate: a bilingual two-page leaflet for the studio's own physiotherapy clinic concept, Arabic and English set on one grid.">
+<meta property="og:description" content="Northgate: a bilingual print pack for the studio's own physiotherapy clinic concept in Port Said. A patient guide, a prescription pad, an appointment card and a home programme on one system.">
 <meta property="og:url" content="https://khayt-studio.github.io/work/northgate.html">
 <meta property="og:image" content="https://khayt-studio.github.io/assets/share-card.png">
-<meta name="theme-color" content="#F4EFE4">
+<meta name="theme-color" content="#101B22">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/site.css?v=3">
 <script>
 (function(d){
@@ -29,8 +31,92 @@
   setTimeout(function(){if(!window.__rv){d.classList.remove('js')}},1500);
 })(document.documentElement);
 </script>
+<style>
+/* Northgate case skin. Palette taken from the identity sheet:
+   gate ink #101B22, signal #D9452B, bone #F2EDE1, steel #8FA3AC. Type: Archivo. */
+.ng-page{
+  --ng-ink:#101B22;--ng-ink-2:#182831;--ng-signal:#D9452B;--ng-signal-2:#EC6A4B;
+  --ng-bone:#F2EDE1;--ng-bone-2:#FAF6EC;--ng-steel:#8FA3AC;--ng-clay:#8A3A24;
+  --sans:"Archivo","Instrument Sans",system-ui,sans-serif;
+  --serif:"Archivo","Instrument Sans",system-ui,sans-serif;
+  background:var(--ng-ink);color:rgba(242,237,225,.84);
+}
+.ng-page .grain{opacity:.26;mix-blend-mode:soft-light}
+/* header + footer */
+.ng-page header.site{background:rgba(16,27,34,.94);border-bottom:1px solid rgba(242,237,225,.14)}
+.ng-page .brand .word{color:var(--ng-bone-2);font-family:var(--sans);font-weight:600;letter-spacing:-.01em}
+.ng-page .brand .mark{box-shadow:0 0 0 1px rgba(242,237,225,.22)}
+.ng-page nav.nav a{color:rgba(242,237,225,.72)}
+.ng-page nav.nav a:hover{color:var(--ng-bone-2)}
+.ng-page .lang{border-color:rgba(242,237,225,.32);color:var(--ng-bone)}
+.ng-page .lang:hover{background:var(--ng-signal);border-color:var(--ng-signal);color:#FFF6EE}
+.ng-page footer.site{background:#0C151B;color:rgba(242,237,225,.64)}
+.ng-page footer.site a{color:rgba(242,237,225,.84)}
+.ng-page footer.site a:hover{color:var(--ng-signal-2)}
+.ng-page footer.site .f-note{color:rgba(242,237,225,.64)}
+/* case head */
+.ng-page .case-head{padding-bottom:clamp(14px,2vw,22px)}
+.ng-page .pback a{color:rgba(242,237,225,.62)}
+.ng-page .pback a:hover{color:var(--ng-signal-2)}
+.ng-page .eyebrow{color:var(--ng-signal-2)}
+.ng-page .case-head h1{font-family:var(--sans);font-weight:700;letter-spacing:-.035em;line-height:.94;color:var(--ng-bone-2)}
+.ng-page .case-head h1 span[lang="ar"]{font-family:var(--ar);font-weight:400;color:var(--ng-steel);letter-spacing:0}
+.ng-page .case-head .lede{color:rgba(242,237,225,.84);max-width:58ch}
+.ng-page .case-meta{border-top:1px solid rgba(242,237,225,.22)}
+.ng-page .case-meta dt{color:rgba(242,237,225,.66)}
+.ng-page .case-meta dd{color:var(--ng-bone)}
+.ng-page .case-facts{border-top:1px solid rgba(242,237,225,.16)}
+.ng-page .case-facts b{color:var(--ng-signal-2)}
+.ng-page .case-facts p{color:rgba(242,237,225,.8)}
+/* the range scale, once, drawn from the identity */
+.ng-scale{position:relative;height:74px;margin-top:clamp(26px,3.4vw,42px)}
+.ng-scale .ng-ticks{position:absolute;left:0;right:0;bottom:26px;height:16px;
+  border-bottom:1px solid rgba(242,237,225,.34);
+  background:repeating-linear-gradient(90deg,rgba(242,237,225,.34) 0 1px,transparent 1px 16.6667%)}
+.ng-scale .ng-45{position:absolute;inset-inline-start:50%;bottom:26px;width:2px;height:24px;background:var(--ng-signal);transform:translateX(-1px)}
+.ng-scale .ng-45 span{position:absolute;bottom:calc(100% + 6px);left:50%;transform:translateX(-50%);
+  font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--ng-signal-2);white-space:nowrap}
+.ng-scale .lb{position:absolute;bottom:0;transform:translateX(-50%);
+  font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:rgba(242,237,225,.58)}
+.ng-scale .l0{inset-inline-start:0;transform:none}
+.ng-scale .l30{inset-inline-start:33.3333%}
+.ng-scale .l60{inset-inline-start:66.6666%}
+.ng-scale .l90{inset-inline-start:100%;transform:translateX(-50%)}
+[dir="rtl"] .ng-scale .l30,[dir="rtl"] .ng-scale .l60,[dir="rtl"] .ng-scale .l90{transform:translateX(50%)}
+[dir="rtl"] .ng-scale .ng-45 span{transform:translateX(50%)}
+@media (max-width:640px){.ng-scale{height:64px}.ng-scale .l30,.ng-scale .l60{display:none}}
+/* pull quotes on bone, the pack's paper */
+.ng-page .case-pull{background:var(--ng-bone);color:var(--ng-ink);
+  border-top:1px solid rgba(16,27,34,.12);border-bottom:3px solid var(--ng-signal)}
+.ng-page .case-pull .pullq{color:var(--ng-ink);font-family:var(--sans);font-weight:600;letter-spacing:-.028em;line-height:1.08}
+.ng-page .case-pull .pullq+.pullq{color:var(--ng-clay);font-weight:500}
+/* hero */
+.ng-page .case-hero .frame{background:var(--ng-ink-2);border:1px solid rgba(242,237,225,.16);padding:clamp(8px,1vw,14px)}
+.ng-page .case-hero figcaption{color:rgba(242,237,225,.62)}
+.ng-page .case-hero figcaption b{color:var(--ng-bone-2)}
+/* plates */
+.ng-page .case-sec{border-top:1px solid rgba(242,237,225,.14)}
+.ng-page .case-body{padding-block:clamp(18px,2.6vw,30px) clamp(26px,3.6vw,44px)}
+.ng-page .case-body .frame{background:var(--ng-ink-2);border:1px solid rgba(242,237,225,.16);padding:clamp(8px,1vw,14px)}
+.ng-page .case-body .frame img{width:100%;height:auto;display:block}
+.ng-page .case-body figcaption{color:rgba(242,237,225,.62)}
+.ng-page .case-body figcaption b{color:var(--ng-bone-2)}
+.ng-page .ng-mid{max-width:620px;margin-inline:auto}
+.ng-page .ng-note{max-width:620px;margin:clamp(14px,2vw,20px) auto 0;font-family:var(--mono);font-size:11.5px;
+  line-height:1.7;letter-spacing:.02em;color:rgba(242,237,225,.62)}
+/* close */
+.ng-page .case-next{border-top:1px solid rgba(242,237,225,.14)}
+.ng-page .cnrow>span{color:rgba(242,237,225,.62)}
+.ng-page .cnrow a{color:var(--ng-bone-2)}
+.ng-page .cnrow a:hover{color:var(--ng-signal-2)}
+.ng-page .btn{border-color:rgba(242,237,225,.45);color:var(--ng-bone)}
+.ng-page .btn:hover{border-color:var(--ng-bone-2);color:var(--ng-bone-2)}
+.ng-page .btn.solid{background:#C43A22;border-color:#C43A22;color:#FFF6EE}
+.ng-page .btn.solid:hover{background:#A9301C;border-color:#A9301C;color:#FFF6EE}
+.ng-page .pk-note{color:rgba(242,237,225,.64)}
+</style>
 </head>
-<body class="en">
+<body class="ng-page en">
 <div class="grain" aria-hidden="true"></div>
 <a class="skip" href="#main">Skip to content</a>
 <header class="site">
@@ -53,32 +139,71 @@
   <div class="wrap">
     <p class="pback" data-rv><a href="../index.html#work">← All work</a></p>
     <p class="eyebrow" data-rv style="margin-top:22px">Case · own concept, not a client</p>
-    <h1 data-rv style="--d:60">Northgate <span lang="ar" dir="rtl" style="font-family:var(--ar);font-weight:400">(نورثغيت)</span></h1>
-    <p class="lede" data-rv style="--d:120">A two-page leaflet for a physiotherapy clinic, Arabic and English on one grid.</p>
-    <dl class="case-meta"><div><dt>Role</dt><dd>Editorial design, Arabic and English</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Deliverables</dt><dd>One leaflet, two pages</dd></div><div><dt>Language</dt><dd>Arabic and English</dd></div><div><dt>Status</dt><dd>Own concept, not a client</dd></div></dl>
+    <h1 data-rv style="--d:60">Northgate <span lang="ar" dir="rtl">(نورثغيت)</span></h1>
+    <p class="lede" data-rv style="--d:120">A bilingual print pack for a physiotherapy clinic, where the N is drawn as two posts and a range arc, and that arc becomes the scale ruling every page.</p>
+    <dl class="case-meta"><div><dt>Role</dt><dd>Identity and print system</dd></div><div><dt>Year</dt><dd>2026</dd></div><div><dt>Deliverables</dt><dd>Four printed pieces, one identity sheet</dd></div><div><dt>Language</dt><dd>Arabic and English</dd></div><div><dt>Status</dt><dd>Own concept, not a client</dd></div></dl>
+    <div class="ng-scale" aria-hidden="true">
+      <div class="ng-ticks"></div>
+      <div class="ng-45"><span>45°</span></div>
+      <span class="lb l0">0°</span><span class="lb l30">30°</span><span class="lb l60">60°</span><span class="lb l90">90°</span>
+    </div>
     <div class="case-facts" data-rv style="--d:180">
-      <div><b>The aim</b><p>A physiotherapy clinic explaining treatment in Arabic and English on two pages, with the prices and the hours where a patient can find them.</p></div>
-      <div><b>Who it is for</b><p>Patients who arrive in pain and read in whichever language is easier: Arabic at home, English at work. They want to know what is treated, what it costs and when the clinic is open.</p></div>
-      <div><b>What was delivered</b><p>Two pages: the cover, the services, the prices and the hours.</p></div>
+      <div><b>The aim</b><p>A physiotherapy clinic that explains its treatment in Arabic and English, with the prices and the hours where a patient can find them, and a prescription pad that carries the same system into the consulting room.</p></div>
+      <div><b>Who it is for</b><p>Patients who arrive in pain and read in whichever language is easier, and the clinic's own staff writing at the desk between appointments.</p></div>
+      <div><b>What was delivered</b><p>The patient guide, the prescription pad, the appointment card, the home programme and the identity sheet, all in Arabic and English.</p></div>
     </div>
   </div>
 </section>
 <section class="case-pull">
   <div class="wrap">
-    <p class="pullq" data-rv>Pain does not read in one language.</p>
-    <p class="pullq" data-rv style="--d:80">When your back is the problem, you should not have to translate.</p>
+    <p class="pullq" data-rv>The gate in the name is also the movement it measures.</p>
+    <p class="pullq" data-rv style="--d:80">One scale, marked at 45 degrees, repeated on every page.</p>
   </div>
 </section>
-<figure class="case-hero"><div class="wrap"><div class="frame"><img src="../assets/work/spread.jpg" alt="The leaflet open: English on the left page and Arabic on the right" width="1600" height="941" loading="lazy" decoding="async"></div>
-    <figcaption><b>The leaflet, open</b><span>Arabic on the right, English on the left.</span></figcaption></div></figure>
+<figure class="case-hero"><div class="wrap"><div class="frame"><img src="../assets/work/northgate/ng-hero.svg" alt="The Northgate pack laid out on a dark ground: the patient guide spread, the guide cover, the prescription pad, the appointment card and the home programme" width="1800" height="1052" loading="lazy" decoding="async"></div>
+    <figcaption><b>The pack</b><span>The guide, the pad, the card and the home programme, all bilingual.</span></figcaption></div></figure>
 
-<section class="case-body">
-  <div class="wrap narrow">
-  
-  <figure data-rv>
-    <div class="frame"><img src="../assets/work/northgate-ar.jpg" alt="The full Arabic page of the leaflet: a heading, two columns and a box" width="1199" height="1411" loading="lazy" decoding="async"></div>
-    <figcaption><b>The Arabic page</b><span>A heading, two columns and a box.</span></figcaption>
-  </figure>
+<section class="case-sec">
+  <div class="wrap">
+    <p class="eyebrow" data-rv>The pieces</p>
+    <div class="case-body">
+      <figure class="ng-mid" data-rv>
+        <div class="frame"><img src="../assets/work/northgate/ng-cover.svg" alt="The patient guide cover: the Northgate mark and the line We measure before we treat in bone on gate ink, the Arabic line below it, and the range scale across the foot" width="1100" height="1556" loading="lazy" decoding="async"></div>
+        <figcaption><b>The guide, cover</b><span>Gate ink, the mark, the clinic's line, and the scale at the foot of the page.</span></figcaption>
+      </figure>
+      <figure data-rv>
+        <div class="frame"><img src="../assets/work/northgate/ng-spread.svg" alt="The guide open: English on the left page and Arabic on the right, listing what is treated, a first visit, the prices and the hours" width="1500" height="1062" loading="lazy" decoding="async"></div>
+        <figcaption><b>The guide, open</b><span>English on the left page and Arabic on the right: what is treated, a first visit, the prices and the hours on one grid.</span></figcaption>
+      </figure>
+      <figure class="ng-mid" data-rv>
+        <div class="frame"><img src="../assets/work/northgate/ng-rx.svg" alt="The prescription pad, blank: patient, age and date fields, a diagnosis line, five medication rows, advice, the next appointment and a signature box, marked as a specimen in English and Arabic" width="1100" height="1560" loading="lazy" decoding="async"></div>
+        <figcaption><b>The prescription pad</b><span>Blank, and marked as a specimen in both languages: patient, diagnosis, five medication rows, advice, the next appointment, signature and stamp.</span></figcaption>
+      </figure>
+      <p class="ng-note">The pad is shown empty on purpose. Every field is a line, nothing is written on it, and the specimen marking runs down its edge and across its foot in Arabic and English.</p>
+      <figure data-rv>
+        <div class="pair">
+          <div class="frame"><img src="../assets/work/northgate/ng-card-front.svg" alt="The appointment card, ink side: next appointment in English and Arabic, date, time and with fields, and a line to bring comfortable clothing" width="900" height="583" loading="lazy" decoding="async"></div>
+          <div class="frame"><img src="../assets/work/northgate/ng-card-back.svg" alt="The appointment card, bone side: the hours, the address, a placeholder phone number and the line to stop if the pain increases, in English and Arabic" width="900" height="583" loading="lazy" decoding="async"></div>
+        </div>
+        <figcaption><b>The appointment card, both sides</b><span>Date, time and with fields on the ink side; the hours, the address and the line to stop if the pain increases on the bone side.</span></figcaption>
+      </figure>
+      <figure class="ng-mid" data-rv>
+        <div class="frame"><img src="../assets/work/northgate/ng-exercise.svg" alt="The home programme sheet: six numbered frames, each with its own range angle and fields for sets, reps and hold, in English and Arabic, with a notes area below" width="1100" height="1556" loading="lazy" decoding="async"></div>
+        <figcaption><b>The home programme</b><span>Six frames, each with its own angle on the scale, and fields for sets, reps and hold in both languages.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="case-sec">
+  <div class="wrap">
+    <p class="eyebrow" data-rv>The system</p>
+    <div class="case-body">
+      <figure class="ng-mid" data-rv>
+        <div class="frame"><img src="../assets/work/northgate/ng-identity.svg" alt="The identity sheet: the mark at three sizes, the four colours with their hex values, the type in both languages, the range scale and the lockup" width="1100" height="1556" loading="lazy" decoding="async"></div>
+        <figcaption><b>The identity sheet</b><span>The mark at three sizes, the four colours with their hex values, the type in both languages, the scale and the lockup.</span></figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
@@ -90,7 +215,7 @@
       <a class="btn" href="https://wa.me/201062946286">WhatsApp</a>
     </div>
     <p class="pk-note" style="margin-top:26px">This project was made by Khayt Studio for itself, to show what the studio can deliver. It is not a client project, and no client is named on this site.</p>
-    <p class="pk-note" style="margin-top:10px">Photography is licensed stock from Pexels.</p>
+    <p class="pk-note" style="margin-top:10px">The clinic, its address, its prices and its phone number are invented. The prescription pad is a blank specimen, marked as one in Arabic and English, and it is not a valid prescription.</p>
   </div>
 </section>
 </main>
