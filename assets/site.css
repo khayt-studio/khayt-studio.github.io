@@ -186,7 +186,7 @@ nav.nav a:hover::after,nav.nav a:focus-visible::after{transform:scaleX(1)}
   position:absolute;bottom:-28px;inset-inline-end:-22px;width:104px;height:104px;
   animation:spin 26s linear infinite;z-index:2;
 }
-.stamp text{font-family:var(--mono);font-size:9.2px;letter-spacing:.2em;fill:var(--ink);text-transform:uppercase}
+.stamp text{font-family:var(--mono);font-size:9.2px;letter-spacing:.2em;fill:var(--ink);text-transform:uppercase;direction:ltr}
 @keyframes spin{to{transform:rotate(360deg)}}
 
 .scribble path{
