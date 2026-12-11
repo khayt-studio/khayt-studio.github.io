@@ -199,7 +199,7 @@ nav.nav a:hover::after,nav.nav a:focus-visible::after{transform:scaleX(1)}
   .hero-grid{grid-template-columns:1fr;align-items:start}
   .hero-art{order:-1;max-width:420px}
   .hero-art figure{transform:rotate(-1.2deg)}
-  .stamp{width:80px;height:80px;bottom:-16px;inset-inline-end:-10px}
+  .stamp{width:80px;height:80px;bottom:-16px;inset-inline-end:6px}
 }
 
 /* ---------- marquee ---------- */
