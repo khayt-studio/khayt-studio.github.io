@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="author" content="Ahmed Negm">
 <title>نورثغيت · خيط ستوديو</title>
-<meta name="description" content="نورثغيت: مطوية من صفحتين لعيادة علاج طبيعي، عربي وإنجليزي على شبكة واحدة. من أفكار الاستوديو.">
+<meta name="description" content="نورثغيت: حزمة مطبوعات ثنائية اللغة لعيادة علاج طبيعي، من أفكار الاستوديو الخاصة في بورسعيد. دليل المريض، ودفتر وصفات، وبطاقة موعد، وبرنامج تمارين منزلية على نظام واحد.">
 <link rel="canonical" href="https://khayt-studio.github.io/ar/work/northgate.html">
 <link rel="alternate" hreflang="en" href="https://khayt-studio.github.io/work/northgate.html">
 <link rel="alternate" hreflang="ar" href="https://khayt-studio.github.io/ar/work/northgate.html">
@@ -15,13 +15,13 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Khayt Studio · خيط ستوديو">
 <meta property="og:title" content="نورثغيت · خيط ستوديو">
-<meta property="og:description" content="نورثغيت: مطوية من صفحتين لعيادة علاج طبيعي، عربي وإنجليزي على شبكة واحدة. من أفكار الاستوديو.">
+<meta property="og:description" content="نورثغيت: حزمة مطبوعات ثنائية اللغة لعيادة علاج طبيعي، من أفكار الاستوديو الخاصة في بورسعيد. دليل المريض، ودفتر وصفات، وبطاقة موعد، وبرنامج تمارين منزلية على نظام واحد.">
 <meta property="og:url" content="https://khayt-studio.github.io/ar/work/northgate.html">
 <meta property="og:image" content="https://khayt-studio.github.io/assets/share-card.png">
-<meta name="theme-color" content="#F4EFE4">
+<meta name="theme-color" content="#101B22">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700&family=Instrument+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans+Arabic:wght@400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/site.css?v=3">
 <script>
 (function(d){
@@ -31,8 +31,98 @@
   setTimeout(function(){if(!window.__rv){d.classList.remove('js')}},1500);
 })(document.documentElement);
 </script>
+<style>
+/* Northgate case skin. Palette taken from the identity sheet:
+   gate ink #101B22, signal #D9452B, bone #F2EDE1, steel #8FA3AC. Type: Archivo. */
+.ng-page{
+  --ng-ink:#101B22;--ng-ink-2:#182831;--ng-signal:#D9452B;--ng-signal-2:#EC6A4B;
+  --ng-bone:#F2EDE1;--ng-bone-2:#FAF6EC;--ng-steel:#8FA3AC;--ng-clay:#8A3A24;
+  --sans:"Archivo","Instrument Sans",system-ui,sans-serif;
+  --serif:"Archivo","Instrument Sans",system-ui,sans-serif;
+  background:var(--ng-ink);color:rgba(242,237,225,.84);
+}
+.ng-page .grain{opacity:.26;mix-blend-mode:soft-light}
+/* header + footer */
+.ng-page header.site{background:rgba(16,27,34,.94);border-bottom:1px solid rgba(242,237,225,.14)}
+.ng-page .brand .word{color:var(--ng-bone-2);font-family:var(--sans);font-weight:600;letter-spacing:-.01em}
+.ng-page .brand .mark{box-shadow:0 0 0 1px rgba(242,237,225,.22)}
+.ng-page nav.nav a{color:rgba(242,237,225,.72)}
+.ng-page nav.nav a:hover{color:var(--ng-bone-2)}
+.ng-page .lang{border-color:rgba(242,237,225,.32);color:var(--ng-bone)}
+.ng-page .lang:hover{background:var(--ng-signal);border-color:var(--ng-signal);color:#FFF6EE}
+.ng-page footer.site{background:#0C151B;color:rgba(242,237,225,.64)}
+.ng-page footer.site a{color:rgba(242,237,225,.84)}
+.ng-page footer.site a:hover{color:var(--ng-signal-2)}
+.ng-page footer.site .f-note{color:rgba(242,237,225,.64)}
+/* case head */
+.ng-page .case-head{padding-bottom:clamp(14px,2vw,22px)}
+.ng-page .pback a{color:rgba(242,237,225,.62)}
+.ng-page .pback a:hover{color:var(--ng-signal-2)}
+.ng-page .eyebrow{color:var(--ng-signal-2)}
+.ng-page .case-head h1{font-family:var(--sans);font-weight:700;letter-spacing:-.035em;line-height:.94;color:var(--ng-bone-2)}
+.ng-page .case-head h1 span[lang="ar"]{font-family:var(--ar);font-weight:400;color:var(--ng-steel);letter-spacing:0}
+.ng-page .case-head .lede{color:rgba(242,237,225,.84);max-width:58ch}
+.ng-page .case-meta{border-top:1px solid rgba(242,237,225,.22)}
+.ng-page .case-meta dt{color:rgba(242,237,225,.66)}
+.ng-page .case-meta dd{color:var(--ng-bone)}
+.ng-page .case-facts{border-top:1px solid rgba(242,237,225,.16)}
+.ng-page .case-facts b{color:var(--ng-signal-2)}
+.ng-page .case-facts p{color:rgba(242,237,225,.8)}
+/* the range scale, once, drawn from the identity */
+.ng-scale{position:relative;height:74px;margin-top:clamp(26px,3.4vw,42px)}
+.ng-scale .ng-ticks{position:absolute;left:0;right:0;bottom:26px;height:16px;
+  border-bottom:1px solid rgba(242,237,225,.34);
+  background:repeating-linear-gradient(90deg,rgba(242,237,225,.34) 0 1px,transparent 1px 16.6667%)}
+.ng-scale .ng-45{position:absolute;inset-inline-start:50%;bottom:26px;width:2px;height:24px;background:var(--ng-signal);transform:translateX(-1px)}
+.ng-scale .ng-45 span{position:absolute;bottom:calc(100% + 6px);left:50%;transform:translateX(-50%);
+  font-family:var(--mono);font-size:11px;letter-spacing:.08em;color:var(--ng-signal-2);white-space:nowrap}
+.ng-scale .lb{position:absolute;bottom:0;transform:translateX(-50%);
+  font-family:var(--mono);font-size:11px;letter-spacing:.06em;color:rgba(242,237,225,.58)}
+.ng-scale .l0{inset-inline-start:0;transform:none}
+.ng-scale .l30{inset-inline-start:33.3333%}
+.ng-scale .l60{inset-inline-start:66.6666%}
+.ng-scale .l90{inset-inline-start:100%;transform:translateX(-50%)}
+[dir="rtl"] .ng-scale .l30,[dir="rtl"] .ng-scale .l60,[dir="rtl"] .ng-scale .l90{transform:translateX(50%)}
+[dir="rtl"] .ng-scale .ng-45 span{transform:translateX(50%)}
+@media (max-width:640px){.ng-scale{height:64px}.ng-scale .l30,.ng-scale .l60{display:none}}
+/* pull quotes on bone, the pack's paper */
+.ng-page .case-pull{background:var(--ng-bone);color:var(--ng-ink);
+  border-top:1px solid rgba(16,27,34,.12);border-bottom:3px solid var(--ng-signal)}
+.ng-page .case-pull .pullq{color:var(--ng-ink);font-family:var(--sans);font-weight:600;letter-spacing:-.028em;line-height:1.08}
+.ng-page .case-pull .pullq+.pullq{color:var(--ng-clay);font-weight:500}
+/* hero */
+.ng-page .case-hero .frame{background:var(--ng-ink-2);border:1px solid rgba(242,237,225,.16);padding:clamp(8px,1vw,14px)}
+.ng-page .case-hero figcaption{color:rgba(242,237,225,.62)}
+.ng-page .case-hero figcaption b{color:var(--ng-bone-2)}
+/* plates */
+.ng-page .case-sec{border-top:1px solid rgba(242,237,225,.14)}
+.ng-page .case-body{padding-block:clamp(18px,2.6vw,30px) clamp(26px,3.6vw,44px)}
+.ng-page .case-body .frame{background:var(--ng-ink-2);border:1px solid rgba(242,237,225,.16);padding:clamp(8px,1vw,14px)}
+.ng-page .case-body .frame img{width:100%;height:auto;display:block}
+.ng-page .case-body figcaption{color:rgba(242,237,225,.62)}
+.ng-page .case-body figcaption b{color:var(--ng-bone-2)}
+.ng-page .ng-mid{max-width:620px;margin-inline:auto}
+.ng-page .ng-note{max-width:620px;margin:clamp(14px,2vw,20px) auto 0;font-family:var(--mono);font-size:11.5px;
+  line-height:1.7;letter-spacing:.02em;color:rgba(242,237,225,.62)}
+/* close */
+.ng-page .case-next{border-top:1px solid rgba(242,237,225,.14)}
+.ng-page .cnrow>span{color:rgba(242,237,225,.62)}
+.ng-page .cnrow a{color:var(--ng-bone-2)}
+.ng-page .cnrow a:hover{color:var(--ng-signal-2)}
+.ng-page .btn{border-color:rgba(242,237,225,.45);color:var(--ng-bone)}
+.ng-page .btn:hover{border-color:var(--ng-bone-2);color:var(--ng-bone-2)}
+.ng-page .btn.solid{background:#C43A22;border-color:#C43A22;color:#FFF6EE}
+.ng-page .btn.solid:hover{background:#A9301C;border-color:#A9301C;color:#FFF6EE}
+.ng-page .pk-note{color:rgba(242,237,225,.64)}
+/* Arabic page: same skin, with the Arabic face wherever the Latin skin asks for Archivo */
+.ar.ng-page .brand .word{font-family:var(--ar);letter-spacing:0;font-weight:600}
+.ar.ng-page .case-head h1{font-family:var(--ar);font-weight:700;letter-spacing:0;line-height:1.2}
+.ar.ng-page .case-pull .pullq{font-family:var(--ar);font-weight:600;letter-spacing:0;line-height:1.34}
+.ar.ng-page .case-pull .pullq+.pullq{font-weight:500}
+.ar.ng-page .ng-note{font-family:var(--ar);font-size:13.5px;letter-spacing:0;line-height:1.85}
+</style>
 </head>
-<body class="ar">
+<body class="ng-page ar">
 <div class="grain" aria-hidden="true"></div>
 <a class="skip" href="#main">تخطَّ إلى المحتوى</a>
 <header class="site">
@@ -53,34 +143,73 @@
 <main id="main">
 <section class="case-head">
   <div class="wrap">
-    <p class="pback" data-rv><a href="../../index.html#work">كل الأعمال →</a></p>
+    <p class="pback" data-rv><a href="../../index.html#work">كل الأعمال ←</a></p>
     <p class="eyebrow" data-rv style="margin-top:22px">مشروع · فكرة الاستوديو، مش عميل</p>
     <h1 data-rv style="--d:60">نورثغيت</h1>
-    <p class="lede" data-rv style="--d:120">مطوية من صفحتين لعيادة علاج طبيعي، عربي وإنجليزي على شبكة واحدة.</p>
-    <dl class="case-meta"><div><dt>الدور</dt><dd>تصميم تحريري، عربي وإنجليزي</dd></div><div><dt>السنة</dt><dd>٢٠٢٦</dd></div><div><dt>التسليمات</dt><dd>مطوية، صفحتين</dd></div><div><dt>اللغة</dt><dd>عربي وإنجليزي</dd></div><div><dt>الحالة</dt><dd>فكرة الاستوديو، مش عميل</dd></div></dl>
+    <p class="lede" data-rv style="--d:120">حزمة مطبوعات ثنائية اللغة لعيادة علاج طبيعي: حرف <bdi dir="ltr">N</bdi> مبنيٌّ من عمودين وقوس، والقوس نفسه يصبح مسطرةً تحكم كل صفحة.</p>
+    <dl class="case-meta"><div><dt>الدور</dt><dd>هوية ونظام مطبوعات</dd></div><div><dt>السنة</dt><dd>٢٠٢٦</dd></div><div><dt>التسليمات</dt><dd>أربع مطبوعات ولوحة هوية</dd></div><div><dt>اللغة</dt><dd>عربي وإنجليزي</dd></div><div><dt>الحالة</dt><dd>فكرة الاستوديو، مش عميل</dd></div></dl>
+    <div class="ng-scale" aria-hidden="true">
+      <div class="ng-ticks"></div>
+      <div class="ng-45"><span>45°</span></div>
+      <span class="lb l0">0°</span><span class="lb l30">30°</span><span class="lb l60">60°</span><span class="lb l90">90°</span>
+    </div>
     <div class="case-facts" data-rv style="--d:180">
-      <div><b>الهدف</b><p>عيادة علاج طبيعي بتشرح العلاج بالعربي والإنجليزي على صفحتين، والأسعار والمواعيد في مكان المريض يلاقيه.</p></div>
-      <div><b>لمين</b><p>مرضى بييجوا وهما متضايقين وبيقراوا باللغة الأسهل ليهم: عربي في البيت، وإنجليزي في الشغل. عايزين يعرفوا بيتعالج إيه، وبكام، والعيادة فاتحة إمتى.</p></div>
-      <div><b>اللي اتسلّم</b><p>صفحتين: الغلاف، والخدمات، والأسعار، والمواعيد.</p></div>
+      <div><b>الهدف</b><p>عيادة علاج طبيعي تشرح علاجها بالعربية والإنجليزية، والأسعار والمواعيد في المكان الذي يجدها فيه المريض، ودفتر وصفات يحمل النظام نفسه إلى غرفة الكشف.</p></div>
+      <div><b>لمن</b><p>لمرضى يصلون وهم متوجعون ويقرأون باللغة الأسهل لهم، ولموظفي العيادة الذين يكتبون على المكتب بين موعدين.</p></div>
+      <div><b>ما تم تسليمه</b><p>دليل المريض، ودفتر الوصفات، وبطاقة الموعد، وبرنامج التمارين المنزلية، ولوحة الهوية، بالعربية والإنجليزية.</p></div>
     </div>
   </div>
 </section>
 <section class="case-pull">
   <div class="wrap">
-    <p class="pullq" data-rv>الوجع ما بيقراش بلغة واحدة.</p>
-    <p class="pullq" data-rv style="--d:80">لما ضهرك هو المشكلة، مش المفروض تترجم.</p>
+    <p class="pullq" data-rv>البوابة في الاسم هي الحركة التي تُقاس.</p>
+    <p class="pullq" data-rv style="--d:80">مقياس واحد، عند ٤٥ درجة، يتكرر في كل صفحة.</p>
   </div>
 </section>
-<figure class="case-hero"><div class="wrap"><div class="frame"><img src="../../assets/work/spread.jpg" alt="المطوية مفتوحة: إنجليزي على صفحة الشمال وعربي على صفحة اليمين" width="1600" height="941" loading="lazy" decoding="async"></div>
-    <figcaption><b>المطوية مفتوحة</b><span>عربي على اليمين، وإنجليزي على الشمال.</span></figcaption></div></figure>
+<figure class="case-hero"><div class="wrap"><div class="frame"><img src="../../assets/work/northgate/ng-hero.svg" alt="حزمة نورثغيت على أرضية داكنة: صفحتا الدليل مفتوحتين، وغلاف الدليل، ودفتر الوصفات، وبطاقة الموعد، وبرنامج التمارين المنزلية" width="1800" height="1052" loading="lazy" decoding="async"></div>
+    <figcaption><b>الحزمة</b><span>الدليل، والدفتر، والبطاقة، وبرنامج التمارين، كلها بلغتين.</span></figcaption></div></figure>
 
-<section class="case-body">
-  <div class="wrap narrow">
-  
-  <figure data-rv>
-    <div class="frame"><img src="../../assets/work/northgate-ar.jpg" alt="الصفحة العربية كاملة: عنوان، وعمودين، وبوكس" width="1199" height="1411" loading="lazy" decoding="async"></div>
-    <figcaption><b>الصفحة العربية</b><span>عنوان، وعمودين، وبوكس.</span></figcaption>
-  </figure>
+<section class="case-sec">
+  <div class="wrap">
+    <p class="eyebrow" data-rv>المطبوعات</p>
+    <div class="case-body">
+      <figure class="ng-mid" data-rv>
+        <div class="frame"><img src="../../assets/work/northgate/ng-cover.svg" alt="غلاف دليل المريض: علامة نورثغيت وسطر نقيس قبل أن نعالج بلون العاج على حبر البوابة، والسطر العربي أسفله، والمقياس في أسفل الصفحة" width="1100" height="1556" loading="lazy" decoding="async"></div>
+        <figcaption><b>الدليل، الغلاف</b><span>حبر البوابة، والعلامة، وسطر العيادة، والمقياس في أسفل الصفحة.</span></figcaption>
+      </figure>
+      <figure data-rv>
+        <div class="frame"><img src="../../assets/work/northgate/ng-spread.svg" alt="الدليل مفتوحًا: إنجليزي في الصفحة اليسرى وعربي في اليمنى، ويعرض ما يُعالَج، والزيارة الأولى، والأسعار، والمواعيد" width="1500" height="1062" loading="lazy" decoding="async"></div>
+        <figcaption><b>الدليل مفتوحًا</b><span>إنجليزي في الصفحة اليسرى وعربي في اليمنى: ما يُعالَج، والزيارة الأولى، والأسعار، والمواعيد، على شبكة واحدة.</span></figcaption>
+      </figure>
+      <figure class="ng-mid" data-rv>
+        <div class="frame"><img src="../../assets/work/northgate/ng-rx.svg" alt="دفتر الوصفات فارغًا: حقول المريض والعمر والتاريخ، وسطر التشخيص، وخمسة سطور للدواء، وإرشادات، والموعد القادم، ومربع التوقيع والختم، ومكتوب عليه أنه نموذج بالعربية والإنجليزية" width="1100" height="1560" loading="lazy" decoding="async"></div>
+        <figcaption><b>دفتر الوصفات</b><span>فارغ، ومكتوب عليه أنه نموذج في اللغتين: المريض، والتشخيص، وخمسة سطور للدواء، وإرشادات، والموعد القادم، والتوقيع والختم.</span></figcaption>
+      </figure>
+      <p class="ng-note">الدفتر معروض فارغًا بقصد. كل حقل سطرٌ خالٍ، ولا شيء مكتوب فيه، وعلامة النموذج تجري على حافته وأسفل الصفحة بالعربية والإنجليزية.</p>
+      <figure data-rv>
+        <div class="pair">
+          <div class="frame"><img src="../../assets/work/northgate/ng-card-front.svg" alt="بطاقة الموعد، الوجه الداكن: الموعد القادم، وحقلا التاريخ والوقت، وحقل مع مَن، وسطر أحضر ملابس مريحة" width="900" height="583" loading="lazy" decoding="async"></div>
+          <div class="frame"><img src="../../assets/work/northgate/ng-card-back.svg" alt="بطاقة الموعد، الوجه الفاتح: المواعيد، والعنوان، ورقم هاتف بديل، وسطر التوقف إذا زاد الألم، بالعربية والإنجليزية" width="900" height="583" loading="lazy" decoding="async"></div>
+        </div>
+        <figcaption><b>بطاقة الموعد، الوجهان</b><span>التاريخ والوقت ومع مَن في الوجه الداكن؛ والمواعيد والعنوان وسطر التوقف إذا زاد الألم في الوجه الفاتح.</span></figcaption>
+      </figure>
+      <figure class="ng-mid" data-rv>
+        <div class="frame"><img src="../../assets/work/northgate/ng-exercise.svg" alt="ورقة برنامج التمارين المنزلية: ستة إطارات مرقّمة، لكل واحد زاويته على المقياس وحقول للمجموعات والتكرار والثبات، بالعربية والإنجليزية، ومساحة للملاحظات أسفلها" width="1100" height="1556" loading="lazy" decoding="async"></div>
+        <figcaption><b>برنامج التمارين المنزلية</b><span>ستة إطارات، لكل واحد زاويته على المقياس، وحقول للمجموعات والتكرار والثبات في اللغتين.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="case-sec">
+  <div class="wrap">
+    <p class="eyebrow" data-rv>النظام</p>
+    <div class="case-body">
+      <figure class="ng-mid" data-rv>
+        <div class="frame"><img src="../../assets/work/northgate/ng-identity.svg" alt="لوحة الهوية: العلامة بثلاثة أحجام، والألوان الأربعة بأكوادها، والخط في اللغتين، والمقياس، والتركيبة" width="1100" height="1556" loading="lazy" decoding="async"></div>
+        <figcaption><b>لوحة الهوية</b><span>العلامة بثلاثة أحجام، والألوان الأربعة بأكوادها، والخط في اللغتين، والمقياس، والتركيبة.</span></figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
@@ -92,10 +221,10 @@
       <a class="btn" href="https://wa.me/201062946286">واتساب</a>
     </div>
     <p class="pk-note" style="margin-top:26px">المشروع ده عمله خيط ستوديو لنفسه، عشان يوضّح يقدر يسلّم إيه. مش مشروع عميل، ومفيش عميل مذكور على الموقع.</p>
-    <p class="pk-note" style="margin-top:10px">الصور المطبّقة صور ستوك مرخّصة من <bdi dir="ltr" style="white-space:nowrap">Pexels</bdi>.</p>
+    <p class="pk-note" style="margin-top:10px">العيادة وعنوانها وأسعارها ورقم تليفونها كلها متخيّلة، ودفتر الوصفات نموذج فارغ مكتوب عليه كده بالعربي والإنجليزي، ومش وصفة طبية صالحة.</p>
   </div>
 </section>
-</main></main>
+</main>
 <footer class="site">
   <div class="wrap">
     <div class="f-top">
@@ -104,20 +233,20 @@
           <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#F4EFE4"/><rect x="15" y="17" width="21" height="5" rx="2.5" fill="#17150F"/><rect x="24" y="29.5" width="25" height="5" rx="2.5" fill="#C2492A"/><rect x="15" y="42" width="17" height="5" rx="2.5" fill="#17150F"/></svg>
           <span class="word">خيط ستوديو</span>
         </div>
-        <p class="f-note">استوديو تصميم في بورسعيد، بيشتغل مع عملاء في أي مكان، بالعربي والإنجليزي، على نظام واحد لكل نشاط.</p>
+        <p class="f-note">استوديو تصميم في بورسعيد، بيشتغل مع عملاء في أي مكان، بالعربي والإنجليزي، على نظام واحد لكل بيزنس.</p>
       </div>
       <div class="f-links">
         <a href="../../index.html#work">الأعمال</a>
         <a href="../../index.html#services">الخدمات والأسعار</a>
-        <a href="../../index.html#process">إزاي بنشتغل</a>
+        <a href="../../index.html#process">إزاي بيمشي</a>
         <a href="../../index.html#contact">تواصل</a>
-        <a href="../rights/index.html">حقوق الملكية</a>
         <a href="../../index.html" hreflang="en" lang="en">English</a>
+        <a href="../../rights/index.html">حقوق النشر</a>
       </div>
     </div>
     <div class="f-bottom">
-      <span>© 2026 خيط ستوديو — أحمد نجم · جميع الحقوق محفوظة</span>
-      <span>بورسعيد · <span dir="ltr" style="unicode-bidi:isolate">10:00 – 18:00</span> · عربي وإنجليزي</span>
+      <span>© ٢٠٢٦ خيط ستوديو — أحمد نجم · كل الحقوق محفوظة</span>
+      <span>بورسعيد · ١٠:٠٠ – ١٨:٠٠ · عربي وإنجليزي</span>
     </div>
   </div>
 </footer>
