@@ -120,6 +120,10 @@ nav.nav a:hover::after,nav.nav a:focus-visible::after{transform:scaleX(1)}
   .ar nav.nav a{font-size:13px}
 }
 
+/* anchored sections clear the sticky header */
+html{scroll-padding-top:88px}
+@media (max-width:620px){html{scroll-padding-top:128px}}
+
 /* ---------- hero ---------- */
 .hero{padding-block:clamp(40px,6vw,84px) clamp(48px,6vw,88px);position:relative}
 .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(28px,4vw,64px);align-items:end}
