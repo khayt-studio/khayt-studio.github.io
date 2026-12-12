@@ -1,0 +1,86 @@
+/* ============================================================
+   Sheet Rescue — the case's own palette, scoped to this case.
+   Every colour here is the pack's own, sampled from the plates:
+     ink    #111518
+     paper  #F4F3EC
+     signal #1A3DF0
+     flag   #E09B2E
+   The navy ground is the ink mixed with 25% of the signal, so the
+   page reads as the same system as the plates, not a new one.
+   Scoped to main.sr-dark: the site's header, footer and every
+   other page keep the paper palette.
+   ============================================================ */
+
+main.sr-dark{
+  --sr-ink:#111518;
+  --sr-paper:#F4F3EC;
+  --sr-signal:#1A3DF0;          /* marks and rules only, never text */
+  --sr-signal-lift:#8798EE;     /* the signal lightened with paper, for text */
+  --sr-flag:#E09B2E;
+  --sr-navy:#131F4E;            /* ink + 25% signal */
+  --sr-navy-2:#1A2757;
+
+  /* the site's own tokens, remapped inside this region only */
+  --paper:var(--sr-navy);
+  --paper-2:var(--sr-navy-2);
+  --bone:var(--sr-paper);
+  --ink:var(--sr-paper);
+  --ink-2:#D8D5CC;
+  --muted:#A6A3B4;
+  --rust:var(--sr-signal-lift);
+  --ochre:var(--sr-flag);
+  --rule:rgba(244,243,236,.16);
+  --rule-2:rgba(244,243,236,.30);
+
+  background:var(--sr-navy);
+  color:var(--sr-paper);
+}
+
+/* accents */
+main.sr-dark .eyebrow{color:var(--sr-signal-lift)}
+main.sr-dark .case-head h1{color:var(--sr-paper)}
+main.sr-dark .case-meta{border-top-color:var(--sr-signal)}
+main.sr-dark .case-meta dt{color:var(--sr-signal-lift)}
+main.sr-dark .case-facts b{color:var(--sr-signal-lift)}
+main.sr-dark .pback a:hover,
+main.sr-dark .cnrow a:hover{color:var(--sr-signal-lift)}
+
+/* the pull quote carries a signal rule at its reading edge */
+main.sr-dark .case-pull .wrap{
+  position:relative;
+  padding-inline-start:calc(var(--pad) + 26px);
+}
+main.sr-dark .case-pull .wrap::before{
+  content:"";position:absolute;
+  inset-block:4px;
+  inset-inline-start:var(--pad);
+  width:3px;background:var(--sr-signal);
+}
+
+/* plates sit on the pack's own paper, whatever their own ground */
+main.sr-dark .case-hero .frame{
+  background:var(--sr-paper);
+  border-color:rgba(17,21,24,.14);
+}
+main.sr-dark .case-hero figcaption{color:var(--muted)}
+main.sr-dark .case-hero figcaption b{color:var(--sr-paper)}
+
+/* amber, and only where a flag appears: the flag ledger plate */
+main.sr-dark .case-hero.is-flag figcaption b{color:var(--sr-flag)}
+main.sr-dark .case-hero.is-flag figcaption b::before{
+  content:"";display:inline-block;width:9px;height:9px;
+  background:var(--sr-flag);margin-inline-end:9px;
+  transform:translateY(-1px);
+}
+
+/* the page's own buttons, in the case's palette */
+main.sr-dark .btn.solid{
+  background:var(--sr-paper);border-color:var(--sr-paper);color:var(--sr-ink);
+}
+main.sr-dark .btn.solid:hover{
+  background:var(--sr-signal-lift);border-color:var(--sr-signal-lift);color:var(--sr-ink);
+}
+main.sr-dark .btn:not(.solid):hover{
+  border-color:var(--sr-signal-lift);color:var(--sr-signal-lift);
+}
+main.sr-dark ::selection{background:var(--sr-flag);color:var(--sr-ink)}
