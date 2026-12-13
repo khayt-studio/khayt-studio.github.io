@@ -29,7 +29,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&family=Anton&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/site.css?v=4">
+<link rel="stylesheet" href="../assets/site.css?v=5">
 <script>
 (function(d){
   if(!('IntersectionObserver' in window))return;
@@ -207,12 +207,25 @@
       </div>
       <p class="sec-lede" data-rv style="--d:100">ابعت الموجز على واتساب، ويرجعلك السعر والمدة مكتوبين قبل ما أي حاجة تبدأ.</p>
     </div>
-        <div class="packs">
+    <div class="why" data-rv>
+      <p class="why-h">ليه السعر كده</p>
+      <div class="why-body">
+        <p>الشغل واحد في كل فئة: نفس التسليمات، ونفس جولتين التعديل، ونفس السعر والمدة مكتوبين، ونفس الملفات في الآخر. اللي بيتغير هو اللي نشاط صغير في السوق ده يقدر يحمله، فالسعر بيتبع السوق مش الشغل.</p>
+        <p>كافيه في بورسعيد وعيادة في لندن مش بيدفعوا نفس الحاجة على منيو، ومفيش واحد فيهم بيدعم التاني. كل فئة واقفة على أول السوق اللي هي فيه: أقل سعر بتاخده استوديوهات السوق ده.</p>
+      </div>
+    </div>
+    <div class="packs">
       <article class="pack feature" data-rv>
         <div>
-          <div class="top"><span class="num">00</span><span class="price"><span class="cur">$</span>157<span class="per" style="font-size:13px;font-weight:600;color:#6E4A2F">· 8,500 ج.م</span></span></div>
+          <div class="top"><span class="num">00</span><span class="price">8,500<span class="per">ج.م</span></span></div>
           <h3 style="margin-top:10px">نظام الاستوديو</h3>
           <p class="lede" style="margin-top:12px">الاستوديو كله على موجز واحد: الهوية، والطباعة اللي بتيجي معاها، وشهر منشورات وأربع ريلز، مبنيين كنظام واحد ومسلّمين كمجموعة ملفات واحدة.</p>
+          <div class="tiers">
+            <p class="tiers-h">السعر حسب السوق</p>
+            <div class="tier lead"><span class="mk">مصر</span><span class="val">8,500 ج.م للنظام</span></div>
+            <div class="tier"><span class="mk">الخليج</span><span class="val">390$ للنظام</span></div>
+            <div class="tier"><span class="mk">عالمي</span><span class="val">890$ للنظام</span></div>
+          </div>
         </div>
         <ul>
           <li>هوية واحدة: شعار، وألوان، وخط، وبطاقة عمل، ولوحة هوية</li>
@@ -223,48 +236,86 @@
         </ul>
         <div class="parts">
           <p class="parts-h">لو اشتريت خدمة خدمة</p>
-          <p class="parts-sum">هوية <b>92$</b> + طباعة <b>37$</b> + شهر منشورات <b>37$</b> + أربع ريلز <b>28$</b> = <b>194$</b> (10,520 ج.م)</p>
-          <p class="parts-body">نفس الشغل لو اتشترى خدمة خدمة بيكلّف 37$ أكتر من النظام، وسايب برضه لوحة الهوية والطقم المكتوب بالعربي والإنجليزي. جوه النظام بتبقى مرة واحدة، بنظام واحد، وطقم ملفات واحد.</p>
+          <p class="parts-sum">مصر <b>10,520 ج.م</b> في القطع، مقابل <b>8,500</b> للنظام</p>
+          <p class="parts-sum">الخليج <b>462$</b> في القطع، مقابل <b>390$</b></p>
+          <p class="parts-sum">عالمي <b>1,020$</b> في القطع، مقابل <b>890$</b></p>
+          <p class="parts-body">نفس الشغل لو اتشترى خدمة خدمة بيكلّف 2,020 ج.م أكتر في مصر، و72$ أكتر في الخليج، و130$ أكتر عالميًا، وسايب برضه لوحة الهوية والطقم المكتوب بالعربي والإنجليزي. جوه النظام بتبقى مرة واحدة، بنظام واحد، وطقم ملفات واحد.</p>
         </div>
       </article>
       <article class="pack" data-rv style="--d:60">
-        <div class="top"><span class="num">01</span><span class="price"><span class="cur">$</span>11<span class="per" style="font-size:13px;font-weight:600;color:#6E4A2F">· 600 ج.م</span></span></div>
+        <div class="top"><span class="num">01</span><span class="price">600<span class="per">ج.م للقطعة · 2,000 ج.م للطقم</span></span></div>
         <h3>طباعة</h3>
         <p class="lede">منيو أو قائمة أسعار، أو بوستر، أو شنطة أو علبة، أو استيكر: متصفّين على هويتك وجاهزين للمطبعة.</p>
-        <ul><li>قطعة واحدة بـ11$، أو أربع قطع كطقم بـ37$ (2,000 ج.م)</li><li>بالعربي أو الإنجليزي أو الاتنين</li><li>مقاسات مطبعتك وعلامات القص</li><li>جولتين تعديل</li></ul>
+        <ul><li>قطعة واحدة بـ600 ج.م، أو أربع قطع كطقم بـ2,000 ج.م</li><li>بالعربي أو الإنجليزي أو الاتنين</li><li>مقاسات مطبعتك وعلامات القص</li><li>جولتين تعديل</li></ul>
+        <div class="tiers">
+          <p class="tiers-h">السعر حسب السوق</p>
+          <div class="tier lead"><span class="mk">مصر</span><span class="val">600 ج.م للقطعة · 2,000 ج.م للطقم</span></div>
+          <div class="tier"><span class="mk">الخليج</span><span class="val">25$ للقطعة · 85$ للطقم</span></div>
+          <div class="tier"><span class="mk">عالمي</span><span class="val">90$ للقطعة · 280$ للطقم</span></div>
+        </div>
       </article>
       <article class="pack" data-rv style="--d:120">
-        <div class="top"><span class="num">02</span><span class="price"><span class="cur">$</span>28<span class="per" style="font-size:13px;font-weight:600;color:#6E4A2F">· 1,500 ج.م</span></span></div>
+        <div class="top"><span class="num">02</span><span class="price">1,500<span class="per">ج.م</span></span></div>
         <h3>الشعار</h3>
         <p class="lede">شعار واحد مرسوم من الأول بتلات صيغ: أفقي، ومكدس، والشعار لوحده.</p>
         <ul><li>ملفات مصدر، وصيغ <bdi dir="ltr" style="white-space:nowrap">SVG · PNG · PDF</bdi></li><li>نسخة للخلفية الفاتحة ونسخة للداكنة</li><li>صفحة واحدة بتقول إزاي تستخدمها</li></ul>
+        <div class="tiers">
+          <p class="tiers-h">السعر حسب السوق</p>
+          <div class="tier lead"><span class="mk">مصر</span><span class="val">1,500 ج.م</span></div>
+          <div class="tier"><span class="mk">الخليج</span><span class="val">70$</span></div>
+          <div class="tier"><span class="mk">عالمي</span><span class="val">180$</span></div>
+        </div>
       </article>
       <article class="pack" data-rv style="--d:60">
-        <div class="top"><span class="num">03</span><span class="price"><span class="cur">$</span>92<span class="per" style="font-size:13px;font-weight:600;color:#6E4A2F">· 5,000 ج.م</span></span></div>
+        <div class="top"><span class="num">03</span><span class="price">5,000<span class="per">ج.م</span></span></div>
         <h3>هوية بصرية كاملة</h3>
         <p class="lede">الشعار، والألوان، والخط، وبطاقة العمل، والمنيو أو قائمة الأسعار، واللافتة.</p>
         <ul><li>الشعار بتلات صيغ، وملفاته</li><li>ألوان بأكوادها، وخطان عربي ولاتيني</li><li>بطاقة عمل جاهزة للمطبعة</li><li>منيو أو قائمة أسعار</li><li>تصميم اللافتة</li></ul>
+        <div class="tiers">
+          <p class="tiers-h">السعر حسب السوق</p>
+          <div class="tier lead"><span class="mk">مصر</span><span class="val">5,000 ج.م</span></div>
+          <div class="tier"><span class="mk">الخليج</span><span class="val">220$</span></div>
+          <div class="tier"><span class="mk">عالمي</span><span class="val">450$</span></div>
+        </div>
       </article>
       <article class="pack" data-rv style="--d:120">
-        <div class="top"><span class="num">04</span><span class="price"><span class="cur">$</span>37<span class="per" style="font-size:13px;font-weight:600;color:#6E4A2F">· 2,000 ج.م في الشهر</span></span></div>
+        <div class="top"><span class="num">04</span><span class="price">2,000<span class="per">ج.م في الشهر</span></span></div>
         <h3>منشورات شهرية</h3>
         <p class="lede">12 بوست في الشهر، مرسومين على النظام اللي عندك.</p>
-        <ul><li>12 تصميم بوست في الشهر، 1080×1350</li><li>بالعربي أو الإنجليزي أو الاتنين</li><li>على هويتك، مش على تمبلت</li><li>24 بوست في الشهر بـ66$</li></ul>
+        <ul><li>12 تصميم بوست في الشهر، 1080×1350</li><li>بالعربي أو الإنجليزي أو الاتنين</li><li>على هويتك، مش على تمبلت</li><li>24 بوست في الشهر بـ3,600 ج.م</li></ul>
+        <div class="tiers">
+          <p class="tiers-h">السعر حسب السوق</p>
+          <div class="tier lead"><span class="mk">مصر</span><span class="val">2,000 ج.م لـ12 · 3,600 لـ24</span></div>
+          <div class="tier"><span class="mk">الخليج</span><span class="val">85$ لـ12 · 150$ لـ24</span></div>
+          <div class="tier"><span class="mk">عالمي</span><span class="val">150$ لـ12 · 260$ لـ24</span></div>
+        </div>
       </article>
       <article class="pack" data-rv style="--d:180">
-        <div class="top"><span class="num">05</span><span class="price"><span class="cur">$</span>7<span class="per" style="font-size:13px;font-weight:600;color:#6E4A2F">· 380 ج.م</span></span></div>
+        <div class="top"><span class="num">05</span><span class="price">380<span class="per">ج.م</span></span></div>
         <h3>مونتاج ريل</h3>
         <p class="lede">ريل واحد: القص، والانتقالات، والنص على الشاشة.</p>
-        <ul><li>لغاية 30 ثانية؛ الأطول بيتسعّر كتابةً</li><li>تسليم عمودي 9:16</li><li>تمانية ريلز في الشهر بـ44$</li></ul>
+        <ul><li>لغاية 30 ثانية؛ الأطول بيتسعّر كتابةً</li><li>تسليم عمودي 9:16</li><li>تمانية ريلز في الشهر بـ2,400 ج.م</li></ul>
+        <div class="tiers">
+          <p class="tiers-h">السعر حسب السوق</p>
+          <div class="tier lead"><span class="mk">مصر</span><span class="val">380 ج.م · 2,400 لتمانية</span></div>
+          <div class="tier"><span class="mk">الخليج</span><span class="val">18$ · 110$ لتمانية</span></div>
+          <div class="tier"><span class="mk">عالمي</span><span class="val">35$ · 240$ لتمانية</span></div>
+        </div>
       </article>
       <article class="pack" data-rv style="--d:60">
-        <div class="top"><span class="num">06</span><span class="price"><span class="cur">$</span>83<span class="per" style="font-size:13px;font-weight:600;color:#6E4A2F">· 4,500 ج.م · أو 221$ لخمس صفحات</span></span></div>
+        <div class="top"><span class="num">06</span><span class="price">4,500<span class="per">ج.م · أو 12,000 ج.م لخمس صفحات</span></span></div>
         <h3>موقع إلكتروني</h3>
         <p class="lede">موقع من صفحة إلى خمس صفحات بالعربي والإنجليزي، مصمّم ومبني باليد، ومنشور، وملكك: الصفحات والخط ونموذج التواصل والملفات.</p>
-        <ul><li>صفحة واحدة بـ83$، أو لغاية خمس صفحات بـ221$ (12,000 ج.م)</li><li>مكتوبة ومُصفّة بالعربي والإنجليزي</li><li>مبني على هويتك اللي عندك، أو الهوية اللي في نظام الاستوديو</li><li>الدومين باسمك وأول سنة استضافة بـ26$ زيادة</li><li>متابعة بـ9$ في الشهر: تحديثات ونسخ احتياطية وتعديلات نص صغيرة</li><li>الموقع اللي بتقراه ده هو المثال: اتصمّم واتبنى للاستوديو نفسه.</li></ul>
+        <ul><li>صفحة واحدة بـ4,500 ج.م، أو لغاية خمس صفحات بـ12,000 ج.م</li><li>مكتوبة ومُصفّة بالعربي والإنجليزي</li><li>مبني على هويتك اللي عندك، أو الهوية اللي في نظام الاستوديو</li><li>الدومين باسمك وأول سنة استضافة بـ1,400 ج.م</li><li>متابعة في الشهر: 500 ج.م في مصر، أو 15$ في الخليج، أو 25$ عالميًا. تحديثات ونسخ احتياطية وتعديلات نص صغيرة</li><li>الموقع اللي بتقراه ده هو المثال: اتصمّم واتبنى للاستوديو نفسه.</li></ul>
+        <div class="tiers">
+          <p class="tiers-h">السعر حسب السوق</p>
+          <div class="tier lead"><span class="mk">مصر</span><span class="val">4,500 ج.م للصفحة · 12,000 لخمس</span></div>
+          <div class="tier"><span class="mk">الخليج</span><span class="val">180$ للصفحة · 420$ لخمس</span></div>
+          <div class="tier"><span class="mk">عالمي</span><span class="val">290$ للصفحة · 690$ لخمس</span></div>
+        </div>
       </article>
     </div>
-    <p class="pk-note" data-rv>الأسعار بالدولار، والعملاء في مصر بيدفعوا بالجنيه على سعر يوم الدفع. الأرقام بالجنيه اللي تحت كل سعر محسوبة على 54.24 جنيه للدولار (13 ديسمبر 2026). الطبع والتوصيل والدومين والاستضافة مش داخلين في السعر إلا لو الخدمة بتقول غير كده. أي حاجة خارج اللي مكتوب هنا بتتسعّر كتابةً قبل ما تبدأ.</p>
+    <p class="pk-note" data-rv>الأسعار بالجنيه للعملاء في مصر، وبالدولار في الخليج وخارج مصر، والدفع في مصر بالجنيه. الطبع والتوصيل والدومين والاستضافة مش داخلين في السعر إلا لو الخدمة بتقول غير كده. أي حاجة خارج اللي مكتوب هنا بتتسعّر كتابةً قبل ما تبدأ.</p>
     <div class="cta" data-rv>
       <a class="btn wa" href="https://wa.me/201062946286">اطلب على واتساب · +20 106 294 6286</a>
       <a class="btn" href="mailto:gaafar48434@gmail.com?subject=%D8%B7%D9%84%D8%A8%20%D8%B3%D8%B9%D8%B1">أو ابعت الموجز بالإيميل</a>
@@ -365,13 +416,13 @@
         </div>
         <label class="f"><span>محتاج إيه</span>
           <select name="service">
-            <option>نظام الاستوديو — 157 دولار (8,500 ج.م)</option>
-            <option>موقع إلكتروني — 83 دولار (4,500 ج.م)، أو 221 لخمس صفحات (12,000 ج.م)</option>
-            <option>هوية بصرية كاملة — 92 دولار (5,000 ج.م)</option>
-            <option>الشعار — 28 دولار (1,500 ج.م)</option>
-            <option>طباعة — منيو أو بوستر أو شنطة — 11 دولار (600 ج.م)</option>
-            <option>منشورات شهرية — 37 دولار (2,000 ج.م)</option>
-            <option>مونتاج ريل — 7 دولار (380 ج.م)</option>
+            <option>نظام الاستوديو — 8,500 ج.م في مصر · 390$ في الخليج · 890$ عالميًا</option>
+            <option>موقع إلكتروني — 4,500 ج.م في مصر · 180$ في الخليج · 290$ عالميًا</option>
+            <option>هوية بصرية كاملة — 5,000 ج.م في مصر · 220$ في الخليج · 450$ عالميًا</option>
+            <option>الشعار — 1,500 ج.م في مصر · 70$ في الخليج · 180$ عالميًا</option>
+            <option>طباعة — منيو أو بوستر أو شنطة — 600 ج.م في مصر · 25$ في الخليج · 90$ عالميًا</option>
+            <option>منشورات شهرية — 2,000 ج.م في مصر · 85$ في الخليج · 150$ عالميًا</option>
+            <option>مونتاج ريل — 380 ج.م في مصر · 18$ في الخليج · 35$ عالميًا</option>
             <option>حاجة تانية</option>
           </select>
         </label>
