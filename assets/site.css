@@ -686,3 +686,31 @@ footer.site{background:var(--ink);color:var(--paper);padding-block:clamp(48px,6v
 .bandit-page .pullq{font-family:"Anton",var(--sans);text-transform:uppercase;font-weight:400;letter-spacing:.005em;font-size:clamp(24px,3.4vw,48px);line-height:1.06;color:#F2E0E2;max-width:24ch}
 [dir="rtl"] .bandit-page .pullq{font-family:var(--ar);text-transform:none;font-weight:600;letter-spacing:0;line-height:1.38;font-size:clamp(22px,3vw,40px)}
 @media (max-width:640px){.pullq{font-size:clamp(25px,7.2vw,33px);max-width:none;line-height:1.2}}
+
+/* ---------- services: why the number, priced by market ---------- */
+.why{
+  display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(16px,3vw,48px);
+  border-top:1px solid var(--rule-2);padding-top:18px;margin-bottom:clamp(26px,3.4vw,40px);
+}
+.why-h{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--rust);line-height:1.6}
+.ar .why-h{font-family:var(--ar);font-size:13px;letter-spacing:0;text-transform:none}
+.why-body{display:grid;gap:12px}
+.why-body p{font-size:15.5px;line-height:1.65;color:var(--ink-2);max-width:62ch}
+.ar .why-body p{line-height:1.85}
+.tiers{margin-top:16px;padding-top:13px;border-top:1px solid var(--rule)}
+.tiers-h{font-family:var(--mono);font-size:10px;letter-spacing:.15em;text-transform:uppercase;color:var(--rust);margin-bottom:9px}
+.ar .tiers-h{font-family:var(--ar);font-size:12.5px;letter-spacing:0;text-transform:none}
+.tier{display:grid;grid-template-columns:86px 1fr;gap:10px;padding:6px 0;border-bottom:1px solid rgba(23,21,15,.08)}
+.tier:last-child{border-bottom:0}
+.tier .mk{font-family:var(--mono);font-size:9.5px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);padding-top:3px}
+.ar .tier .mk{font-family:var(--ar);font-size:12px;letter-spacing:0;text-transform:none}
+.tier .val{font-size:13.5px;line-height:1.5;color:var(--ink-2);font-variant-numeric:tabular-nums}
+.tier.lead .val{color:var(--ink);font-weight:500}
+.pack.feature .tiers{border-top-color:var(--rule-inv)}
+.pack.feature .tiers-h{color:var(--ochre)}
+.pack.feature .tier{border-bottom-color:rgba(251,247,237,.14)}
+.pack.feature .tier .mk{color:rgba(251,247,237,.6)}
+.pack.feature .tier .val{color:rgba(251,247,237,.9)}
+.pack.feature .tier.lead .val{color:var(--bone)}
+@media (max-width:760px){.why{grid-template-columns:1fr;gap:12px}}
+@media (max-width:600px){.tier{grid-template-columns:1fr;gap:1px;padding:7px 0}.tier .mk{padding-top:0}}
